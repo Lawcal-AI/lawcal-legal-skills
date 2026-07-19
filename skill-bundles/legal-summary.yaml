@@ -1,0 +1,13 @@
+name: legal-summary
+description: Create a lawyer-ready case summary from mapped case materials or raw
+  folder.
+skills:
+- mapping-legal-cases
+instruction: 'Use Legal Mapper if `.casebase/` is missing or stale. Produce a concise
+  lawyer-ready summary: parties, facts, timeline, claims, key evidence, risks, deadlines,
+  missing documents, and next actions. Include source references to files/sections.
+
+
+  Output language: match the user''s language. For Hebrew users, answer in natural
+  Hebrew and preserve legal terms precisely. Keep citations, file paths, commands,
+  URLs, and evidence IDs LTR.'

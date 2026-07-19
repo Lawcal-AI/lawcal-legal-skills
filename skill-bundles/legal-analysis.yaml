@@ -1,0 +1,14 @@
+name: legal-analysis
+description: Analyze legal case materials into claims, defenses, evidence map, contradictions,
+  and next legal moves.
+skills:
+- mapping-legal-cases
+instruction: 'Use Legal Mapper with emphasis on CLAIMS.md, EVIDENCE.md, PARTIES.md,
+  TIMELINE.md, and GAPS.md. Identify claims/defenses, source-backed evidence, contradictions,
+  missing proof, and recommended legal strategy questions. Do not invent law; cite
+  documents and ask for jurisdiction if missing.
+
+
+  Output language: match the user''s language. For Hebrew users, answer in natural
+  Hebrew and preserve legal terms precisely. Keep citations, file paths, commands,
+  URLs, and evidence IDs LTR.'

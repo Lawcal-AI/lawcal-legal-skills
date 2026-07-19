@@ -1,0 +1,57 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Lawcal tenant manifest",
+  "description": "Desired-state document for one Lawcal OS tenant, pinned to a registry release.",
+  "type": "object",
+  "required": ["schema_version", "tenant", "registry_ref", "skills"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": 1 },
+    "tenant": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{1,62}[a-z0-9]$",
+      "description": "DNS-ish tenant slug."
+    },
+    "registry_ref": {
+      "type": "string",
+      "description": "Immutable registry release the tenant is pinned to (git tag or 40-char commit SHA). Never a floating branch.",
+      "pattern": "^(v[0-9].*|[0-9a-f]{7,40})$"
+    },
+    "channel": { "enum": ["stable", "beta"], "default": "stable" },
+    "skills": {
+      "type": "array",
+      "description": "Per-skill desired state. Actions map to Hermes-native semantics.",
+      "items": {
+        "type": "object",
+        "required": ["id", "state"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "description": "category/name, e.g. legal-tech/nda-reviewer" },
+          "state": {
+            "enum": ["present", "enabled", "disabled", "absent"],
+            "description": "present=installed (default active) · enabled=installed+active · disabled=installed but in skills.disabled · absent=removed from home"
+          },
+          "version": { "type": "string", "description": "exact catalog version to pin (optional; defaults to release version)" },
+          "digest": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$", "description": "optional SHA-256 to verify staged content" }
+        }
+      }
+    },
+    "providers": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "catalog": { "type": "string", "description": "provider catalog file id, e.g. providers/lawcal.json" },
+        "locked": { "type": "boolean", "default": true },
+        "default_model": { "type": "string" }
+      }
+    },
+    "soul": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "base": { "type": "string", "description": "always-injected protected base prompt, e.g. soul/SOUL.base.lawcal.md" },
+        "tenant_overlay": { "type": "string", "description": "optional per-tenant SOUL.tenant.md path" }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "user": {
+    "full_name": "Example Lawyer",
+    "role": "Partner",
+    "email": "lawyer@example.com",
+    "language": "he",
+    "jurisdiction": "Israel"
+  },
+  "organization": {
+    "name": "Example Law Office",
+    "website": "https://example.com",
+    "city": "Tel Aviv",
+    "type": "law_firm"
+  },
+  "practice_areas": [
+    "commercial litigation",
+    "contracts"
+  ],
+  "preferences": {
+    "tone": "professional, concise, Hebrew-first",
+    "draft_style": "clear structure, practical next steps, no unsupported legal claims"
+  },
+  "known_sources": [
+    {
+      "title": "Firm website",
+      "url": "https://example.com/about",
+      "notes": "Public profile page reviewed manually."
+    }
+  ],
+  "research_notes": [
+    "Public notes only. Add source for each claim."
+  ],
+  "do_not_store": [
+    "Secrets, private credentials, irrelevant personal data, unsupported claims."
+  ]
+}

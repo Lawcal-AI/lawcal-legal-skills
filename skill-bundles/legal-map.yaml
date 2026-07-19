@@ -1,0 +1,14 @@
+name: legal-map
+description: Map a case folder into parties, timeline, claims, evidence, risks, gaps,
+  deadlines, glossary, privacy flags.
+skills:
+- mapping-legal-cases
+instruction: 'Run Legal Mapper on the user''s target folder or current workspace.
+  First confirm target folder if unclear. Produce or refresh `.casebase/` outputs.
+  Start with preflight and scan, then map documents into the 10 standard files. Summarize
+  where outputs were written and the top 5 action items.
+
+
+  Output language: match the user''s language. For Hebrew users, answer in natural
+  Hebrew and preserve legal terms precisely. Keep citations, file paths, commands,
+  URLs, and evidence IDs LTR.'

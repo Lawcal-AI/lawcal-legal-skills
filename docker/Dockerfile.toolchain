@@ -1,0 +1,53 @@
+# Lawcal OS — Document & Media Toolchain (reference)
+#
+# This is a SANITIZED reference of the in-office libraries we install so agent
+# skills can handle real-world legal documents (Word, PDF, PowerPoint, Excel,
+# Outlook .msg), extract tables/text, and do OCR/transcription fallback.
+#
+# It is NOT our production image (that adds our private gateway, seed content,
+# and provisioning). Use it as a starting point for your own agent runtime.
+#
+# Base: any Debian/Ubuntu-based Python image works.
+FROM python:3.12-slim
+
+# --- System CLI document tools ---
+#   poppler-utils : pdftotext / pdfinfo / pdfimages (PDF text-layer pre-check)
+#   pandoc        : any-to-any document conversion (docx/md/html/...)
+#   ffmpeg        : audio/video handling for transcription lanes
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        poppler-utils \
+        pandoc \
+        ffmpeg \
+        libopus0 \
+    && rm -rf /var/lib/apt/lists/*
+
+# --- Python document/data libraries ---
+#   python-docx   : read/write Word .docx
+#   python-pptx   : read/write PowerPoint .pptx
+#   pymupdf       : fast PDF parsing (fitz)
+#   pymupdf4llm   : PDF -> clean Markdown for LLMs
+#   pdfplumber    : precise PDF tables/coordinates
+#   openpyxl      : Excel .xlsx
+#   pandas        : tabular data wrangling
+#   beautifulsoup4 + lxml : HTML/XML parsing
+#   extract-msg   : parse Outlook .msg emails
+#   edge-tts      : lightweight text-to-speech
+#   python-dotenv : env loading
+#   pyyaml        : YAML config
+RUN pip install --no-cache-dir \
+        python-docx \
+        python-pptx \
+        pymupdf \
+        pymupdf4llm \
+        pdfplumber \
+        openpyxl \
+        pandas \
+        beautifulsoup4 \
+        lxml \
+        extract-msg \
+        edge-tts \
+        python-dotenv \
+        pyyaml
+
+# Fail the build (not the user) if any import is missing.
+RUN python3 -c "import docx, pptx, fitz, pymupdf4llm, pdfplumber, openpyxl, pandas, bs4, lxml, extract_msg, edge_tts, dotenv, yaml; print('doc toolchain OK')"

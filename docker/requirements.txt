@@ -1,0 +1,15 @@
+# Lawcal OS agent document/data toolchain (pip)
+# System deps (install separately): poppler-utils, pandoc, ffmpeg
+python-docx      # Word .docx read/write
+python-pptx      # PowerPoint .pptx read/write
+pymupdf          # fast PDF parsing (fitz)
+pymupdf4llm      # PDF -> clean Markdown for LLMs
+pdfplumber       # precise PDF tables/coordinates
+openpyxl         # Excel .xlsx
+pandas           # tabular data wrangling
+beautifulsoup4   # HTML/XML parsing
+lxml             # XML/HTML backend
+extract-msg      # Outlook .msg emails
+edge-tts         # text-to-speech
+python-dotenv    # env loading
+pyyaml           # YAML config

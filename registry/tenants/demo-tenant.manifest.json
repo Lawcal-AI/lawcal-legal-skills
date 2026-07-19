@@ -1,0 +1,81 @@
+{
+ "schema_version": 1,
+ "tenant": "demo-tenant",
+ "registry_ref": "v2026.07.16",
+ "channel": "stable",
+ "skills": [
+  {
+   "id": "productivity/ocr-and-documents",
+   "state": "enabled"
+  },
+  {
+   "id": "media/transcription",
+   "state": "enabled"
+  },
+  {
+   "id": "legal/mapping-legal-cases",
+   "state": "enabled"
+  },
+  {
+   "id": "legal/new-matter",
+   "state": "enabled"
+  },
+  {
+   "id": "legal-tech/contract-playbook-review",
+   "state": "enabled"
+  },
+  {
+   "id": "legal-tech/matter-intake-scoping",
+   "state": "enabled"
+  },
+  {
+   "id": "legal-tech/nda-reviewer",
+   "state": "enabled"
+  },
+  {
+   "id": "legal-tech/source-locked-verification",
+   "state": "enabled"
+  },
+  {
+   "id": "legal-tech/tabular-bulk-extraction",
+   "state": "enabled"
+  },
+  {
+   "id": "legal-tech/vendor-due-diligence",
+   "state": "enabled"
+  },
+  {
+   "id": "legal-tech/israeli-nda-confidentiality",
+   "state": "enabled"
+  },
+  {
+   "id": "legal-tech/israeli-litigation-deadlines",
+   "state": "enabled"
+  },
+  {
+   "id": "legal-tech/israeli-small-claims-court",
+   "state": "disabled"
+  },
+  {
+   "id": "legal-tech/israeli-wills-inheritance",
+   "state": "disabled"
+  },
+  {
+   "id": "legal-tech/israeli-patent-guide",
+   "state": "disabled"
+  },
+  {
+   "id": "media/youtube-content",
+   "state": "absent"
+  }
+ ],
+ "providers": {
+  "catalog": "providers/example.json",
+  "locked": true,
+  "default_model": "your-default-model"
+ },
+ "soul": {
+  "base": "agent/SOUL.example.md",
+  "tenant_overlay": "SOUL.tenant.md"
+ }
+}

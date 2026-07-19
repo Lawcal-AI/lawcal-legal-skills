@@ -1,0 +1,39 @@
+{
+  "author": "skills-il",
+  "version": "1.0.0",
+  "category": "legal-tech",
+  "tags": {
+    "he": [
+      "הסכם-סודיות",
+      "NDA",
+      "סעיפים-חד-צדדיים",
+      "תקופת-סודיות",
+      "חריגים",
+      "מלכודת-קניין-רוחני"
+    ],
+    "en": [
+      "nda-review",
+      "confidentiality-agreement",
+      "one-sided-terms",
+      "term-length",
+      "carve-outs",
+      "ip-assignment-trap"
+    ]
+  },
+  "display_name": {
+    "he": "סוקר NDA",
+    "en": "NDA Reviewer"
+  },
+  "display_description": {
+    "he": "סוקר הסכם סודיות (NDA) כללי וחוצה-תחומי — לא ייחודי לישראל — לאיתור תנאים חד-צדדיים, תקופת סודיות בלתי סבירה או חסרה, חריגים סטנדרטיים חסרים, ומלכודות הקצאת קניין רוחני שהופכות בשקט עסקת סודיות להעברת זכויות. מתאים לבדיקה, עריכה או בחינת שפיות של NDA/MNDA/CDA לפני חתימה. מכסה הדדיות, היקף הגדרת המידע הסודי, תקופה/הישרדות, חמשת החריגים, שימוש מותר ושאריות, מלכודות קניין רוחני/משוב, וסעדים. אינו תחליף לעורך דין בעסקה בערך גבוה ואינו נותן חוות דעת אכיפות ספציפית לתחום שיפוט.",
+    "en": "Review a general, cross-jurisdiction NDA (not Israeli-specific) for one-sided terms, an unreasonable or missing term length, missing standard carve-outs, and IP-assignment traps that quietly convert a confidentiality deal into an assignment of rights. Use to review, redline, or sanity-check an NDA/MNDA/CDA before signing. Covers mutuality, definition-of-Confidential-Information scope, term/survival, the five standard carve-outs, permitted use and residuals, IP/feedback traps, and remedies. Not a substitute for counsel on a high-value deal and gives no jurisdiction-specific enforceability opinion."
+  },
+  "supported_agents": [
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "opencode",
+    "antigravity",
+    "gemini-cli"
+  ]
+}

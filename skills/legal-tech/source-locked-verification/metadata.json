@@ -1,0 +1,39 @@
+{
+  "author": "skills-il",
+  "version": "1.0.0",
+  "category": "legal-tech",
+  "tags": {
+    "he": [
+      "אימות-מקורות",
+      "בדיקת-עובדות",
+      "ביקורת-אזכורים",
+      "טענות-חסרות-מקור",
+      "ציטוטים",
+      "כתב-טענות"
+    ],
+    "en": [
+      "source-verification",
+      "fact-checking",
+      "citation-audit",
+      "unsourced-claims",
+      "quotations",
+      "brief-review"
+    ]
+  },
+  "display_name": {
+    "he": "אימות נעול-מקור",
+    "en": "Source-Locked Verification"
+  },
+  "display_description": {
+    "he": "מוודא שכל טענה עובדתית, משפטית או כמותית במסמך ניתנת להתחקות למקור מצוטט ובדיק, ומסמן כל טענה חסרת-מקור, מאוזכרת בטעות, או שאינה נתמכת במקור שאליו היא מפנה. מתאים לבדיקת כתב טענות, מזכר, דוח בדיקת נאותות, דוח מומחה, טענות שיווק/רגולציה, או כל מסמך שבו טענות חסרות-מקור מהוות סיכון. לא תחליף לקריאת המקורות עצמם בהגשה בסיכון גבוה; אזכור תואם אינו הוכחה שהמקור אכן תומך בטענה.",
+    "en": "Verify that every factual, legal, or quantitative assertion in a document is traceable to a cited, checkable source, and flag any assertion that is unsourced, mis-cited, or unsupported by the source it points to. Use to fact-check a brief, memo, due-diligence report, expert report, or regulatory/marketing claim; to run a source-lock or citation-audit pass; or to find which claims lack backing before filing/publishing. A matching citation is never proof the source supports the claim."
+  },
+  "supported_agents": [
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "opencode",
+    "antigravity",
+    "gemini-cli"
+  ]
+}

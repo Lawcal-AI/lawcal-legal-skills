@@ -1,0 +1,39 @@
+{
+  "author": "skills-il",
+  "version": "1.0.0",
+  "category": "legal-tech",
+  "tags": {
+    "he": [
+      "סקירת-חוזה",
+      "פלייבוק-משא-ומתן",
+      "עמדות-נסיגה",
+      "קו-אדום",
+      "טריגר-הסלמה",
+      "רדליין"
+    ],
+    "en": [
+      "contract-review",
+      "negotiation-playbook",
+      "fallback-positions",
+      "redlines",
+      "escalation-triggers",
+      "deviation-report"
+    ]
+  },
+  "display_name": {
+    "he": "סקירת חוזה מול פלייבוק",
+    "en": "Contract Playbook Review"
+  },
+  "display_description": {
+    "he": "סוקר חוזה מול פלייבוק המשא-ומתן של המשרד — עמדות יעד, רצועות נסיגה קבילות, קווים אדומים קשיחים וטריגרי הסלמה — ומפיק דוח סטיות סעיף-אחר-סעיף שקובע לכל תנאי מהותי אם הוא ביעד, בתוך-נסיגה, מחוץ-לפלייבוק, או הפרת קו-אדום, עם המהלך הנגדי המדויק. מתאים לרדליין של NDA/MSA/SaaS/DPA/שכירות/העסקה, לטריאז' טיוטה נכנסת, ולסימון מה דורש אישור שותף/עסקי/יועמ\"ש. סעיף אינו תואם רק משום שיש לו ערך בפלייבוק — נסיגה מתקיימת רק כשהלשון הממשית בתוך הרצועה.",
+    "en": "Review a contract against the firm's negotiation playbook — target positions, acceptable fallback bands, hard redlines, and escalation triggers — and produce a clause-by-clause deviation report grading each material term as at-target, within-fallback, off-playbook, or a redline breach, with the exact counter-move. Use to redline an NDA/MSA/SaaS/DPA/lease/employment draft, triage an inbound contract, or mark what needs partner/business/legal sign-off. A clause is compliant only when its actual language falls inside a stated band, not because the playbook has an entry for the topic."
+  },
+  "supported_agents": [
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "opencode",
+    "antigravity",
+    "gemini-cli"
+  ]
+}

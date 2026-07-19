@@ -1,0 +1,18 @@
+{
+  "author": "skills-il",
+  "version": "1.0.0",
+  "category": "legal-tech",
+  "tags": {
+    "he": ["בדיקת-נאותות", "ספקים", "אחריות", "SLA", "שיפוי", "אבטחת-מידע"],
+    "en": ["vendor-diligence", "supplier-contract", "liability-cap", "sla", "indemnity", "data-security", "dpa"]
+  },
+  "display_name": {
+    "he": "בדיקת נאותות ספקים",
+    "en": "Vendor Due Diligence"
+  },
+  "display_description": {
+    "he": "בדיקת נאותות מובנית להסכם ספק לפני חתימה או חידוש: אבטחת מידע, תקרות אחריות, SLA, סיום/יציאה, ושיפוי.",
+    "en": "Structured due-diligence pass on a vendor/supplier contract before signing or renewing: data security, liability caps, SLAs, termination/exit, and indemnity."
+  },
+  "supported_agents": ["claude-code", "cursor", "windsurf", "opencode", "antigravity", "gemini-cli"]
+}

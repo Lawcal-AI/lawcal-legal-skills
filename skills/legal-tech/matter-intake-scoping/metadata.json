@@ -1,0 +1,39 @@
+{
+  "author": "skills-il",
+  "version": "1.0.0",
+  "category": "legal-tech",
+  "tags": {
+    "he": [
+      "קליטת-תיק",
+      "הגדרת-היקף",
+      "ניגוד-עניינים",
+      "מועדי-התיישנות",
+      "אומדן-שכר-טרחה",
+      "פתיחת-תיק"
+    ],
+    "en": [
+      "matter-intake",
+      "scoping",
+      "conflicts-check",
+      "limitation-deadlines",
+      "fee-estimate",
+      "file-opening"
+    ]
+  },
+  "display_name": {
+    "he": "קליטת תיק והגדרת היקף",
+    "en": "Matter Intake & Scoping"
+  },
+  "display_description": {
+    "he": "מריץ מעבר קליטה והגדרת-היקף מובנה על תיק משפטי חדש לפני שהמשרד מתחייב אליו: איסוף העובדות, זיהוי כל צד ותפקידו, חילוץ ורישום מועדים והתיישנות, בדיקת ניגודי עניינים מול רשומות המשרד, הגדרת היקף (בפנים/בחוץ/הנחות), ובניית אומדן שכר-טרחה מנומק. מתאים ללקוח פוטנציאלי נכנס, פתיחת תיק חדש, מיון פנייה, או תקינון קליטה כדי ששום דבר לא ייפול. אינו ייעוץ משפטי לגופו; אין לנקות ניגודים מהשם בלבד — בדיקת ניגודים דורשת חיפוש ברשומות הלקוחות בפועל.",
+    "en": "Run a structured intake and scoping pass on a NEW legal matter before the firm commits: capture the facts, identify every party and role, extract and diary deadlines and limitation dates, run a conflicts-of-interest check against the firm's records, define the engagement scope (in/out/assumptions), and produce a reasoned fee estimate. Use for an inbound prospect, opening a file, triaging a lead, or standardizing intake so nothing slips. Not legal advice on the merits; conflicts cannot be cleared from names alone — the check requires searching the firm's actual client records."
+  },
+  "supported_agents": [
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "opencode",
+    "antigravity",
+    "gemini-cli"
+  ]
+}

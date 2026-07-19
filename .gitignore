@@ -1,0 +1,23 @@
+# Secrets — never commit
+.env
+*.env
+.env.*
+*_secret
+*_token
+*_password
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Temp
+*.log
+*.tmp

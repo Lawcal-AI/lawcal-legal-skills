@@ -1,0 +1,39 @@
+{
+  "author": "skills-il",
+  "version": "1.0.0",
+  "category": "legal-tech",
+  "tags": {
+    "he": [
+      "חילוץ-טבלאי",
+      "עיבוד-כמותי",
+      "חשבוניות",
+      "אינדקס-מוצגים",
+      "נרמול-נתונים",
+      "מקוריות-נתונים"
+    ],
+    "en": [
+      "tabular-extraction",
+      "bulk-processing",
+      "invoice-extraction",
+      "exhibit-index",
+      "data-normalization",
+      "provenance"
+    ]
+  },
+  "display_name": {
+    "he": "חילוץ טבלאי בכמות",
+    "en": "Tabular Bulk Extraction"
+  },
+  "display_description": {
+    "he": "מחלץ נתונים טבלאיים מובנים ממסמכים בכמות (חשבוניות, לוחות, מוצגים) ל-CSV/JSON נקי ומטופס עם סכמת עמודות עקבית, שורה אחת לרשומה, וכל ערך בר-התחקות למסמך המקור ולמיקומו. מתאים למשיכת שורות מרבים מסמכים דומים לטבלה אחת, נרמול ערמת חשבוניות/דוחות/מוצגים לגיליון יחיד, בניית לוח או אינדקס, או הרצת מעבר 'בדיקה טבלאית' / 'חילוץ בכמות'. אין להתייחס למספרים שחולצו כסכומים מפויסים בלי בדיקה מול המקור, ואין להמיר בשקט ערכים דו-משמעיים — יש לסמנם לבדיקה במקום לנחש.",
+    "en": "Extract structured tabular data from bulk documents (invoices, schedules, exhibits) into clean, typed CSV or JSON with a consistent column schema, one row per record, and every value traceable to its source document and location. Use to pull line items out of many similar documents into one table; to normalize a pile of invoices/statements/exhibits into a single spreadsheet; to build a schedule or index; or to run a tabular-review / bulk-extraction pass. Covers schema definition, per-document extraction, normalization/typing, cross-document consolidation, and a provenance-carrying output. Never treat an extracted number as a reconciled total without checking it, and never silently coerce ambiguous values."
+  },
+  "supported_agents": [
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "opencode",
+    "antigravity",
+    "gemini-cli"
+  ]
+}

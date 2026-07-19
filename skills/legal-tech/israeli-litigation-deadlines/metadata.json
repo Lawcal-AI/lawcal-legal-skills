@@ -1,0 +1,41 @@
+{
+  "author": "skills-il",
+  "version": "1.0.0",
+  "category": "legal-tech",
+  "tags": {
+    "he": [
+      "התיישנות",
+      "מועדים-דיוניים",
+      "כתב-הגנה",
+      "ערעור",
+      "פגרות",
+      "ספירת-ימים",
+      "ישראל"
+    ],
+    "en": [
+      "limitation",
+      "litigation-deadlines",
+      "statement-of-defense",
+      "appeal-window",
+      "court-recess",
+      "date-math",
+      "israel"
+    ]
+  },
+  "display_name": {
+    "he": "מועדים והתיישנות בהתדיינות ישראלית",
+    "en": "Israeli Litigation Deadlines and Limitation Periods"
+  },
+  "display_description": {
+    "he": "מחשב ומעקב אחר מועדים משפטיים, תקופות התיישנות וחלונות תגובה בהתדיינות ובחוזים בישראל, וגם (במקומות המסומנים) חשבון תאריכים כללי לכל תחום שיפוט. מתאים כשמישהו שואל כמה זמן יש לו להגיש תביעה (התיישנות), מהו המועד להגשת כתב הגנה, ערעור, תגובה לבקשה או המצאה, מתי מתחיל או נעצר מרוץ ההתיישנות, כיצד סופרים ימים סביב פגרות בתי המשפט וימי מנוחה, או כשרוצים רשימת מועדים מנוהלת לתיק. מכסה את חוק ההתיישנות התשי\"ח-1958, חלונות תגובה נפוצים בסדר הדין האזרחי, כללי השהיה/עצירה, ונוהג של מרווח ביטחון. לא מתאים להתיישנות פלילית, מועדי שומת מס, או כתחליף לניהול יומן של עורך דין בתיק חי.",
+    "en": "Compute and track legal deadlines, limitation periods, and court response windows for Israeli litigation and contract matters, and (where noted) general-purpose date math for any jurisdiction. Use when a user asks how long they have to sue (hitiyashnut), the deadline to file a defense (ktav hagana), to appeal, to respond to a motion, to serve process, when a limitation clock starts or is tolled, how to count days around Israeli court recesses (pagrot) and rest days, or wants a tracked list of deadlines for a matter. Covers the Limitation Law, 5718-1958, common civil-procedure response windows, tolling/suspension rules, and safe-margin practice. Do NOT use for criminal statutes of limitation, tax assessment deadlines, or as a substitute for a lawyer's docketing on a live matter."
+  },
+  "supported_agents": [
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "opencode",
+    "antigravity",
+    "gemini-cli"
+  ]
+}

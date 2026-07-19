@@ -1,0 +1,18 @@
+{
+  "author": "skills-il",
+  "version": "1.0.0",
+  "category": "legal-tech",
+  "tags": {
+    "he": ["הוצאה-לפועל", "עיקול", "התנגדות", "מוגבל-באמצעים", "חדלות-פירעון", "ישראל"],
+    "en": ["execution", "hotzaa-lapoal", "garnishment", "opposition", "limited-means-debtor", "insolvency", "israel"]
+  },
+  "display_name": {
+    "he": "הוצאה לפועל בישראל",
+    "en": "Israeli Debt Collection (Hotza'a LaPo'al)"
+  },
+  "display_description": {
+    "he": "מדריך נושים וחייבים בהליכי הוצאה לפועל ואכיפה בישראל: פתיחת תיק, עיקולים, התנגדות, הסדרי תשלום, מוגבל באמצעים וחדלות פירעון.",
+    "en": "Guide creditors and debtors through Israeli debt collection and enforcement via the Execution and Collection Authority (Hotza'a LaPo'al): opening files, garnishment, opposition, payment arrangements, limited-means track, and insolvency."
+  },
+  "supported_agents": ["claude-code", "cursor", "windsurf", "opencode", "antigravity", "gemini-cli"]
+}

@@ -1,0 +1,41 @@
+{
+  "author": "skills-il",
+  "version": "1.0.0",
+  "category": "legal-tech",
+  "tags": {
+    "he": [
+      "הגנת-הצרכן",
+      "ביטול-עסקה",
+      "החזר-כספי",
+      "אחריות",
+      "מכר-מרחוק",
+      "הטעיה",
+      "ישראל"
+    ],
+    "en": [
+      "consumer-protection",
+      "cancellation",
+      "refund",
+      "warranty",
+      "distance-sales",
+      "misleading-advertising",
+      "israel"
+    ]
+  },
+  "display_name": {
+    "he": "הגנת הצרכן בישראל",
+    "en": "Israeli Consumer Protection"
+  },
+  "display_description": {
+    "he": "מלווה משתמשים בזכויות צרכן בישראל לפי חוק הגנת הצרכן התשמ\"א-1981. מתאים כשמישהו שואל על ביטול עסקה, כללי הצינון/ביטול (עסקת מכר מרחוק, עסקת רוכלות), החזרות והחזרים כספיים, אחריות, פרסום מטעה (הטעיה), מכירה מדלת לדלת ומרחוק, מוצרים פגומים, גביית יתר, או הגשת תלונה לרשות להגנת הצרכן ולסחר הוגן. מכסה חלונות ביטול, מועדי החזר, דמי ביטול ואכיפה. לא מתאים לסכסוכי שוכר/משכיר (השתמשו ב-israeli-rental-agreements), עבודה (israeli-employment-contracts), מכניקת הגשת תביעות קטנות (israeli-small-claims-court), או חוזים מסחריים בין עסקים.",
+    "en": "Guide users through Israeli consumer rights under the Consumer Protection Law, 5741-1981 (Chok Haganat HaTzarchan). Use when a user asks about cancelling a purchase (bitul iska), the cooling-off / cancellation rules (distance sale, door-to-door sale), returns and refunds, warranties, misleading advertising (hatayah), door-to-door and remote sales, defective goods, overcharging, or filing a complaint with the Consumer Protection and Fair Trade Authority. Covers cancellation windows, refund timelines, cancellation fees, and enforcement. Do NOT use for landlord/tenant disputes, employment, small claims filing mechanics, or B2B commercial contracts."
+  },
+  "supported_agents": [
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "opencode",
+    "antigravity",
+    "gemini-cli"
+  ]
+}

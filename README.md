@@ -77,6 +77,14 @@ legal references, and improvements to existing skills. Please keep skills
 self-contained and cite authoritative sources for any legal thresholds or rules
 (these change; never hardcode a remembered number).
 
+## Credits
+
+26 of the skills come from [Skills IL](https://github.com/skills-il), an open-source
+collection of Israeli AI agent skills, used under the MIT License. See
+[THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md) for the list and the license notice.
+
 ## License
 
 [MIT](./LICENSE) © 2026 Lawcal AI. Use freely, including commercially.
+Skills from Skills IL keep their own copyright notice; see
+[THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md).

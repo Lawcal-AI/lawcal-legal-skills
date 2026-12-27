@@ -185,7 +185,7 @@ Third Schedule unless a different amount is proved. 2026 figures by one-way dist
    - The airline must pay the First Schedule monetary compensation (cancellation, long delay, early departure) within 45 days of a written request.
    - Downgrade compensation under the Second Schedule is paid within 21 days of the flight date.
 3. If the airline refuses or ignores the demand, file a small claims suit (תביעה קטנה). Hand off to the israeli-small-claims-court skill.
-4. In parallel, a complaint can be filed with the Civil Aviation Authority (the regulator) and the Israeli Consumer Council.
+4. The Israeli Consumer Council can help with guidance and pressure, but neither it nor the Civil Aviation Authority can order the airline to pay. Do not send the passenger to a regulator instead of to court.
 
 The fixed statutory compensation is separate from actual consequential losses. If the disruption forced extra spending (an unplanned hotel night, a missed onward connection, replacement tickets), those real out-of-pocket losses can be claimed in addition to the statutory amount, usually proven with receipts in the same small claims suit. Do not treat the fixed amount as the ceiling on what the passenger can recover.
 

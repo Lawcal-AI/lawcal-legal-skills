@@ -9,7 +9,7 @@ URL: pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL
 ## Step 1: Confirm Deadline
 
 - [ ] Identify the earliest priority date claimed in the PCT application (this is usually the filing date of the first national application for which priority is claimed, NOT the PCT international filing date).
-- [ ] Calculate 30 months from that earliest priority date. This is the absolute national phase entry deadline for Israel.
+- [ ] Calculate 30 months from that earliest priority date. This is the national phase entry deadline for Israel; treat it as final, because late entry depends on discretionary reinstatement (see "Reinstatement Option" below).
 - [ ] Confirm the deadline in writing before proceeding. If the deadline appears to have passed, check Rule 49.6 reinstatement options immediately (see Troubleshooting in SKILL.md).
 
 **Warning**: Agents sometimes calculate from the PCT international filing date instead of the priority date. Double-check by comparing the PCT application's front page "Priority Data" field against the "International Filing Date" field.

@@ -262,6 +262,10 @@ def route(injuries, hit_and_run, damage, my_fault, other_insured, my_comprehensi
 
 
 def main():
+    # Hebrew text crashes a Windows console that is not set to UTF-8.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
     p = argparse.ArgumentParser(description="Israeli car-accident claim router")
     p.add_argument("--injuries", action="store_true", help="Anyone injured")
     p.add_argument("--hit-and-run", action="store_true", help="Other driver fled / untraced")

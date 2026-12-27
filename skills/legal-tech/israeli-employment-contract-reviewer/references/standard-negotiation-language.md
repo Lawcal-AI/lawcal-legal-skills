@@ -29,10 +29,14 @@ Proposed Hebrew and English wording for the most common red flags, for the emplo
 **Problem:** 2-year worldwide non-compete without compensation.
 
 **Replacement (English):**
-> For a period of six (6) months following the termination of this Agreement, the Employee shall not directly engage in employment with a company whose primary business is [narrow, specific competitor definition tied to employer's current main product] and only in the same geographic market (Israel). This restriction applies only if the Employer compensates the Employee at 100% of the last monthly gross salary during the restriction period. (The 100% figure is a negotiating proposal, not a statutory entitlement. Note the trade-off before proposing it: paying the employee for the restriction is one of the things that makes a court MORE willing to enforce it, so an employee who would rather the clause simply fell away should ask for it to be removed instead.)
+> For a period of six (6) months following the termination of this Agreement, the Employee shall not directly engage in employment with a company whose primary business is [narrow, specific competitor definition tied to employer's current main product] and only in the same geographic market (Israel). This restriction applies only if the Employer compensates the Employee at 100% of the last monthly gross salary during the restriction period.
 
 **Replacement (Hebrew):**
-> למשך 6 חודשים לאחר סיום הסכם זה, העובד/ת לא יעסוק/תעסוק באופן ישיר במשרה אצל חברה שעיסוקה העיקרי הוא [תחרות ספציפית וצרה הקשורה למוצר המרכזי הנוכחי של המעסיק], ורק באותו שוק גיאוגרפי (ישראל). הגבלה זו חלה אך ורק אם המעסיק ישלם לעובד/ת 100% מהשכר החודשי הברוטו האחרון במהלך תקופת ההגבלה. (שיעור ה-100% הוא הצעה למשא ומתן ולא זכות סטטוטורית. שימו לב לפני שמציעים אותו: תשלום עבור ההגבלה הוא אחד הדברים שמגבירים את הנכונות של בית הדין לאכוף אותה, ולכן עובד שמעדיף שהסעיף פשוט ייפול צריך לבקש להסיר אותו.)
+> למשך 6 חודשים לאחר סיום הסכם זה, העובד/ת לא יעסוק/תעסוק באופן ישיר במשרה אצל חברה שעיסוקה העיקרי הוא [תחרות ספציפית וצרה הקשורה למוצר המרכזי הנוכחי של המעסיק], ורק באותו שוק גיאוגרפי (ישראל). הגבלה זו חלה אך ורק אם המעסיק ישלם לעובד/ת 100% מהשכר החודשי הברוטו האחרון במהלך תקופת ההגבלה.
+
+**Note for the employee only (never include it in the text sent to the employer):** The 100% figure is a negotiating proposal, not a statutory entitlement. Note the trade-off before proposing it: paying the employee for the restriction is one of the things that makes a court MORE willing to enforce it, so an employee who would rather the clause simply fell away should ask for it to be removed instead.
+
+**הערה לעובד/ת בלבד (לא לכלול בנוסח שנשלח למעסיק):** שיעור ה-100% הוא הצעה למשא ומתן ולא זכות סטטוטורית. שימו לב לפני שמציעים אותו: תשלום עבור ההגבלה הוא אחד הדברים שמגבירים את הנכונות של בית הדין לאכוף אותה, ולכן עובד שמעדיף שהסעיף פשוט ייפול צריך לבקש להסיר אותו.
 
 ## 4. Hoda'at Mukdemet Correction
 

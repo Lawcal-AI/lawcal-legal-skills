@@ -284,6 +284,12 @@ def assess(distance_km, event, delay_hours, notice_days, domestic,
             "but assistance, the refund, and the alternative-flight choice are still owed."
         )
 
+    if eligible and exemption and "iron" in exemption.lower():
+        notes.append(
+            "This script does NOT check the Iron Swords windows. Compare the ticketed flight date "
+            "with the closed windows in SKILL_EN.md Step 5 before relying on the amount: inside a "
+            "window the monetary compensation is waived, subject to the conditions listed there.")
+
     notes.append(
         "Separately, section 11 lets the court award exemplary damages of up to %d NIS "
         "(2026 indexed) per passenger, with no proof of harm, for a KNOWING breach. "
@@ -335,7 +341,8 @@ def main():
     p.add_argument("--security-carveback", action="store_true",
                    help="Section 5(e): arrived 3h+ early, cooperated and was cleared, valid documents")
     p.add_argument("--exemption", default=None,
-                   help="Exemption reason if the airline claims one (e.g. extraordinary, iron_swords)")
+                   help="Exemption reason if the airline claims one (e.g. extraordinary). For the closed "
+                        "Iron Swords windows, check the ticketed flight date against SKILL_EN.md Step 5")
     p.add_argument("--ticket-type",
                    choices=("paid", "award", "free", "non_public", "unknown"),
                    default="unknown",

@@ -211,7 +211,8 @@ Result: Transfer compliance checklist with specific steps for US data transfer u
 
   **Use `--json` and use the exact key names.** Interactive mode reads stdin and cannot be driven
   by an agent. The valid keys are `record_count` (required), `has_sensitive`, `is_government`,
-  `is_health_finance`, `is_direct_marketing`, `is_credit_service`, `has_cross_border`. The script
+  `is_health_finance`, `is_direct_marketing`, `is_credit_service`, `has_cross_border`,
+  `is_data_broker`, and `authorized_users` (a number). The script
   now REFUSES an unrecognised key rather than defaulting it away: before this, passing `records`
   and `sensitive` instead of `record_count` and `has_sensitive` returned BASIC with 9 checklist
   items for a 150,000-record sensitive health database that in fact requires HIGH with 25, silently

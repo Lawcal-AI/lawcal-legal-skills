@@ -237,6 +237,10 @@ EXAMPLE = argparse.Namespace(
 
 
 def main():
+    # Hebrew text crashes a Windows console that is not set to UTF-8.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description="Build an Israeli freelancer service agreement skeleton")
     ap.add_argument("--provider"); ap.add_argument("--provider-id", dest="provider_id")
     ap.add_argument("--client"); ap.add_argument("--client-id", dest="client_id")

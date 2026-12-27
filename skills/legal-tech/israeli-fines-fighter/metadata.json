@@ -4,8 +4,8 @@
     "en": "Israeli Fines Fighter"
   },
   "display_description": {
-    "he": "ערעור על דוחות חנייה וקנסות תנועה בישראל. יוצר מכתבי ערעור בעברית עם נימוקים משפטיים, מסביר את חלון 30 הימים לבקשה לביטול (גם לחנייה וגם לתנועה) ואת חלון 90 הימים לבקשה להישפט, ומבהיר שהקנס לא 'מוכפל' אחרי 30 יום אלא מקבל תוספת של 50% רק מיום 90, ועוד 5% כל 6 חודשים. מכסה את שיטת הניקוד לפי חלק 14א' לתקנות התעבורה, את ההבדל בין בקשה לביטול, בקשה להישפט וערעור (ercaa), ואת מסלול הוצאה לפועל אחרי כשנה ללא תשלום. השתמשו כשמקבלים קנס חנייה או תנועה ורוצים לדעת אם כדאי לערער, איך לנסח את מכתב הערעור, ואיך להגיש אותו דרך פורטל המוניציפלי או דרך Tzav HaTzav של משרד התחבורה. לא מתאים לעבירות פליליות חמורות, תאונות דרכים עם נפגעים, נהיגה בשכרות, או סכסוכי ביטוח רכב.",
-    "en": "Appeal parking tickets and traffic fines in Israel. Generates Hebrew appeal letters with legal grounds, explains the 30-day cancellation-request window (bakasha le-bitul) for both parking and traffic, and the 90-day court-hearing window (bakasha le-hishafet), and corrects the myth that fines 'double' after 30 days: the actual rule is +50% surcharge starting at day 90, then +5% every 6 months. Covers the points system per Traffic Regulations Part 14A, the distinction between bakasha le-bitul, bakasha le-hishafet and ercaa (appeal of verdict), and the Hotza'a Lapoal collection track after roughly 12 months unpaid. Use when you receive a parking or traffic fine and want to know whether to appeal, how to draft the appeal letter, and how to submit it via the municipal portal or via Misrad Hatachburah's Tzav HaTzav online appeal portal. Do NOT use for serious criminal traffic offenses, accidents involving injuries, DUI cases, or auto-insurance disputes."
+    "he": "ערעור על דוחות חנייה, קנסות תנועה ודוחות נת\"צ בישראל. מכין טיוטות של מכתבי ערעור בעברית שאתם בודקים ומשלימים, עם הנימוקים שבחרתם, ומסביר את המסלול המנהלי לפי חוק הפרות תעבורה מינהליות שנכנס לתוקף מלא באוגוסט 2026: השגה תוך 30 יום, ערר לבית הדין לתעבורה תוך 90 יום או 30 יום אחרי החלטה בהשגה, ואין יותר בקשה להישפט בעבירות שעברו למסלול הזה. מסביר למה דוח נת\"צ אינו דוח חנייה, מה כדאי לדעת לפני שמבקשים אזהרה במקום קנס, ומתי אפשר לבקש פטור מתוספת פיגור. מכסה גם את חלון 30 הימים לבקשה לביטול ואת חלון 90 הימים לבקשה להישפט במסלול הפלילי, את שיטת הניקוד לפי חלק ז' לתקנות התעבורה, ואת הגבייה של קנס שלא שולם. השתמשו כשמקבלים קנס חנייה, תנועה או נת\"צ ורוצים לדעת אילו עילות ערעור קיימות, איך לנסח את מכתב הערעור, ולאן להגיש אותו. לא מתאים לעבירות פליליות חמורות, תאונות דרכים עם נפגעים, נהיגה בשכרות, או סכסוכי ביטוח רכב.",
+    "en": "Appeal parking tickets, traffic fines and bus-lane (nat\"z) tickets in Israel. Drafts Hebrew appeal letters that you check and complete, with the grounds you chose, and explains the administrative track under the Administrative Traffic Violations Law, fully in force since August 2026: hasagah within 30 days, arar to the traffic tribunal within 90 days or 30 days after a hasagah decision, and no request to be tried for offences on that track. Explains why a nat\"z ticket is not a parking ticket, what to know before asking for a warning instead of a fine, and when to ask for a waiver of the late-payment addition. Also covers the 30-day cancellation and 90-day court-hearing windows on the criminal track, the points system per Traffic Regulations Part 7, and the collection of unpaid fines. Use when you receive a parking, traffic or bus-lane fine and want to know which grounds for appeal exist, how to draft the letter, and where to file it. Do NOT use for serious criminal traffic offenses, accidents involving injuries, DUI cases, or auto-insurance disputes."
   },
   "tags": {
     "he": [
@@ -26,7 +26,7 @@
     ]
   },
   "author": "skills-il",
-  "version": "1.3.0",
+  "version": "1.6.4",
   "category": "legal-tech",
   "supported_agents": [
     "claude-code",
@@ -35,8 +35,5 @@
     "opencode",
     "openclaw",
     "gemini-cli"
-  ],
-  "openclaw": {
-    "install_url": "https://openclaw.com/skills/skills-il/legal-tech/israeli-fines-fighter"
-  }
+  ]
 }

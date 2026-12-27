@@ -4,14 +4,14 @@ Quick reference for the two-tier threshold condition structure under Takana 6 of
 
 ## Statutory conditions - Takana 6(a)
 
-These apply to every public tender. The issuing body has no discretion to waive them.
+These apply to tenders under the 1993 state regulations. Municipal, defense and higher-education tenders have their own regulations.
 
 | # | Condition | Hebrew | Documentation |
 |---|-----------|--------|---------------|
 | 1 | Registration in every legally required registry | רישום בכל מרשם המתנהל על פי דין | Certificate of registration (for example Rasham HaChavarot for companies), plus proof of active status |
 | 2 | Valid licenses required by law for the contract subject | קיום הרשיונות הנדרשים | Copy of each license, issued within the validity window |
 | 3 | Compliance with applicable official Israeli standards | עמידה בתקנים ישראליים רשמיים | Standards Institution of Israel (מכון התקנים) compliance document |
-| 4 | All certificates and declarations under Chok Asakot Gufim Tziburiim | קיומם של כל האישורים והתצהירים הנדרשים לפי חוק עסקאות גופים ציבוריים | Two items: proper bookkeeping and withholding certificate from the tax authority, plus the fair employment declaration |
+| 4 | All certificates and declarations under Chok Asakot Gufim Tziburiim | קיומם של כל האישורים והתצהירים הנדרשים לפי חוק עסקאות גופים ציבוריים | bookkeeping certificate (section 2), plus the declarations under sections 2ב and 2ב1 |
 | 5 | For labor intensive contracts: declaration on workers' rights | תצהיר שמירת זכויות עובדים | Signed declaration by the bidder and related parties |
 
 ## Discretionary conditions - Takana 6(b)
@@ -39,4 +39,4 @@ Set by the issuing body. Common categories:
 - **Vague wording** in a discretionary condition is often deliberate. Submit a clarification question in writing to pin it down.
 - **Combined conditions** (for example "experience AND turnover AND team size") must ALL be met simultaneously. Missing one disqualifies.
 - **Grandfathering language** (for example "was valid at the time of publication") requires date specific proof. Gather the evidence with a dated cover sheet.
-- **Related parties** language (בעלי זיקה) means the threshold applies to the group, not just the bidding entity. Map the corporate structure.
+- **Related parties** (בעלי זיקה): in some conditions the declarations and the no-conviction or no-fines tests also cover the bidder's related parties, so map the corporate structure and check each one. This does not let the bidder count their experience, unless the tender says otherwise (case law). To be safe, treat turnover and staff the same way: count another company's figures only if the tender expressly allows it; otherwise ask a clarification question.

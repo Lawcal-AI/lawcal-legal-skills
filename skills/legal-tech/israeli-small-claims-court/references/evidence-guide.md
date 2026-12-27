@@ -4,7 +4,7 @@ This reference provides detailed guidance on what evidence to collect and how to
 
 ## Types of Evidence
 
-Israeli small claims court accepts various forms of evidence. The judge has broad discretion in evaluating evidence and is not bound by the strict rules of evidence that apply in regular courts.
+Israeli small claims court accepts various forms of evidence. The court may accept evidence even if it would not be admissible in another court (Courts Law s.62(a)), and it is not bound by the procedure of other courts (s.62(b)).
 
 ### Documentary Evidence (Ra'ayot Michtviyot, ראיות מכתביות)
 
@@ -57,10 +57,10 @@ Israeli small claims court accepts various forms of evidence. The judge has broa
 
 | Type | When Needed | Cost Range | Notes |
 |------|-------------|-----------|-------|
-| Building inspector | Property defect or construction dispute | 500-2,000 NIS | Licensed engineer or building inspector |
-| Auto mechanic report | Vehicle repair dispute | 200-800 NIS | Independent mechanic, not the one who did the work |
-| Appraiser | Property value or damage valuation | 500-3,000 NIS | Licensed appraiser (shama'i mukhlat) |
-| Technology expert | Electronics or software dispute | 300-1,500 NIS | Certified professional |
+| Building inspector | Property defect or construction dispute | Ask for a written quote | Licensed engineer or building inspector |
+| Auto mechanic report | Vehicle repair dispute | Ask for a written quote | Independent mechanic, not the one who did the work |
+| Appraiser | Property value or damage valuation | Ask for a written quote | Licensed appraiser (shama'i mukhlat) |
+| Technology expert | Electronics or software dispute | Ask for a written quote | Certified professional |
 | Medical opinion | Personal injury claim | Varies | From treating physician or independent doctor |
 
 **Important**: Expert opinions carry significant weight with judges. If your claim involves a technical question (was the product defective? was the construction up to standard?), an expert opinion can make the difference between winning and losing.
@@ -70,7 +70,7 @@ Israeli small claims court accepts various forms of evidence. The judge has broa
 | Aspect | Details |
 |--------|---------|
 | Who can be a witness | Any person with direct knowledge of the relevant facts |
-| Written statement (Hatz'hara, הצהרה) | Witnesses can submit a written statement in advance |
+| Written statement (Hatz'hara, הצהרה) | Whether a written statement is accepted instead of live testimony is at the court's discretion; do not rely on it |
 | Oral testimony (Edut Be'al Peh) | Witnesses can testify in person at the hearing |
 | Number of witnesses | No strict limit, but 1-3 is typical for small claims |
 | Credibility factors | Direct observation, lack of bias, consistency with other evidence |
@@ -79,7 +79,8 @@ Israeli small claims court accepts various forms of evidence. The judge has broa
 - Witnesses should testify about **what they saw or heard directly**, not opinions or assumptions
 - Prepare witnesses by reviewing the facts (but never coach them on what to say)
 - Notify witnesses of the hearing date well in advance
-- If a witness cannot attend, a signed written statement (hatzh'ara) is acceptable
+- You invite your own witnesses. If one may not come, file a request with the court clerk to summon them at least 60 days before the hearing (the witness's full address, mobile phone if known, and why the testimony is needed); the requesting party deposits a witness fee the court sets (Judicial Authority filing page, Oct 2026)
+- A written statement instead of live testimony is not guaranteed to be accepted
 
 ## Organizing Your Evidence
 
@@ -119,7 +120,7 @@ Date        | Event
 2025-01-05  | Photographed apartment at move-out
 2025-01-10  | Sent email requesting deposit return
 2025-02-01  | Sent follow-up email (no response)
-2025-03-15  | 60 days passed, no deposit returned
+2025-03-01  | 60 days since the apartment was returned, no deposit
 2025-04-01  | Sent demand letter via registered mail
 2025-04-20  | Deadline in demand letter passed, no response
 2025-05-01  | Filed small claims case
@@ -165,6 +166,19 @@ Date        | Event
 
 ## Presenting Evidence in Court
 
+### Practical Hearing Tips
+
+| Tip | Details |
+|-----|---------|
+| Dress appropriately | Business casual; show respect for the court |
+| Be concise | Judges appreciate brief, clear presentations |
+| Stick to facts | Avoid emotional arguments; focus on evidence |
+| Address the judge | "Kvod HaShofet" (Your Honor) |
+| Bring all documents | Organized in a folder, tabbed for easy reference |
+| Arrive early | At least 30 minutes before scheduled time |
+| Be respectful to opponent | Judges notice hostile or aggressive behavior |
+| Accept mediation if offered | Often results in faster, mutually acceptable resolution |
+
 ### During Your Opening Statement
 
 1. Briefly describe the dispute (2-3 minutes)
@@ -202,4 +216,4 @@ Date        | Event
 | Website pages | Screenshot with URL and date, save as PDF | Web archive (archive.org) |
 | Phone recordings | Transfer to computer, note date and parties | Cloud backup |
 
-**Note on phone recordings**: Israeli law generally permits recording a conversation you are a party to (one-party consent). However, the admissibility and weight of such recordings in court is at the judge's discretion.
+**Note on phone recordings**: check the legality of a recording under the Secret Monitoring Law before relying on it. The small claims court may accept evidence that would be inadmissible elsewhere (Courts Law s.62(a)), and its weight is for the judge. Online filing requires audio or video on a USB drive with a transcript.

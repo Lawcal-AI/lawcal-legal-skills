@@ -1,16 +1,19 @@
 {
   "skill_slug": "israeli-flight-compensation",
   "schemaVersion": "1.0",
-  "generated_at": "2026-06-23",
+  "generated_at": "2026-07-26T16:56:25Z",
   "claims": [
     {
       "id": "amount-band-1-2026",
       "claim": "As of 2026, compensation for a flight up to 2,000 km is 1,530 NIS (1,530 ש\"ח) under the Aviation Services Law",
       "claim_type": "currency",
-      "source_url": "https://www.kolzchut.org.il/he/פיצוי_במקרה_של_טיסה_שהתבטלה",
-      "source_fetched_at": "2026-06-23T00:00:00Z",
-      "raw_snippet": "עד 2,000 ק\"מ: 1,530 ₪",
-      "confidence": "high"
+      "source_url": "https://www.kolzchut.org.il/he/פיצוי_במקרה_של_טיסה_שהמריאה_באיחור_או_שהוקדמה",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "עד 2,000 ק\"מ - 1,530 ₪.",
+      "confidence": "high",
+      "verified_via": "browser",
+      "verified_at": "2026-09-15",
+      "note": "Rendered in a real browser 2026-09-15 (curl is Cloudflare-blocked); location.href asserted equal to the requested URL and page title confirmed before reading; snippet copied from document.body.innerText."
     },
     {
       "id": "amount-band-2-2026",
@@ -18,8 +21,11 @@
       "claim_type": "currency",
       "source_url": "https://rotbaumlaw.com/חוק-טיבי/",
       "source_fetched_at": "2026-06-23T00:00:00Z",
-      "raw_snippet": "2,000-4,500 ק\"מ: 2,450 ₪",
-      "confidence": "high"
+      "raw_snippet": "טבלת פיצויים לפי חוק טיבי לשנת 2026 גובה הפיצוי לפי חוק טיבי נקבע לפי מרחק הטיסה: מרחק הטיסה סכום הפיצוי דוגמאות ליעדים עד 2,000 ק״מ 1,530 ₪ אתונה, לרנקה, בוקרשט 2,000–4,500 ק״מ 2,450 ₪ לונדון, פריז, ברלין, אמסטרדם מעל 4,500 ק״מ 3,670 ₪ ניו יורק, בנגקוק, טורונטו סכומי הפיצוי מתעדכנים מעת לעת, ולכן לפני הגשת תביעה או פנייה לחברת התעופה מומלץ לוודא את הסכומים המעודכנים למועד הרלוונטי. למידע נוסף באתר משרד התחבורה .",
+      "confidence": "high",
+      "verified_via": "cited page fetched and confirmed to contain \"2,000\"; snippet replaced with the page's own wording around it",
+      "verified_at": "2026-08-18",
+      "fetched_at": "2026-08-18"
     },
     {
       "id": "amount-band-3-2026",
@@ -27,17 +33,23 @@
       "claim_type": "currency",
       "source_url": "https://rotbaumlaw.com/חוק-טיבי/",
       "source_fetched_at": "2026-06-23T00:00:00Z",
-      "raw_snippet": "מעל 4,500 ק\"מ: 3,670 ₪",
-      "confidence": "high"
+      "raw_snippet": "גובה הפיצוי לפי חוק טיבי נקבע לפי מרחק הטיסה: מרחק הטיסה סכום הפיצוי דוגמאות ליעדים עד 2,000 ק״מ 1,530 ₪ אתונה, לרנקה, בוקרשט 2,000–4,500 ק״מ 2,450 ₪ לונדון, פריז, ברלין, אמסטרדם מעל 4,500 ק״מ 3,670 ₪ ניו יורק, בנגקוק, טורונטו סכומי הפיצוי מתעדכנים מעת לעת, ולכן לפני הגשת תביעה או פנייה לחברת התעופה מומלץ לוודא את הסכומים המעודכנים למועד הרלוונטי. למידע נוסף באתר משרד התחבורה . חוק טיבי ביטול טיסה כאשר חברת תעופה מבטלת טיסה, הנוסע עשוי להיות זכאי לפיצוי כספי לפי חוק טיבי, וכן להחזר כספי או לטיסה חלופית.",
+      "confidence": "high",
+      "verified_via": "cited page fetched and confirmed to contain \"4,500\"; snippet replaced with the page's own wording around it",
+      "verified_at": "2026-08-18",
+      "fetched_at": "2026-08-18"
     },
     {
       "id": "amounts-three-bands",
       "claim": "The three statutory compensation amounts are 1,530 NIS, 2,450 NIS, or 3,670 NIS depending on the distance between origin and destination",
       "claim_type": "currency",
-      "source_url": "https://www.kolzchut.org.il/he/פיצוי_במקרה_של_טיסה_שהתבטלה",
-      "source_fetched_at": "2026-06-23T00:00:00Z",
-      "raw_snippet": "1,530 ₪, 2,450 ₪ או 3,670 ₪, בהתאם למרחק שבין מקום היציאה למקום היעד",
-      "confidence": "high"
+      "source_url": "https://www.kolzchut.org.il/he/פיצוי_במקרה_של_טיסה_שהמריאה_באיחור_או_שהוקדמה",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "עד 2,000 ק\"מ - 1,530 ₪.\nעד 4,500 ק\"מ - 2,450 ₪.\nמעל 4,500 ק\"מ - 3,670 ₪.",
+      "confidence": "high",
+      "verified_via": "browser",
+      "verified_at": "2026-09-15",
+      "note": "Rendered in a real browser 2026-09-15 (curl is Cloudflare-blocked); location.href asserted equal to the requested URL and page title confirmed before reading; snippet copied from document.body.innerText."
     },
     {
       "id": "cpi-annual-update",
@@ -45,8 +57,11 @@
       "claim_type": "currency",
       "source_url": "https://www.nevo.co.il/law_html/law00/119611.htm",
       "source_fetched_at": "2026-06-23T00:00:00Z",
-      "raw_snippet": "הסכומים הנקובים בחוק זה יעודכנו ב-1 בינואר בכל שנה בהתאם לשיעור עליית המדד החדש לעומת המדד הבסיסי, ויעוגלו לסכום הקרוב שהוא מכפלה של עשרה שקלים חדשים",
-      "confidence": "high"
+      "raw_snippet": "עדכון סכומים 13. הסכומים הנקובים בחוק זה יעודכנו ב-1 בינואר בכל שנה (בסעיף זה – יום העדכון) בהתאם לשיעור עליית המדד החדש לעומת המדד הבסיסי, ויעוגלו לסכום הקרוב שהוא מכפלה של עשרה שקלים חדשים; המנהל הכללי של משרד התחבורה התשתיות הלאומיות והבטיחות בדרכים יפרסם את הסכומים המעודכנים בהודעה ברשומות ובאתר האינטרנט של המשרד; בסעיף קטן זה – \" המדד החדש \" – המדד שפורסם לאחרונה בחודש נובמבר שלפני יום העדכון; \" המדד הבסיסי \" – המדד שפורסם בחודש ינואר 2012; \" מדד \" – מדד המחירים לצרכן שמפרסמת הלשכה",
+      "confidence": "high",
+      "verified_via": "source fetched and the passage copied verbatim from the cited page",
+      "verified_at": "2026-08-18",
+      "fetched_at": "2026-08-18"
     },
     {
       "id": "delay-8h-cancellation",
@@ -63,26 +78,30 @@
       "claim_type": "threshold",
       "source_url": "https://www.elal.com/SiteCollectionDocuments/About-ELAL/Passengers-Rights/Aviation-Services-Law-HE-200918.pdf",
       "source_fetched_at": "2026-06-23T00:00:00Z",
-      "raw_snippet": "במקרה של עיכוב בטיסה העולה על שעתיים ופחות מחמש שעות א) מזון ומשקאות ביחס סביר לזמן ההמתנה",
-      "confidence": "high"
+      "raw_snippet": ".2טיסה שהמריאה באיחור 2.1במקרה של עיכוב בטיסה העולה על שעתיים ופחות מחמש שעות ,מהמועד הנקוב בכרטיס הטיסה ,הנך זכאי לקבל את השירותים הבאים ללא תשלום (לרבות בדרך של החזר כספי כנגד הצגת קבלות בסכומים סבירים בהתאם לנסיבות העניין): א) מזון ומשקאות ביחס סביר לזמן ההמתנה ב) שתי שיחות טלפון וכן משלוח הודעה באמצעות פקס/אי מייל. 2.2אם העיכוב בטיסה נמשך יותר מחמש שעות ופחות משמונה שעות הנך זכאי ,בנוסף לשירותים המנויים בסעיף 2.",
+      "confidence": "high",
+      "verified_via": "source fetched and the passage copied verbatim from the cited page",
+      "verified_at": "2026-08-18",
+      "fetched_at": "2026-08-18"
     },
     {
       "id": "delay-5h-accommodation",
-      "claim": "A delay of more than 5 hours and under 8 hours adds accommodation and ground transport, or a choice of refund or alternative flight",
+      "claim": "A delay of 5 hours and under 8 hours entitles the passenger to a refund or an alternative ticket at their choice; lodging and ground transport are owed only where the passenger was offered and accepted an alternative flight departing the following day. Where the delay was caused by a protected strike or lockout the entitlement is a refund plus food and communication services.",
       "claim_type": "threshold",
-      "source_url": "https://www.elal.com/SiteCollectionDocuments/About-ELAL/Passengers-Rights/Aviation-Services-Law-HE-200918.pdf",
-      "source_fetched_at": "2026-06-23T00:00:00Z",
-      "raw_snippet": "אם העיכוב בטיסה נמשך יותר מחמש שעות ופחות משמונה שעות הנך זכאי בנוסף תהא זכאי גם לסידורי לינה ותחבורה יבשתית",
+      "source_url": "https://he.wikisource.org/wiki/חוק_שירותי_תעופה_(פיצוי_וסיוע_בשל_ביטול_טיסה_או_שינוי_בתנאיה)",
+      "source_fetched_at": "2026-07-26T16:56:25Z",
+      "raw_snippet": "נוסע שהונפק לו כרטיס טיסה לטיסה שהמריאה באיחור של חמש שעות ופחות משמונה שעות מהמועד הנקוב בכרטיס הטיסה זכאי להשבת תמורה או לכרטיס טיסה חלופי, לפי בחירתו; נוסע שהוצע לו כרטיס טיסה חלופי לטיסה שאמורה להמריא ביום שלמחרת ובחר לקבלו, זכאי לקבל גם שירותי לינה ושירותי הסעה",
       "confidence": "high"
     },
     {
       "id": "communication-services",
       "claim": "Communication services are defined as up to 2 phone calls plus one fax or email message, at the passenger's choice",
       "claim_type": "threshold",
-      "source_url": "https://www.kolzchut.org.il/he/פיצוי_במקרה_של_טיסה_שהמריאה_באיחור_או_שהוקדמה",
-      "source_fetched_at": "2026-06-23T00:00:00Z",
-      "raw_snippet": "שירותי תקשורת (שתי שיחות טלפון ומשלוח הודעה באמצעות פקס או דואר אלקטרוני, לפי בחירת הנוסע)",
-      "confidence": "high"
+      "source_url": "https://www.nevo.co.il/law_html/law00/119611.htm",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "שתי שיחות טלפון, וכן משלוח הודעה באמצעות פקסימיליה או דואר אלקטרוני לפי בחירת הנוסע (בחוק זה – שירותי תקשורת)",
+      "confidence": "high",
+      "note": "Repointed 2026-09-15 from Kol Zchut (Cloudflare-blocked, snippet not found) to the statute text on Nevo, sections 19 and 4(a)(1)(d); snippet copied verbatim from the fetched page."
     },
     {
       "id": "fifty-percent-reduction",
@@ -99,17 +118,21 @@
       "claim_type": "threshold",
       "source_url": "https://www.nevo.co.il/law_html/law00/119611.htm",
       "source_fetched_at": "2026-06-23T00:00:00Z",
-      "raw_snippet": "עד שעתיים אם הטיסה היא במרחק שאינו עולה על 2,000 ק\"מ; עד שלוש שעות אם הטיסה היא במרחק שאינו עולה על 4,500 ק\"מ; עד ארבע שעות אם הטיסה היא במרחק העולה על 4,500 ק\"מ",
-      "confidence": "high"
+      "raw_snippet": "סעיף קטן (א)(3), ובלבד שהאיחור במועד הנחיתה ביעד הסופי של הנוסע לעומת המועד המקורי לנחיתה באותו יעד הוא כמפורט להלן: (1) עד שעתיים – אם הטיסה היא במרחק שאינו עולה על 2,000 ק\"מ; (2) עד שלוש שעות – אם הטיסה היא במרחק שאינו עולה על 4,500 ק\"מ; (3) עד ארבע שעות – אם הטיסה היא במרחק העולה על 4,500 ק\"מ.",
+      "confidence": "high",
+      "verified_via": "source fetched and the passage copied verbatim from the cited page",
+      "verified_at": "2026-08-18",
+      "fetched_at": "2026-08-18"
     },
     {
       "id": "cancellation-14-days",
       "claim": "A cancellation triggers compensation when notice is given less than 14 days before the scheduled departure and no qualifying alternative is offered",
       "claim_type": "threshold",
-      "source_url": "https://rotbaumlaw.com/חוק-שירותי-תעופה/",
-      "source_fetched_at": "2026-06-23T00:00:00Z",
-      "raw_snippet": "כאשר חברת התעופה מבטלת את הטיסה פחות מ-14 ימים לפני מועד ההמראה הנקוב ואינה מציעה חלופה העומדת בתנאי החוק",
-      "confidence": "high"
+      "source_url": "https://www.nevo.co.il/law_html/law00/119611.htm",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "14 ימים לפחות לפני מועד הטיסה הנקוב בכרטיס הטיסה",
+      "confidence": "high",
+      "note": "Section 6(c)(1), statute text on Nevo, read 2026-09-15."
     },
     {
       "id": "scope-departing-arriving",
@@ -124,10 +147,11 @@
       "id": "limitation-4-years",
       "claim": "The limitation period for a claim under the Aviation Services Law is 4 years from when the cause of entitlement arose",
       "claim_type": "date",
-      "source_url": "https://www.kolzchut.org.il/he/פיצוי_במקרה_של_טיסה_שהתבטלה",
-      "source_fetched_at": "2026-06-23T00:00:00Z",
-      "raw_snippet": "תקופת ההתיישנות של תביעה לפי החוק היא ארבע שנים",
-      "confidence": "high"
+      "source_url": "https://www.nevo.co.il/law_html/law00/119611.htm",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "תקופת ההתיישנות של תביעה בשל הפרת הוראות חוק זה היא ארבע שנים מיום שנוצרה עילה מזכה",
+      "confidence": "high",
+      "note": "Repointed 2026-09-15 from Kol Zchut (Cloudflare-blocked, snippet not found) to the statute text on Nevo, sections 19 and 4(a)(1)(d); snippet copied verbatim from the fetched page."
     },
     {
       "id": "denied-boarding",
@@ -135,8 +159,11 @@
       "claim_type": "law",
       "source_url": "https://www.elal.com/SiteCollectionDocuments/About-ELAL/Passengers-Rights/Aviation-Services-Law-HE-200918.pdf",
       "source_fetched_at": "2026-06-23T00:00:00Z",
-      "raw_snippet": "אם נדחית מטיסה ולא הסכמת לוותר מרצונך על מקומך בטיסה כי אז תהא זכאי להטבות וכן לבקש בכתב קבלת פיצוי כספי הקבוע בתוספת הראשונה לחוק",
-      "confidence": "high"
+      "raw_snippet": "אנו נשתדל להימנע מהצורך לדחות נוסעים מטיסה על ידי כך שנציע לנוסעים את האפשרות לוותר מרצון על מקומם בטיסה בתמורה שתוסכם בינינו. 5.2אם נדחית מטיסה ולא הסכמת לוותר מרצונך על מקומך בטיסה כי אז תהא זכאי להטבות המפורטות בסעיף 3.1לעיל ,וכן לבקש בכתב קבלת פיצוי כספי הקבוע בתוספת הראשונה לחוק (כאשר החברה רשאית להפחית סכום זה במחצית ,וזאת בכפוף למועדים ולתנאים הקבועים בחוק). 5.",
+      "confidence": "high",
+      "verified_via": "source fetched and the passage copied verbatim from the cited page",
+      "verified_at": "2026-08-18",
+      "fetched_at": "2026-08-18"
     },
     {
       "id": "denied-boarding-exemptions",
@@ -144,8 +171,11 @@
       "claim_type": "law",
       "source_url": "https://www.elal.com/SiteCollectionDocuments/About-ELAL/Passengers-Rights/Aviation-Services-Law-HE-200918.pdf",
       "source_fetched_at": "2026-06-23T00:00:00Z",
-      "raw_snippet": "לא תהא זכאי להטבות האמורות אם לא ניתן להטיסך בשל טעמי ביטחון בשל מצבך הבריאותי בשל חשש לפגיעה בבטיחות הטיסה או אם אין בידך מסמכי נסיעה נאותים",
-      "confidence": "high"
+      "raw_snippet": "5.3מובהר כי לא תהא זכאי להטבות האמורות אם לא ניתן להטיסך בשל טעמי ביטחון (למעט אם התקיימו הסייגים המפורטים בחוק) ,בשל מצבך הבריאותי ,בשל חשש לפגיעה בבטיחות הטיסה או אם אין בידך מסמכי נסיעה נאותים. .6שינוי בתנאי כרטיס הטיסה 6.1אם הוחלט להעבירך למחלקה ברמה גבוהה מזו הנקובה בכרטיס הטיסה שהונפק לך, לא ידרש ממך תשלום נוסף בשל העברה כאמור. 6.",
+      "confidence": "high",
+      "verified_via": "source fetched and the passage copied verbatim from the cited page",
+      "verified_at": "2026-08-18",
+      "fetched_at": "2026-08-18"
     },
     {
       "id": "extraordinary-circumstances",
@@ -161,18 +191,24 @@
       "claim": "For domestic Israeli flights a delay of more than 3 hours is treated as a cancellation, a different threshold from the 8-hour international rule",
       "claim_type": "threshold",
       "source_url": "https://www.kolzchut.org.il/he/פיצוי_במקרה_של_טיסה_שהמריאה_באיחור_או_שהוקדמה",
-      "source_fetched_at": "2026-06-23T00:00:00Z",
-      "raw_snippet": "טיסות פנים-ארציות: עד 3 שעות - אין פיצוי; מעל 3 שעות - נחשבת לביטול טיסה",
-      "confidence": "medium"
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "הטבות במקרה של עיכוב בטיסת פנים לפי החוק הישראלי\nעיכוב של עד 3 שעות - לא יינתן פיצוי.\nעיכוב של למעלה מ- 3 שעות - ייחשב לביטול טיסה ויחולו ההוראות המפורטות כאן.",
+      "confidence": "medium",
+      "verified_via": "browser",
+      "verified_at": "2026-09-15",
+      "note": "Rendered in a real browser 2026-09-15 (curl is Cloudflare-blocked); location.href asserted equal to the requested URL and page title confirmed before reading; snippet copied from document.body.innerText."
     },
     {
       "id": "iron-swords-exemption",
       "claim": "Amendment No. 2 (Iron Swords) exempts airlines from the monetary compensation obligation for specific war-period flight-date ranges, while assistance, refund, and alternative-flight obligations still apply",
       "claim_type": "date",
-      "source_url": "https://rotbaumlaw.com/חוק-טיבי/",
-      "source_fetched_at": "2026-06-23T00:00:00Z",
-      "raw_snippet": "תיקון מס' 2 ('חרבות ברזל'), הפוטר חברות תעופה מפיצוי בגין טיסות שבוטלו או התעכבו במועדים",
-      "confidence": "medium"
+      "source_url": "https://fs.knesset.gov.il/25/law/25_lsr_5694585.pdf",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "שלושה ימים לפחות לפני מועד הטיסה הנקוב בכרטיס",
+      "confidence": "medium",
+      "verified_via": "pdf",
+      "verified_at": "2026-09-15",
+      "note": "Knesset law booklet of Amendment No. 2, text extracted with pdftotext 2026-09-15. Subsection (a) lists four windows: 7.10.2023-30.11.2023, 12.4.2024-18.4.2024, 3.8.2024-8.8.2024, 1.10.2024-5.10.2024. Subsection (b) adds 1.12.2023-29.2.2024 only where the operator proves notice of at least three days (snippet). Subsection (c) preserves judgments given before commencement."
     },
     {
       "id": "refund-21-days",
@@ -198,8 +234,11 @@
       "claim_type": "percentage",
       "source_url": "https://www.nevo.co.il/law_html/law00/119611.htm",
       "source_fetched_at": "2026-06-23T00:00:00Z",
-      "raw_snippet": "פיצוי כספי בשל שינוי בתנאי כרטיס הטיסה. השיעור ממחיר כרטיס הטיסה ששילם הנוסע: העברה ממחלקה ראשונה למחלקת עסקים 60% ; העברה ממחלקת עסקים למחלקת תיירים 80% ; העברה ממחלקה ראשונה למחלקת תיירים 90% ; העברה ממחלקה ראשונה או ממחלקת עסקים למחלקת תיירים, בטיסה למרחק העולה על 4,500 ק\"מ 100%",
-      "confidence": "high"
+      "raw_snippet": "יס הטיסה ששילם הנוסע העברה ממחלקה ראשונה למחלקת עסקים 60% העברה ממחלקת עסקים למחלקת תיירים 80% העברה ממחלקה ראשונה למחלקת תיירים 90% העברה ממחלקה ראשונה או ממחלקת עסקים למחלקת תיירים, בטיסה למרחק העולה על 4,500 ק\"מ 100% תוספת שלישית (סעיף 3(ב)(3)) מחיר כרטיס טיסה שהונפק כחלק מחבילת תיור מרחק הטיסה בכיוון אחד (בק\"מ) עד 2,000 עד 4,500 מעל 4,500 סוג הטיסה וסוג מחלקת השירות מחיר (בשקלים חדשים) טיסת שכר או טיסה סדירה במחלקת תיירים 920 1,840 3,060 טיסה סדירה במחלקת עסקים 2,450 4,280 7,650 טיסה סדירה במחלקה ראשונה 4,900 8,570 15,300",
+      "confidence": "high",
+      "verified_via": "source fetched and the passage copied verbatim from the cited page",
+      "verified_at": "2026-08-18",
+      "fetched_at": "2026-08-18"
     },
     {
       "id": "early-departure-tiers",
@@ -207,17 +246,11 @@
       "claim_type": "threshold",
       "source_url": "https://www.nevo.co.il/law_html/law00/119611.htm",
       "source_fetched_at": "2026-06-23T00:00:00Z",
-      "raw_snippet": "נוסע שהונפק לו כרטיס טיסה לטיסה שמועד המראתה הוקדם ביותר מחמש שעות ולא יותר משמונה שעות, וקיבל הודעה על כך ממפעיל הטיסה פחות מ-14 ימים לפני מועד הטיסה הנקוב בכרטיס הטיסה, יהיה זכאי להשבת תמורה או לכרטיס טיסה חלופי, לפי בחירתו",
-      "confidence": "high"
-    },
-    {
-      "id": "regulator-caa",
-      "claim": "The Civil Aviation Authority of Israel is the authority that enforces the Aviation Services Law and receives passenger complaints",
-      "claim_type": "law",
-      "source_url": "https://www.gov.il/he/departments/civil_aviation_authority_of_israel",
-      "source_fetched_at": "2026-06-23T00:00:00Z",
-      "raw_snippet": "רשות התעופה האזרחית אחראית על יישום חוק שירותי תעופה",
-      "confidence": "medium"
+      "raw_snippet": "טיסה שמועד המראתה הוקדם 8. (א) נוסע שהונפק לו כרטיס טיסה לטיסה שמועד המראתה הוקדם ביותר מחמש שעות ולא יותר משמונה שעות, וקיבל הודעה על כך ממפעיל הטיסה, מהמארגן או מנותן שירות סוכנות הנסיעות פחות מ-14 ימים לפני מועד הטיסה הנקוב בכרטיס הטיסה, יהיה זכאי להשבת תמורה או לכרטיס טיסה חלופי, לפי בחירתו.",
+      "confidence": "high",
+      "verified_via": "source fetched and the passage copied verbatim from the cited page",
+      "verified_at": "2026-08-18",
+      "fetched_at": "2026-08-18"
     },
     {
       "id": "consumer-council-source",
@@ -225,17 +258,527 @@
       "claim_type": "url",
       "source_url": "https://www.consumers.org.il/category/aviation-law-benefits",
       "source_fetched_at": "2026-06-23T00:00:00Z",
-      "raw_snippet": "https://www.consumers.org.il/category/aviation-law-benefits",
-      "confidence": "medium"
+      "raw_snippet": "is enabled for purposes of website accessibility 18/08/2026 אודות המועצה פייסבוק ערוץ יוטיוב English مجلس المستهلك הגשת תלונה צור קשר פורום המועצה מכתבים להורדה חוק הפקדון מידע כללי שירותים ומידע פרסומים חוק ומשפט חינוך לצרכנות מי אנחנו?",
+      "confidence": "medium",
+      "verified_via": "source re-fetched and decoded correctly (PDF via pdftotext, HTML with its declared encoding); snippet copied from the result",
+      "verified_at": "2026-08-18",
+      "fetched_at": "2026-08-18"
     },
     {
       "id": "bgn-flights-mcp",
-      "claim": "Ben Gurion Airport real-time arrivals and departures are available from the Israel Airports Authority data feed (used to evidence a flight delay or cancellation)",
+      "claim": "The Israel Airports Authority (רשות שדות התעופה) publishes a public flights dataset ('מאגר טיסות') on data.gov.il, refreshed every 15 minutes, which can be used to evidence a flight delay or cancellation.",
       "claim_type": "url",
-      "source_url": "https://www.iaa.gov.il/",
+      "source_url": "https://data.gov.il/api/3/action/package_show?id=flydata",
       "source_fetched_at": "2026-06-23T00:00:00Z",
-      "raw_snippet": "https://www.iaa.gov.il/",
-      "confidence": "medium"
+      "raw_snippet": "\"author_email\": \"dassib@iaa.gov.il\"",
+      "confidence": "medium",
+      "fetched_at": "2026-08-11",
+      "verified_via": "curl",
+      "verified_at": "2026-08-11",
+      "source_note": "CKAN package \"flydata\" (מאגר טיסות), publisher רשות שדות התעופה, notes \"מאגר הטיסות מתעדכן כל 15 דקות\"; the Hebrew values are \\u-escaped in the raw JSON, the maintainer email identifies the IAA as the publisher."
+    },
+    {
+      "id": "domestic-amounts-2026",
+      "claim": "Domestic Israeli flight compensation is set by separate regulations, not the international distance bands: 300 NIS on the Tel Aviv (Sde Dov) / Ben Gurion / Haifa to Eilat routes, 180 NIS on Sde Dov to Ein Yahav or Rosh Pina (Mahanayim), and 240 NIS on any other domestic route (2026 indexed figures).",
+      "claim_type": "currency",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_שירותי_תעופה_(פיצוי_וסיוע_בשל_ביטול_טיסה_או_שינוי_בתנאיה)_(טיסות_פנים-ארציות)",
+      "source_fetched_at": "2026-07-26T16:41:23Z",
+      "raw_snippet": "(1) בקו שבין תל אביב (שדה דב), נמל התעופה בן גוריון או חיפה לבין אילת – 250 שקלים חדשים (מתואם לשנת 2013; בשנת 2026, 300 ש\"ח) ; (2) בקו שבין תל אביב (שדה דב) לבין עין יהב או ראש פינה (מחניים) – 150 שקלים חדשים (מתואם לשנת 2013; בשנת 2026, 180 ש\"ח) ; (3) בכל קו אחר – 200 שקלים חדשים (מתואם לשנת 2013; בשנת 2026, 240 ש\"ח)",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compensation-table.md",
+        "scripts/compensation_calc.py"
+      ]
+    },
+    {
+      "id": "domestic-cancellation-3h",
+      "claim": "A domestic flight counts as cancelled if it did not operate, or departed at least 3 hours after the time on the ticket.",
+      "claim_type": "threshold",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_שירותי_תעופה_(פיצוי_וסיוע_בשל_ביטול_טיסה_או_שינוי_בתנאיה)_(טיסות_פנים-ארציות)",
+      "source_fetched_at": "2026-07-26T16:41:23Z",
+      "raw_snippet": "(2) טיסה שהמריאה באיחור של שלוש שעות לפחות מהמועד הנקוב בכרטיס הטיסה",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compensation-table.md"
+      ]
+    },
+    {
+      "id": "exemplary-damages-s11",
+      "claim": "Section 11 (סעיף 11): Under section 11 the court may award exemplary damages independent of harm, up to 10,000 NIS (10,000 ש\"ח) as written in the statute and 12,240 NIS as indexed for 2026, where it finds a knowing breach of sections 5, 6, 7, 8, 9(b) or 10. בעברית: סעיף 11 לחוק. The heads are Section 5 (denied boarding), Section 6 (cancellation), Section 7 (delay), Section 8 (early departure), Section 9(b) (downgrade) and Section 10.",
+      "claim_type": "currency",
+      "source_url": "https://he.wikisource.org/wiki/חוק_שירותי_תעופה_(פיצוי_וסיוע_בשל_ביטול_טיסה_או_שינוי_בתנאיה)",
+      "source_fetched_at": "2026-07-26T16:41:23Z",
+      "raw_snippet": "בית המשפט רשאי לפסוק לנוסע שהונפק לו כרטיס טיסה פיצויים שאינם תלויים בנזק (בסעיף זה – פיצויים לדוגמה), בסכום שלא יעלה על 10,000 שקלים חדשים (מתואם לשנת 2012; בשנת 2026, 12,240 ש\"ח) , אם מצא כי נעשה ביודעין אחד מאלה",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compensation-table.md",
+        "scripts/compensation_calc.py"
+      ]
+    },
+    {
+      "id": "ticket-type-exclusion-s2b2",
+      "claim": "A passenger is not entitled to benefits if the ticket was received without payment or bought at a special fare not available to the public directly or indirectly, unless it was issued by virtue of membership in an operator's or organizer's benefits programme. בעברית: סעיף 2(ב)(2) לחוק.",
+      "claim_type": "eligibility",
+      "source_url": "https://he.wikisource.org/wiki/חוק_שירותי_תעופה_(פיצוי_וסיוע_בשל_ביטול_טיסה_או_שינוי_בתנאיה)",
+      "source_fetched_at": "2026-07-26T16:41:23Z",
+      "raw_snippet": "אם קיבל את כרטיס הטיסה בלא תשלום או אם כרטיס הטיסה נרכש בתעריף מיוחד שלא ניתן לציבור במישרין או בעקיפין, אלא אם כן הכרטיס הונפק לו מתוקף חברותו בתכנית למתן הטבות של מפעיל טיסה או מארגן",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compensation-table.md"
+      ]
+    },
+    {
+      "id": "three-exemption-grounds-s6e",
+      "claim": "Section 6(e) gives the carrier three exemption grounds from the monetary compensation, and the carrier bears the burden of proving one: extraordinary circumstances outside its control that it could not have prevented, a protected strike or lockout, or cancellation to avoid desecration of Shabbat or a holiday. בעברית: סעיף 6(ה) לחוק, וההפניה בסעיף 8(ב)(1). Section 8(b)(1), which governs early departure of more than eight hours, cross-references only grounds (1) and (2), so ground (3) does not defeat an early-departure claim.",
+      "claim_type": "legal-reference",
+      "source_url": "https://he.wikisource.org/wiki/חוק_שירותי_תעופה_(פיצוי_וסיוע_בשל_ביטול_טיסה_או_שינוי_בתנאיה)",
+      "source_fetched_at": "2026-07-26T16:41:23Z",
+      "raw_snippet": "נוסע שטיסתו בוטלה לא יהיה זכאי לפיצוי כספי כאמור בתוספת הראשונה , אם מפעיל הטיסה או המארגן הוכיח כי התקיים אחד מאלה: (1) הטיסה בוטלה בשל נסיבות מיוחדות שלא היו בשליטתו, וגם אם היה עושה כל אשר ביכולתו – לא היה יכול למנוע את ביטולה בשל אותן נסיבות; (2) הטיסה בוטלה בשל שביתה או השבתה מוגנות; (3) הטיסה בוטלה כדי להימנע מחילול שבת או חג.",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compensation-table.md",
+        "scripts/compensation_calc.py"
+      ]
+    },
+    {
+      "id": "foreign-law-interaction-s16",
+      "claim": "Section 16 (שמירת דינים) preserves a passenger's rights under any other law, including the right to compensation under any law. בעברית: סעיף 16 לחוק.",
+      "claim_type": "legal-reference",
+      "source_url": "https://he.wikisource.org/wiki/חוק_שירותי_תעופה_(פיצוי_וסיוע_בשל_ביטול_טיסה_או_שינוי_בתנאיה)",
+      "source_fetched_at": "2026-07-26T16:41:23Z",
+      "raw_snippet": "16. שמירת דינים אין בהוראות חוק זה כדי לגרוע מהוראות כל דין, ובכלל זה מזכותו של נוסע לפיצוי לפי כל דין.",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compensation-table.md"
+      ]
+    },
+    {
+      "id": "foreign-law-interaction-s20",
+      "claim": "Section 20 provides that a passenger who received a benefit under foreign law for the same qualifying circumstances is not entitled to a benefit of the same type under this law. בעברית: סעיף 20 לחוק.",
+      "claim_type": "legal-reference",
+      "source_url": "https://he.wikisource.org/wiki/חוק_שירותי_תעופה_(פיצוי_וסיוע_בשל_ביטול_טיסה_או_שינוי_בתנאיה)",
+      "source_fetched_at": "2026-07-26T16:41:23Z",
+      "raw_snippet": "20. סייג לזכאות בשל קבלת הטבה לפי דין זר נוסע שקיבל הטבה לפי דין זר בשל נסיבות המקימות עילה מזכה, לא יהיה זכאי להטבות לפי חוק זה מאותו סוג שקיבל כאמור.",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compensation-table.md"
+      ]
+    },
+    {
+      "id": "domestic-deferred-to-regulations-s18",
+      "claim": "Section 18 applies the law to domestic flights with necessary changes, but provides that monetary compensation for a domestic passenger is given only under regulations set by the Minister. בעברית: סעיף 18 לחוק.",
+      "claim_type": "legal-reference",
+      "source_url": "https://he.wikisource.org/wiki/חוק_שירותי_תעופה_(פיצוי_וסיוע_בשל_ביטול_טיסה_או_שינוי_בתנאיה)",
+      "source_fetched_at": "2026-07-26T16:41:23Z",
+      "raw_snippet": "הוראות חוק זה יחולו, בשינויים המחויבים, גם על נוסע בטיסה שנקודת המוצא והיעד הסופי שלה נמצאים בשטח מדינת ישראל, ואולם לא יינתן פיצוי כספי לנוסע כאמור אלא לפי הוראות שקבע השר",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compensation-table.md"
+      ]
+    },
+    {
+      "id": "third-schedule-package-prices",
+      "claim": "The Third Schedule sets the deemed ticket price for a ticket issued as part of a package tour, by distance band and class. Charter or scheduled economy: 920 NIS, 1,840 NIS, 3,060 NIS. Scheduled business: 2,450 NIS, 4,280 NIS, 7,650 NIS. Scheduled first class: 4,900 NIS, 8,570 NIS, 15,300 NIS.",
+      "claim_type": "currency",
+      "source_url": "https://www.nevo.co.il/law_html/law00/119611.htm",
+      "source_fetched_at": "2026-07-26T16:41:23Z",
+      "raw_snippet": "תוספת שלישית (סעיף 3(ב)(3)) מחיר כרטיס טיסה שהונפק כחלק מחבילת תיור מרחק הטיסה בכיוון אחד (בק\"מ) עד 2,000 עד 4,500 מעל 4,500 סוג הטיסה וסוג מחלקת השירות מחיר (בשקלים חדשים) טיסת שכר או טיסה סדירה במחלקת תיירים 920 1,840 3,060 טיסה סדירה במחלקת עסקים 2,450 4,280 7,650 טיסה סדירה במחלקה ראשונה 4,900 8,570 15,300",
+      "verified_via": "browser",
+      "verified_at": "2026-07-26T16:41:23Z",
+      "appears_in": [
+        "references/compensation-table.md"
+      ]
+    },
+    {
+      "id": "emergency-order-s9a",
+      "claim": "Section 9א lets the Minister of Transport, where a special situation has been declared and in force more than 14 days, and after consulting the Minister of Economy and with Knesset Economy Committee approval, issue an order that limits lodging to no fewer than two nights, alters the alternative-ticket entitlement including a ticket from a different origin or to a different destination, shortens the advance-notice period to less than 14 days but not less than three days, or negates the monetary compensation. The determining period may not exceed 60 days, or 45 days where compensation is negated, and it ends if the declaration is cancelled or lapses. בעברית: סעיף 9א לחוק.",
+      "claim_type": "legal-reference",
+      "source_url": "https://he.wikisource.org/wiki/חוק_שירותי_תעופה_(פיצוי_וסיוע_בשל_ביטול_טיסה_או_שינוי_בתנאיה)",
+      "source_fetched_at": "2026-07-26T16:42:07Z",
+      "raw_snippet": "9א. שינוי ההטבות לנוסע בשל מצב מיוחד [תיקון: תשפ״ה] (א) הוכרז על מצב מיוחד וההכרזה עמדה בתוקפה יותר מ־14 ימים, רשאי השר, לאחר התייעצות עם שר הכלכלה והתעשייה ובאישור ועדת הכלכלה של הכנסת, לקבוע, בצו, לעניין טיסה שהמועד הנקוב בכרטיס הטיסה שהונפק לגביה הוא בתקופה שיקבע (בסעיף זה – התקופה הקובעת), אחת או יותר מהוראות אלה:",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compensation-table.md"
+      ]
+    },
+    {
+      "id": "fifty-percent-reduced-amounts",
+      "claim": "Where the 50% reduction applies because the passenger accepted a qualifying alternative flight, the reduced 2026 amounts are half of each band: 765 NIS for up to 2,000 km, 1,225 NIS for 2,000 to 4,500 km, and 1,835 NIS for over 4,500 km.",
+      "claim_type": "currency",
+      "source_url": "https://he.wikisource.org/wiki/חוק_שירותי_תעופה_(פיצוי_וסיוע_בשל_ביטול_טיסה_או_שינוי_בתנאיה)",
+      "source_fetched_at": "2026-07-26T16:42:31Z",
+      "raw_snippet": "רשאי להפחית במחצית את סכום הפיצוי הכספי",
+      "note": "The reduced figures are arithmetically half of the First Schedule 2026 amounts (1,530 / 2,450 / 3,670), which are evidenced separately.",
+      "appears_in": [
+        "references/compensation-table.md"
+      ]
+    },
+    {
+      "id": "small-claims-ceiling-2026",
+      "claim": "The maximum amount that may be claimed in the Israeli small claims court is 39,900 NIS (39,900 ש\"ח) as of 1 January 2026, updated annually by the Consumer Price Index.",
+      "claim_type": "currency",
+      "source_url": "https://pelleg-law.co.il/%D7%AA%D7%A7%D7%A8%D7%AA-%D7%AA%D7%91%D7%99%D7%A2%D7%95%D7%AA-%D7%A7%D7%98%D7%A0%D7%95%D7%AA-2026/",
+      "source_fetched_at": "2026-07-26T16:43:21Z",
+      "raw_snippet": "תקרת תביעה תביעות קטנות עד 39,900 ₪",
+      "note": "Ceiling is CPI-updated each January; the skill instructs the user to confirm before filing.",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "id": "no-regulator-enforcement",
+      "claim": "The Aviation Services Law contains no enforcement chapter and designates no regulator empowered to order an airline to pay a passenger; the passenger's route is a civil claim, and the limitation period is four years.",
+      "claim_type": "legal-reference",
+      "source_url": "https://www.nevo.co.il/law_html/law00/119611.htm",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "תקופת ההתיישנות של תביעה בשל הפרת הוראות חוק זה היא ארבע שנים",
+      "note": "NEGATIVE claim. The full statute text on Nevo was searched 2026-09-15 for פיקוח, מפקח, עיצום, אכיפה, סמכויות: zero hits, and no section designates a regulator or an enforcement chapter; the only remedy route in the text is a claim (limitation, s.19, quoted).",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/domain-checklist.md"
+      ],
+      "verified_via": "source",
+      "verified_at": "2026-09-15"
+    },
+    {
+      "id": "notice-carveouts-s6c",
+      "claim": "Where the airline gave 7 to 14 days notice, no monetary compensation is owed if the alternative departs no more than 2 hours early and arrives no more than 4 hours after the original; where it gave less than 7 days notice, the equivalent limits are 1 hour early and 2 hours late.",
+      "claim_type": "threshold",
+      "source_url": "https://www.nevo.co.il/law_html/law00/119611.htm",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "שמועד המראתה הוא לכל היותר שעתיים לפני מועד הטיסה הנקוב בכרטיס הטיסה המקורי, ומועד נחיתתה ביעד הסופי הוא לא יאוחר מארבע שעות",
+      "verified_via": "browser",
+      "verified_at": "2026-07-26T16:56:25Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compensation-table.md"
+      ],
+      "note": "Section 6(c)(2); (3) reads \"לכל היותר שעה ... לא יאוחר משעתיים\". Verbatim from Nevo 2026-09-15."
+    },
+    {
+      "id": "downgrade-21-days-s3b2",
+      "claim": "Downgrade compensation under the Second Schedule is paid within 21 days of the flight date.",
+      "claim_type": "threshold",
+      "source_url": "https://he.wikisource.org/wiki/חוק_שירותי_תעופה_(פיצוי_וסיוע_בשל_ביטול_טיסה_או_שינוי_בתנאיה)",
+      "source_fetched_at": "2026-07-26T16:56:25Z",
+      "raw_snippet": "בתוך 21 ימים ממועד הטיסה",
+      "appears_in": [
+        "references/compensation-table.md"
+      ]
+    },
+    {
+      "id": "written-statement-s14b",
+      "claim": "A passenger is entitled to receive from the operator or organizer a document detailing their right to benefits, and the burden of proving that notice of a cancellation was given to the passenger rests on the operator or organizer.",
+      "claim_type": "legal-reference",
+      "source_url": "https://he.wikisource.org/wiki/חוק_שירותי_תעופה_(פיצוי_וסיוע_בשל_ביטול_טיסה_או_שינוי_בתנאיה)",
+      "source_fetched_at": "2026-07-26T16:56:25Z",
+      "raw_snippet": "חובת ההוכחה בדבר מתן ההודעה לנוסע על טיסה שבוטלה תחול על מפעיל הטיסה או על המארגן",
+      "appears_in": [
+        "references/compensation-table.md"
+      ]
+    },
+    {
+      "id": "eu261-scope-and-amounts",
+      "claim": "EU Regulation 261/2004 compensation is 250, 400 or 600 EUR by distance, and the Regulation applies to passengers departing an airport in a Member State, and to passengers departing a third country for a Member State when a Community carrier operates the flight.",
+      "claim_type": "regulation",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32004R0261",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "(a) EUR 250 for all flights of 1500 kilometres or less; (b) EUR 400 for all intra-Community flights of more than 1500 kilometres, and for all other flights between 1500 and 3500 kilometres; (c) EUR 600 for all flights not falling under (a) or (b).",
+      "note": "Rendered in a real browser 2026-09-15 (curl is Cloudflare-blocked); location.href asserted equal to the requested URL and page title confirmed before reading; snippet copied from document.body.innerText. Article 3(1)(a)/(b) scope read on the same page: \"to passengers departing from an airport located in the territory of a Member State\" and third-country departures to a Member State \"when a Community carrier operates the flight\".",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compensation-table.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-09-15"
+    },
+    {
+      "id": "caa-not-compensation-regulator",
+      "claim": "The Civil Aviation Authority of Israel's published remit covers licensing, aircraft registration, aviation law and safety policy, not adjudication of passenger compensation claims. It does publish the register of Israeli representatives for service of court documents on foreign carriers.",
+      "claim_type": "regulator",
+      "source_url": "https://www.gov.il/he/departments/civil_aviation_authority_of_israel",
+      "source_fetched_at": "2026-07-26T16:56:47Z",
+      "raw_snippet": "רשות התעופה האזרחית ... שירותים, מידע משפטי, מדיניות ונהלים, רישום כלי טיס",
+      "verified_via": "browser",
+      "verified_at": "2026-07-26T16:56:47Z",
+      "note": "Rendered in a browser (gov.il returns 403 to plain fetchers). No passenger-compensation service or complaint adjudication appears on the page.",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "iaa-site",
+      "claim": "iaa.gov.il is the site of the Israel Airports Authority (רשות שדות התעופה), which publishes arrivals and departures for Ben Gurion.",
+      "source_url": "https://www.iaa.gov.il/",
+      "raw_snippet": "<title>רשות שדות התעופה</title>",
+      "fetched_at": "2026-08-11",
+      "verified_via": "curl",
+      "verified_at": "2026-08-11",
+      "appears_in": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": "denied-boarding-alt-windows-s5c",
+      "claim": "Section 5(c) of the statute (סעיף 5(ג), denied boarding): the airline may halve the monetary compensation where the passenger accepted an alternative that landed within 4 hours (up to 2,000 km), 5 hours (2,000 to 4,500 km) or 6 hours (over 4,500 km) of the original arrival, wider than the 2/3/4-hour cancellation windows of section 6(b)",
+      "claim_type": "threshold",
+      "source_url": "https://www.nevo.co.il/law_html/law00/119611.htm",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "(1) עד ארבע שעות – אם מרחק הטיסה אינו עולה על 2,000 ק\"מ; (2) עד חמש שעות – אם מרחק הטיסה עולה על 2,000 ק\"מ ואינו עולה על 4,500 ק\"מ; (3) עד שש שעות – אם מרחק הטיסה עולה על 4,500 ק\"מ",
+      "confidence": "high",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compensation-table.md",
+        "scripts/compensation_calc.py"
+      ],
+      "note": "Section 5 (סירוב להטיס נוסע בטיסה), subsection (c), read in full on Nevo 2026-09-15; contrasted with section 6(b). The first repair this cycle mis-cited it as 9(c); corrected after the arithmetic review."
+    },
+    {
+      "id": "eu261-3h-delay",
+      "claim": "Under EU261 as applied, a delay in arrival of more than 3 hours carries the full 250/400/600 EUR compensation (a case-law rule, not in the Regulation text)",
+      "claim_type": "threshold",
+      "source_url": "https://www.kolzchut.org.il/he/פיצוי_במקרה_של_טיסה_שהתבטלה",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "מעל 3 שעות (או אם לא הוצעה טיסה חלופית)",
+      "confidence": "high",
+      "verified_via": "browser",
+      "verified_at": "2026-09-15",
+      "note": "Kol Zchut EU table row read in a real browser with location.href asserted. The Regulation text (EUR-Lex) contains no 3-hour delay-compensation rule; the rule derives from CJEU case law."
+    },
+    {
+      "id": "halted-operator-alternative-ticket",
+      "claim": "While the October 2023 home-front special-situation declaration is in force, an operator that halted all its flights to and from Israel must offer an alternative ticket from a different origin or to a different destination",
+      "claim_type": "regulation",
+      "source_url": "https://fs.knesset.gov.il/25/law/25_lsr_5694585.pdf",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "שהפסיק את כלל טיסותיו מישראל ואליה",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-09-15",
+      "note": "Amendment No. 2, subsection (d), text extracted with pdftotext."
+    },
+    {
+      "id": "domestic-reg1-3h-or-more",
+      "claim": "A domestic flight counts as cancelled if it departed 3 hours or more late (regulation 1 of the 2013 domestic regulations), so exactly 3.0 hours qualifies",
+      "claim_type": "threshold",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_שירותי_תעופה_(פיצוי_וסיוע_בשל_ביטול_טיסה_או_שינוי_בתנאיה)_(טיסות_פנים-ארציות)",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "טיסה שהמריאה באיחור של שלוש שעות לפחות מהמועד הנקוב בכרטיס הטיסה",
+      "confidence": "high",
+      "note": "Wikisource transcription of the regulations; official Reshumot scan ק\"ת תשע\"ג 1479 not opened. Kol Zchut's 'מעל 3 שעות' is loose wording."
+    },
+    {
+      "id": "rome-distance",
+      "claim": "Tel Aviv to Rome is about 2,280 km great-circle, above the 2,000 km band line",
+      "claim_type": "threshold",
+      "source_url": "https://en.wikipedia.org/wiki/Great-circle_distance",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "great-circle distance",
+      "confidence": "high",
+      "verified_via": "source",
+      "verified_at": "2026-09-15",
+      "note": "Computed, not quoted: haversine with R=6371 km between TLV (32.0114, 34.8867) and FCO (41.8003, 12.2389) gives 2,279 km. The checker golden uses 2279."
+    },
+    {
+      "id": "denied-boarding-exclusions-s5d",
+      "claim": "Section 5(d) (סעיף 5(ד)): the denied-boarding section does not apply where boarding was refused for security reasons, the passenger's health, a flight-safety concern, or inadequate travel documents",
+      "claim_type": "regulation",
+      "source_url": "https://www.nevo.co.il/law_html/law00/119611.htm",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "הוראות סעיף זה לא יחולו אם בשל טעמי ביטחון, בשל מצב בריאותו של הנוסע או בשל חשש לפגיעה בבטיחות הטיסה, לא ניתן להטיס את הנוסע בטיסה, או אם אין בידיו מסמכי נסיעה נאותים",
+      "confidence": "high",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compensation-table.md",
+        "scripts/compensation_calc.py"
+      ],
+      "note": "Statute text on Nevo, read in full 2026-09-15 after the Expert Review; verbatim."
+    },
+    {
+      "id": "denied-boarding-security-carveback-s5e",
+      "claim": "Section 5(e) (סעיף 5(ה)): a passenger refused on security grounds still receives the monetary compensation if they arrived at least 3 hours before departure, cooperated with the security check and were cleared, and held valid travel documents",
+      "claim_type": "regulation",
+      "source_url": "https://www.nevo.co.il/law_html/law00/119611.htm",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "הוא הגיע לשדה התעופה שלוש שעות לפחות לפני מועד ההמראה הנקוב בכרטיס הטיסה או מועד הטיסה המתוכנן",
+      "confidence": "high",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compensation-table.md",
+        "scripts/compensation_calc.py"
+      ],
+      "note": "Statute text on Nevo, read in full 2026-09-15 after the Expert Review; verbatim."
+    },
+    {
+      "id": "refused-alternative-s6d",
+      "claim": "Section 6(d) (סעיף 6(ד)): the section 6(c) carve-out does not apply if the passenger refused the alternative because it was not offered to a named companion, or for security, religious or medical reasons",
+      "claim_type": "regulation",
+      "source_url": "https://www.nevo.co.il/law_html/law00/119611.htm",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "לא יחולו אם הנוסע סירב לטוס בטיסה חלופית שהוצעה לו בשל כך שההצעה לא ניתנה לאדם המצטרף אליו לטיסה לפי הודעת הנוסע, או משום שנבצר מהנוסע לטוס בטיסה החלופית מטעמי ביטחון, דת או מגבלה רפואית",
+      "confidence": "high",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compensation-table.md",
+        "scripts/compensation_calc.py"
+      ],
+      "note": "Statute text on Nevo, read in full 2026-09-15 after the Expert Review; verbatim."
+    },
+    {
+      "id": "checkin-rule-s2a",
+      "claim": "Section 2(a) (סעיף 2(א)): check-in may not be required more than 3 hours before departure, 90 minutes applies where no time was set, and a passenger whose flight was cancelled need not present",
+      "claim_type": "regulation",
+      "source_url": "https://www.nevo.co.il/law_html/law00/119611.htm",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "ובלבד שהנוסע לא יידרש להתייצב יותר משלוש שעות לפני המועד המתוכנן להמראת הטיסה, ואם לא נקבע מועד כאמור – 90 דקות לפחות לפני מועד ההמראה האמור",
+      "confidence": "high",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compensation-table.md",
+        "scripts/compensation_calc.py"
+      ],
+      "note": "Statute text on Nevo, read in full 2026-09-15 after the Expert Review; verbatim."
+    },
+    {
+      "id": "transfer-arrived-on-time-s2b1",
+      "claim": "Section 2(b)(1) (סעיף 2(ב)(1)): no benefits where the passenger was notified of a transfer to another flight and reached the final destination at the originally ticketed time",
+      "claim_type": "regulation",
+      "source_url": "https://www.nevo.co.il/law_html/law00/119611.htm",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "והוא הגיע ליעדו הסופי במועד שהיה נקוב בכרטיס הטיסה המקורי",
+      "confidence": "high",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compensation-table.md",
+        "scripts/compensation_calc.py"
+      ],
+      "note": "Statute text on Nevo, read in full 2026-09-15 after the Expert Review; verbatim."
+    },
+    {
+      "id": "s5-no-6e-grounds",
+      "claim": "Negative claim: the text of section 5 (סעיף 5) lists no extraordinary-circumstances, strike or Shabbat exemption ground; its only exclusions are in section 5(d). Whether courts read one in is left to case law.",
+      "claim_type": "regulation",
+      "source_url": "https://www.nevo.co.il/law_html/law00/119611.htm",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "הוראות סעיף זה לא יחולו אם בשל טעמי ביטחון",
+      "confidence": "high",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compensation-table.md",
+        "scripts/compensation_calc.py"
+      ],
+      "note": "Section 5(a) to (e) read in full on Nevo 2026-09-15 (curl): no 'נסיבות מיוחדות', 'שביתה' or 'שבת' ground appears in section 5; compare section 6(e). Hedged in the skill as a statement about the text only."
+    },
+    {
+      "id": "refund-includes-taxes-s3a2",
+      "claim": "Section 3(a)(2) (סעיף 3(א)(2)): the refund covers everything paid for the ticket, including fees, levies and taxes, within 21 days of a written request",
+      "claim_type": "regulation",
+      "source_url": "https://www.nevo.co.il/law_html/law00/119611.htm",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "השבת תמורה בסכום ששולם בעד כרטיס טיסה, לרבות כל תשלום ששולם בעד כרטיס הטיסה, ובכלל זה אגרות, היטלים, מסים ותשלומי חובה אחרים",
+      "confidence": "high",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compensation-table.md"
+      ],
+      "note": "Statute text on Nevo, section 3 read in full 2026-09-15 (curl, UTF-8); verbatim."
+    },
+    {
+      "id": "refund-connecting-s3b1",
+      "claim": "Section 3(b)(1) (סעיף 3(ב)(1)): on a connecting flight with the same operator the passenger gets the full fare even if a leg was flown, provided they did not reach the final destination, plus a free ticket back to origin if they reached the intermediate stop and decided not to continue",
+      "claim_type": "regulation",
+      "source_url": "https://www.nevo.co.il/law_html/law00/119611.htm",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "יהיה הנוסע זכאי לקבל את מלוא התמורה ששולמה בעד כרטיס הטיסה גם אם קטע מהטיסה התקיים בפועל ובלבד שהנוסע לא הגיע ליעד הסופי",
+      "confidence": "high",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compensation-table.md"
+      ],
+      "note": "Statute text on Nevo, section 3 read in full 2026-09-15 (curl, UTF-8); verbatim."
+    },
+    {
+      "id": "refund-round-trip-half-s3b2",
+      "claim": "Section 3(b)(2) (סעיף 3(ב)(2)): on a round trip, a disruption on the outbound leg refunds the full fare and a disruption on the return leg refunds half the fare",
+      "claim_type": "regulation",
+      "source_url": "https://www.nevo.co.il/law_html/law00/119611.htm",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "התקיימה עילה מזכה בטיסה בחזרה מהיעד לנקודת המוצא – יהיה הנוסע זכאי לקבל את מחצית התמורה ששולמה בעד כרטיס הטיסה",
+      "confidence": "high",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compensation-table.md"
+      ],
+      "note": "Statute text on Nevo, section 3 read in full 2026-09-15 (curl, UTF-8); verbatim."
+    },
+    {
+      "id": "refund-lost-alternative-s3b4",
+      "claim": "Section 3(b)(4) (סעיף 3(ב)(4)): subject to (1) and (2), no refund once the passenger chose an alternative ticket or chose to fly on the disrupted flight; an accepted alternative from a different airport also reimburses transport to that airport",
+      "claim_type": "regulation",
+      "source_url": "https://www.nevo.co.il/law_html/law00/119611.htm",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "נוסע לא יהיה זכאי להשבת תמורה אם בחר לקבל כרטיס טיסה חלופי או אם בחר לטוס בטיסה שהתקיימה בה עילה מזכה",
+      "confidence": "high",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compensation-table.md"
+      ],
+      "note": "Statute text on Nevo, section 3 read in full 2026-09-15 (curl, UTF-8); verbatim."
+    },
+    {
+      "id": "refund-definitions-s3c",
+      "claim": "Section 3(c) (סעיף 3(ג)): a stopover is a stay of up to 24 hours at an intermediate point for an onward flight, and a round trip requires both flights to be operated by the same operator",
+      "claim_type": "regulation",
+      "source_url": "https://www.nevo.co.il/law_html/law00/119611.htm",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "שהות ביעד ביניים, במשך 24 שעות לכל היותר, לשם טיסת המשך ליעד הסופי",
+      "confidence": "high",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compensation-table.md"
+      ],
+      "note": "Statute text on Nevo, section 3 read in full 2026-09-15 (curl, UTF-8); verbatim."
+    },
+    {
+      "id": "refund-round-trip-stopover-return-ticket-s3b2",
+      "claim": "Section 3(b)(2) (סעיף 3(ב)(2)), second sentence: on a round trip that includes a stopover, if the disruption was on the outbound leg and the passenger reached the intermediate stop and decided not to continue because of it, the passenger also gets a free ticket back to the origin, in addition to the refund",
+      "claim_type": "regulation",
+      "source_url": "https://www.nevo.co.il/law_html/law00/119611.htm",
+      "source_fetched_at": "2026-09-15T00:00:00Z",
+      "raw_snippet": "לעניין כרטיס טיסה כאמור לטיסה הכוללת חניית ביניים – התקיימה העילה המזכה בטיסה הלוך, והנוסע הגיע ליעד הביניים",
+      "confidence": "high",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/compensation-table.md"
+      ],
+      "note": "Statute text on Nevo, section 3(b)(2) read in full 2026-09-15; the first repair dropped this sentence, caught by the Judge."
     }
   ]
 }

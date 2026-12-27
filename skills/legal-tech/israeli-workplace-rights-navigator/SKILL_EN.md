@@ -8,7 +8,14 @@ compatibility: No special requirements. Works with Claude Code, Cursor, Windsurf
 
 # Israeli Workplace Rights Navigator
 
-Understand and exercise employee rights under Israeli labor law. This skill covers the core entitlements every employee in Israel should know: vacation, sick leave, overtime, maternity/paternity leave, severance, convalescence pay, pension, termination protections, harassment prevention, and disability accommodations.
+## Legal notice
+
+This is a free information tool operated by an AI model. It explains the law and the procedure and helps you organise your own documents. All of its outputs are produced automatically by an AI model, with no involvement, review, or approval by an advocate. The output is not legal advice and not a legal opinion, but a general explanation and a template only: it does not read the full file of your matter, does not check current case law, and does not examine your specific circumstances. An AI model may err, omit data, or present a wrong conclusion.
+
+Any text this tool drafts is an automatic draft for your personal preparation only. It is not a document prepared by an advocate and must not be relied on as evidence. This tool is not a substitute for advice that takes account of the particular circumstances and needs of each person. Before starting proceedings, signing a document, or filing with an authority or a court, consult an advocate. All use of its output is the user's sole responsibility.
+
+
+Understand and exercise employee rights under Israeli labor law: vacation, sick leave, overtime, birth and parenting leave, severance, convalescence pay, pension, termination protections, harassment prevention, and disability accommodations.
 
 ## Instructions
 
@@ -28,24 +35,26 @@ All entitlements below are **minimum legal requirements**. Collective agreements
 
 ### Step 2: Vacation Days (Chofsha Shnatit)
 
-Per the **Annual Leave Law, 1951 (Chok Chufsha Shnatit)**, every employee is entitled to paid vacation based on seniority. The statutory table counts calendar days (including weekly rest days); for a 5-day work week the "net" figure is the actual working days of absence:
+Per the **Annual Leave Law, 1951 (Chok Chufsha Shnatit)**, paid vacation rises with seniority. The statute counts GROSS days, which include the weekly rest days, so the days an employee can actually take off depend on the work week. Most 5-day workplaces are also covered by the shortened-work-week extension order (tzav harchava, maavar leshavua avoda mekutzar), which states NET days and is more generous; the employee gets the higher of the two.
 
-| Years of Employment | Gross Days (calendar, 6-day basis) | Net Working Days (5-day week) |
-|---------------------|-------------------------------------|-------------------------------|
-| 1-5 | 16 | 12 |
-| 6 | 18 | 14 |
-| 7 | 21 | 15 |
-| 8 | 22 | 16 |
-| 9 | 23 | 17 |
-| 10 | 24 | 18 |
-| 11 | 25 | 19 |
-| 12 | 26 | 20 |
-| 13 | 27 | 20 |
-| 14+ | 28 | 20 |
+| Years | Gross (statute) | 6-day week: actual days | 5-day week, statute only | 5-day week, extension order |
+|-------|-----------------|--------------------------|--------------------------|-----------------------------|
+| 1-5 | 16 | 14 | 12 | 12 |
+| 6 | 18 | 16 | 14 | 17 |
+| 7 | 21 | 18 | 15 | 17 |
+| 8 | 22 | 19 | 16 | 17 |
+| 9 | 23 | 20 | 17 | 23 |
+| 10 | 24 | 21 | 18 | 23 |
+| 11 | 25 | 22 | 19 | 23 |
+| 12 | 26 | 23 | 20 | 23 |
+| 13 | 27 | 24 | 20 | 23 |
+| 14+ | 28 | 24 | 20 | 23 |
 
 **Key rules:**
-- Gross days include Fridays and Saturdays (weekly rest). For a 5-day work week, count only the working-day column (net) when scheduling actual time off
-- Part-time employees earn vacation proportionally based on actual days worked in the year
+- The extension-order column applies to most 5-day workplaces. It does NOT cover domestic work, workplaces with fewer than 4 employees, government or municipal companies, or workplaces whose move to a 5-day week was settled by a collective agreement; those use the statute-only column
+- Seniority is counted in calendar years (January to December): someone who started in October has year 2 from the next 1 January
+- Accrual is the same for full and partial work days. A full-year employee who worked fewer than 200 days gets a proportional share of the gross days, rounded down
+- Working youth (under 18) get 18 calendar days a year regardless of seniority: 14 days off on a 5-day week, 16 on a 6-day week
 - Unused vacation days can carry forward with employer consent, typically over the next two years of employment; beyond that the employer may require the employee to use them
 - The employer sets the vacation schedule but must consider the employee's requests. The employee must receive at least 7 consecutive days per year if requested
 - Collective agreements (heskemim kibbutziyim) in sectors and many individual contracts grant more generous leave than the table above
@@ -53,6 +62,8 @@ Per the **Annual Leave Law, 1951 (Chok Chufsha Shnatit)**, every employee is ent
 **Vacation pay:**
 - The employee receives their regular salary during vacation
 - Unused vacation days must be paid out (pidyon chufsha) upon termination
+
+Emergency and reserve-duty carry-forward is an exception to the employer-consent rule; see the reference file.
 
 ### Step 3: Sick Leave (Yemei Machala)
 
@@ -72,16 +83,18 @@ Per the **Sick Pay Law, 1976 (Chok Dmei Machala)**, employees accrue sick days a
 
 **Key rules:**
 - A medical certificate (ishur machala) is required from the first day of absence
-- Sick days can be used for the employee's own illness or a child's illness (up to 8 days per year per child under 16, or 16 days for a child with a disability)
+- Sick days can be used for the employee's own illness or a child's illness. The child-illness quota is up to 8 days per year for a child under 16, and it is PER PARENT, not per child: a parent of five children still has 8 days, and the quota does not scale with part-time hours. The second parent has their own quota only where they also work AND did not take leave for the child on the same days, so do not promise a household 8 + 8. Where the child has a serious illness or a permanent disability the quota is 18 days per year, not 8
 - An employer cannot fire an employee during sick leave for the first 90 days of accumulated sick days
 - Unused sick days are not paid out upon termination (unless a specific agreement states otherwise)
+
+A short absence may be covered by an HMO short sick certificate, no doctor's visit; see the reference file.
 
 ### Step 4: Overtime Pay (Shaat Nosafot)
 
 Per the **Hours of Work and Rest Law, 1951 (Chok Sha'ot Avoda U'Menucha)**:
 
 **Standard work hours:**
-- Maximum regular work day: 8 hours (or as defined by collective agreement)
+- Regular work day (private sector): on a 5-day week 8.6 hours on four days and 7.6 on the short day; on a 6-day week 8 hours, 7 on Friday. Overtime starts above these, or above 42 hours a week. The public sector works a 40-hour week
 - Maximum work week: 42 hours
 - Weekly rest day: at least 36 consecutive hours (typically Friday evening to Saturday evening for Jewish employees)
 
@@ -91,19 +104,28 @@ Per the **Hours of Work and Rest Law, 1951 (Chok Sha'ot Avoda U'Menucha)**:
 |----------------|----------|
 | First 2 overtime hours in a day | 125% of hourly wage |
 | Beyond 2 overtime hours in a day | 150% of hourly wage |
-| Work on weekly rest day (Shabbat) | 150% of hourly wage |
+| Work on weekly rest day (Shabbat), ordinary hours | 150% of hourly wage |
+| First 2 overtime hours on the weekly rest day | 175% of hourly wage |
+| Each overtime hour beyond the first 2 on the weekly rest day | 200% of hourly wage |
 
 **Key rules:**
-- Maximum overtime: 4 hours per day, 12 hours per week
-- Total work day cannot exceed 12 hours
+- Rest-day and overtime premiums stack on the ordinary wage, capped at 200%, so a long Shabbat shift is never a flat 150%
+- Those rest-day rates are the hourly or daily employee's full rate. A monthly salaried employee gets a 50% addition to the daily wage instead, plus paid compensatory rest. Detail in `references/entitlements-calculator.md`
+- Under the general overtime permit of 14 March 2018: no more than 16 overtime hours in a work week
+- Total work day, including overtime, cannot exceed 12 hours
 - Overtime must be compensated in pay, not comp time (unless a valid collective agreement allows it)
 - Certain sectors and positions (managers, those requiring a high degree of personal trust) may be exempt from overtime rules under specific legal conditions
 - The employer must keep accurate records of work hours
+- Holiday (chag) work is not the rest-day premium: 150% (a monthly employee gets +50% of the daily wage) plus a substitute rest day. Separately, hourly and daily employees with 3 months' service get holiday pay (dmei chagim) for holidays they do not work, and one made to work the holiday gets both, 250% in total
+- A global overtime payment (gmul globali) is lawful only if agreed, genuine, shown separately on the pay slip, and matched to the overtime actually worked; hours beyond it are still owed
+- Employing a youth on the weekly rest day is prohibited outright, but the employer still owes the overtime premium for those hours
+- Detail on all three: `references/entitlements-calculator.md`
 
 **Minimum wage (Chok Schar Minimum, 1987):**
 - As of 1 April 2026 the minimum wage is **6,443.85 NIS per month** for a full-time position and **35.40 NIS per hour**
-- The monthly minimum is updated every April so it is at least 47.5% of the national average wage; verify the current rate annually
+- The monthly minimum is updated each April; verify the current rate annually
 - For part-time employees the hourly minimum applies and the monthly figure is pro-rated
+- Employees under 18 and apprentices have their own lower minimum, set as a percentage of the adult monthly figure under the Minimum Wage Regulations (Working Youth and Apprentices), 1987: 70% up to age 16, 75% up to 17, 83% up to 18, and 60% for an apprentice (chanich). A youth full-time week is 40 hours and the youth hourly rate is the youth monthly figure divided by 173, not 182. Shekel figures per band, the birthday-month split and the apprentice definition are in `references/entitlements-calculator.md`
 - Paying below the minimum wage exposes the employer to criminal penalties and civil liability; the floor cannot be waived in a contract
 
 ### Step 5: Birth and Parenting Period and Paternity Leave (Tkufat Leidah VeHorut)
@@ -112,29 +134,26 @@ Per the **Employment of Women Law, 1954 (Chok Avdat Nashim)**. The leave is now 
 
 **Birth and Parenting Period (the parent who gave birth):**
 - Total duration: 26 weeks from the date of birth
-- Paid portion: 15 weeks of birth allowance (dmei leidah) from Bituach Leumi, for employees who paid national insurance for at least 10 of the 14 months preceding the work stoppage, or 15 of the 22 months
-- Employees who paid national insurance for at least 6 of the 14 months preceding the work stoppage (but not enough for the full allowance) receive a partial allowance of 56 days (8 weeks)
+- Paid portion: 15 weeks of birth allowance (dmei leidah) from Bituach Leumi, on national insurance for at least 10 of the 14 months, or 15 of the 22 months, before the work stoppage
+- At least 6 of the 14 months but not enough for the full allowance gives a partial allowance of 56 days (8 weeks)
 - The remaining weeks (11 or 18) are unpaid leave
 - The daily birth allowance equals the employee's average daily wage, capped at a statutory maximum of NIS 1,752.33 per day in 2026
 - The employee can start leave up to 7 weeks before the due date (deducted from the 26 weeks)
 - **Complex-disability extension (from 1 April 2026):** a parent of a child born with a complex disability recognized by Bituach Leumi is entitled to an additional 5 paid weeks. Total extension periods of the birth allowance are capped at 20 weeks combined
 
 **Job protection:**
-- Under the Employment of Women Law s.9(a), once a pregnant employee has at least 6 months of tenure with that employer, the employer cannot dismiss her (or reduce her position scope) without a permit from the Ministry of Labor. This applies regardless of the reason for dismissal
-- Below 6 months of tenure, dismissal is lawful and no permit is needed UNLESS the dismissal is because of the pregnancy. That is a discrimination question under the Equal Employment Opportunities Law, not a permit question, and the employee can still challenge it on discrimination grounds
-- An employer cannot fire an employee for 60 days after the Birth and Parenting Period ends
-- The employee is entitled to return to the same position or an equivalent one
+- Under the Employment of Women Law s.9(a), from 6 months of tenure the employer cannot dismiss a pregnant employee or cut her position scope without a Ministry of Labor permit, whatever the reason
+- Below 6 months no permit is needed, but dismissal because of the pregnancy is still unlawful discrimination under the Equal Employment Opportunities Law and can be challenged on that ground
+- No dismissal for 60 days after the Birth and Parenting Period ends, and the employee returns to the same or an equivalent position
 
 **Paternity leave / second parent (the parent who did not give birth):**
-- Absence right around the birth: up to 5 calendar days right after the birth (plus the day of birth itself), with no need for employer consent. The first 3 days are taken from the annual vacation balance (or unpaid if the balance is insufficient); the 4th and 5th days are treated as paid sick days
-- Separately, a concurrent paternity-leave week: the second parent may take one week of the Birth and Parenting Period at the same time as the parent who gave birth, and receive a birth allowance for that week from Bituach Leumi (subject to its eligibility conditions)
-- Taken together, the second parent can typically be home for about 7 paid days in the first month after the birth
-- The second parent can also take a longer share of the Birth and Parenting Period (transferred from the other parent) after that parent has used at least 6 weeks
+- Up to 5 calendar days right after the birth (plus the birth day), no employer consent needed
+- Plus one concurrent week of the Birth and Parenting Period with a birth allowance from Bituach Leumi
+- May take a longer transferred share after the other parent has used at least 6 weeks
 
-**Additional protections:**
-- Fertility treatments: employees undergoing fertility treatments receive absences as sick days and are protected from termination during treatment
-- Adoption: similar leave entitlements apply to adoptive parents
-- Nursing mothers: entitled to a reduced work day (1 hour less) for 4 months after returning from maternity leave, with full pay
+See `references/labor-laws-summary.md` for how the 5 days are charged (vacation vs sick) and the full transfer rules.
+
+**Additional protections:** fertility treatments, adoption, nursing mothers (1 hour less per day for 4 months, full pay), and the same protected period after a miscarriage, where a cut in hours breaches the law. Conditions in `references/labor-laws-summary.md`.
 
 ### Step 6: Severance Pay (Pitzuyei Piturim)
 
@@ -152,20 +171,21 @@ Severance = Last Monthly Salary x Years of Employment
 
 For variable components or salary changes, use:
 ```bash
-python scripts/severance-calculator.py --help
+python3 scripts/severance-calculator.py --help
 ```
 
 **When severance is owed:**
 - Employer-initiated termination (piturim)
-- Employee resignation due to health, relocation for marriage, or deteriorated working conditions (in certain cases recognized by law)
-- Death of the employer (individual employer)
+- Employee resignation due to health, relocation for marriage, or materially worsened conditions. CRITICAL on the last: the employee must FIRST give written notice and a real chance to correct. Resigning without that forfeits the severance entirely (in certain cases recognized by law)
+- A parent who resigns within 9 months of the birth (or of receiving a child for adoption, surrogacy or foster care) to care for the child: treated as dismissal (a father or second parent only under extra conditions)
+- Death of the employee (paid to the survivors) or of an individual employer
 - Employer bankruptcy
 
 **Section 14 arrangement:**
-- Most employers make monthly contributions to a pension or provident fund (kupat gemel) that are designated as severance pay under Section 14 of the Severance Pay Law
+- Section 14 is a prohibition, not a permission: fund contributions replace severance only under a collective agreement or the General Authorization (י"פ תשנ"ח 4394)
 - Under this arrangement, the accumulated fund replaces the obligation to pay severance separately
-- The standard contribution rate for severance: 8.33% of salary (equivalent to 1/12 of monthly salary)
-- Upon termination, the employee receives the accumulated fund balance as severance
+- Two severance rates get confused and the gap is money. The minimum is **6%**, and **8.33%** (1/12) fully funds the statutory month-per-year, the rate a FULL release requires (from the General Authorization, not Section 14). At 6% the fund covers about 72%, so a **completion payment (hashlamat pitzuyim)** is owed. Read the deposit rate off the pay slip
+- Upon termination, the employee receives the fund balance, plus the completion where deposits were below 8.33%; fund returns never offset that completion
 
 **Tax exemption on severance:**
 - Severance pay is exempt from income tax up to a ceiling per year of tenure. The 2026 ceiling is **13,750 NIS per year of employment** (the exempt amount is the lower of this figure times years of service, or 1.5 times the last monthly salary times years of service). Verify the current ceiling, which is updated annually
@@ -175,6 +195,8 @@ python scripts/severance-calculator.py --help
 - Severance must be paid within 15 days of termination
 - Late payment accrues penalty interest (pitzuyei halanat pitzuyim)
 - An employee who resigns is generally not entitled to severance, except in specific circumstances
+
+Severance usually sits in a pension fund; getting it out has its own paperwork chain and an irreversible tax election. Before quoting an amount, walk the termination workflow in the reference file.
 
 ### Step 7: Convalescence Pay (Dmei Havra'a)
 
@@ -192,13 +214,14 @@ Every employee who has completed at least one year of employment is entitled to 
 | 20+ | 10 days |
 
 **Daily rate:**
-- Updated by extension order. The in-force private-sector rate as of June 2026 is NIS 418 per day. The Histadrut and the employers signed an agreement on 22 June 2026 to raise it to NIS 451.5 per day, but the new rate takes effect only when the Ministry of Labor signs the extension order (tzav harchava), and is then applied retroactively. Until that order is signed, NIS 418 remains the binding rate. The public sector is NIS 511.6 per day per collective agreement (2026)
-- For 2025 and 2026, employers are required to deduct one convalescence day from each employee's annual entitlement and transfer the equivalent amount to the Tax Authority to fund reservist support
+- Updated by extension order. The private-sector rate for havra'a year 2026 (1.7.2025 to 30.6.2026) is NIS 451.5 per day, raised from 418; an employer who paid at 418 owes NIS 33.50 per havra'a day. The rate follows the havra'a year, not the payment date. Public sector: NIS 511.6.
+- Rate updated on 18.08.2026, retroactive to 1.7.2025. Public-sector employees also get MORE days than the table above, by grade (Takshir ch. 28.2)
+- In 2024 and 2025 a temporary statute (Freeze and Reduction of Convalescence Pay Law) made employers deduct one convalescence day and pass it to the Tax Authority for reservist benefits; domestic workers of a private individual were excluded. No such law was found for 2026, so do not apply the deduction to 2026 without checking
 
 **Payment:**
 - Usually paid once a year, typically in June-September
 - Appears as a separate line on the pay slip (tlush maskoret)
-- Taxable income but not subject to social security deductions
+- Subject to income tax, national insurance and health tax, but not part of the wage for pension deposits or for severance
 - Part-time employees receive proportional pay based on their work percentage
 
 ### Step 8: Pension and Savings (Pnsia)
@@ -210,20 +233,18 @@ Since the **Mandatory Pension Law extension order (Tzav Harchava, 2008)**:
 | Component | Employee Contribution | Employer Contribution |
 |-----------|----------------------|----------------------|
 | Pension savings | 6% of salary | 6.5% of salary |
-| Severance (Section 14) | 0% | 8.33% of salary |
+| Severance | 0% | 6% minimum (8.33% where a full Section 14 arrangement applies) |
 | Disability insurance | Included in employer's 6.5% | Included in employer's 6.5% |
 
 **Key rules:**
 - Applies to all employees after 6 months of employment for those without prior pension coverage (contributions are then paid retroactively to day 1), or immediately if the employee already has a pension fund
-- The employee chooses the pension fund (keren pensia, bituach menahalim, or kupat gemel)
+- The employee chooses the fund (keren pensia, bituach menahalim, or kupat gemel)
 - Contributions are calculated on the gross salary up to the maximum insurable salary
-- An employer who fails to make pension contributions violates the law and faces penalties
 
 **Tax benefit on the employee's 6% contribution (Section 45a):**
 - The employee's 6% pension contribution qualifies for a 35% income-tax credit under Section 45a of the Income Tax Ordinance
 - The credit is applied automatically by the payroll system on the pay slip, subject to the annual ceiling (approximately NIS 8,148 in 2026)
-- The credit materially lowers the net cost of the employee's pension deduction. If a pay slip shows the full 6% deducted without a matching credit line, the employee may be entitled to a retroactive correction
-- Contributions above 7% of salary do not receive the credit and become fully taxable
+- A pay slip showing the 6% deduction with no matching credit line may entitle the employee to a retroactive correction. Employee contributions above 7% of salary earn no credit
 
 ### Step 9: Termination Procedures (Halichei Piturim)
 
@@ -233,81 +254,36 @@ Israeli law requires specific procedures before terminating an employee:
 
 | Employment Duration | Notice Period |
 |--------------------|---------------|
-| First 6 months | 1 day per month worked |
-| 6-12 months | 6 days + 2.5 days per month after the 6th |
-| 1+ years | 1 month |
+| First 6 full months | 1 day per month worked |
+| 7 to 11 full months | 6 days + 2.5 days per full month after the 6th |
+| 12 full months and more | 1 month |
 
-This is a summary. For the exact month-by-month figures for both monthly-paid and hourly/daily employees, use the detailed table in `references/entitlements-calculator.md`, which is the authoritative source for notice-period calculations.
+Month-by-month figures, including the separate scale for hourly and daily employees: `references/entitlements-calculator.md`.
 
 **Pre-termination hearing (shima):**
-- The employer must hold a hearing before making the final decision to terminate
-- The employee must receive written notice of the hearing in advance, including the reasons being considered
-- The employee has the right to bring a representative (union rep, lawyer, or colleague)
-- The employer must genuinely consider the employee's arguments before deciding
-- Failure to hold a proper hearing can render the termination unlawful
+- The employer must hold a hearing before deciding, after advance written notice stating the reasons under consideration, and must genuinely weigh the employee's answer
+- The employee may bring a representative (union rep, lawyer, or colleague). Failure to hold a proper hearing can render the termination unlawful
 
 **Protected employees:**
 - Pregnant women with at least 6 months of tenure: cannot be terminated without a permit from the Ministry of Labor (Employment of Women Law s.9(a)). Below 6 months no permit is needed, but a dismissal because of the pregnancy is still unlawful discrimination
 - Employees on sick leave: protected during the first 90 days of accumulated sick leave
 - Employees on the Birth and Parenting Period: protected during leave and for 60 days after
-- Employees during military reserve duty (miluim): protected during the service and for 30 days after it ends for ordinary call-ups (service of more than 2 consecutive days). For long call-ups during the Swords of Iron period, the protected window is extended to 60 days after the service for an employee who served at least 60 days within the relevant statutory windows. Dismissal inside the protected window requires approval from the Defense Ministry employment committee (and, for days 31 to 60, the Labor Ministry oversight committee). Verify the current rule, since the temporary extensions are periodically renewed
+- Employees on reserve duty (miluim): protected during the service and 30 days after (60 after long Swords of Iron call-ups); dismissal in the window needs committee approval. Windows and approvals: israeli-miluim-manager
 - Employees who filed complaints (e.g., sexual harassment, safety): protected from retaliatory dismissal
 
-**Wrongful termination remedies:**
-- Reinstatement (hashava la'avoda)
-- Compensation for damages
-- Increased severance pay (up to 150% in cases of particularly egregious termination)
+**Wrongful termination remedies:** reinstatement (hashava la'avoda) or compensation for damages; a collective agreement may add enhanced severance.
+
+For hearing requirements, the remedy where it was defective (damages without proof of damage), limitation periods, and which court to file in, see the termination workflow in the reference file.
 
 ### Step 10: Workplace Harassment (Hatrada Minit)
 
-Per the **Sexual Harassment Prevention Law, 1998 (Chok Meni'at Hatrada Minit)**:
-
-**Employer obligations:**
-- Every employer with more than 25 employees must adopt a written sexual harassment prevention policy (takanon)
-- Appoint a designated officer (memune) to handle complaints
-- Conduct training on harassment prevention
-- Employers with fewer than 25 employees must still comply with the law but are not required to have a written policy
-
-**What constitutes sexual harassment under the law:**
-- Physical conduct of a sexual nature
-- Repeated sexual propositions after the person has shown disinterest
-- Repeated references to a person's sexuality when they have shown disinterest
-- Degrading or humiliating treatment related to gender, sexuality, or sexual orientation
-- Publication of intimate photographs without consent
-
-**Filing a complaint:**
-- Internal complaint to the designated officer (memune) at the workplace
-- External complaint to the police (for criminal aspects)
-- Civil lawsuit in labor court (beit din la'avoda)
-- Complaint to the Equal Employment Opportunities Commission (Netzivut Shivyon Hizdamnuyot Ba'avoda)
-- Statute of limitations: 3 years for civil claims, 7 years for criminal complaints
-
-**Protections:**
-- The complainant is protected from retaliation (cannot be fired, demoted, or have conditions worsened)
-- The employer must investigate complaints within a reasonable time
-- Failure to act on complaints exposes the employer to liability
+Per the **Sexual Harassment Prevention Law, 1998**: an employer with more than 25 employees must adopt a written prevention policy (takanon), and every employer must appoint a complaints officer (acharai, not "memune"), handle complaints without delay, and not retaliate against a complainant. A manager should not proposition a subordinate at all: case law presumes abuse of authority, and repeated propositions are harassment even with no prior refusal. Routes: the officer, the police, or a labour-court claim within 7 years. Duties also cover agency staff (mazminey sherut). Definitions, dating a coworker, and the full complaint path: `references/harassment-and-disability.md`.
 
 ### Step 11: Disability Accommodations
 
-Per the **Equal Rights for People with Disabilities Law, 1998 (Chok Shivyon Zchuyot Le'anashim Im Mugbaluyot)**:
+Per the **Equal Rights for People with Disabilities Law, 1998**: the employer must provide reasonable accommodations (modified hours, equipment, remote work where feasible, adjusted duties) unless they impose an undue burden, and may not discriminate in hiring, promotion or dismissal. Disputes go to the Equal Employment Opportunities Commission or the labour court. Detail: `references/harassment-and-disability.md`.
 
-**Employer obligations:**
-- Provide reasonable accommodations (hat'amot) for employees with disabilities
-- Cannot discriminate in hiring, promotion, or termination based on disability
-- Must ensure physical accessibility of the workplace
-
-**Reasonable accommodations include:**
-- Modified work hours or schedules
-- Accessible workstation equipment
-- Work-from-home arrangements when feasible
-- Modified job duties that do not fundamentally change the role
-- Additional break time as needed
-
-**Key rules:**
-- Applies to employers with 25+ employees (some provisions apply to smaller employers)
-- The employer is not required to make accommodations that impose an "undue burden" (natel bilti savir)
-- The employee should notify the employer of the need for accommodations
-- Disputes can be brought before the Equal Employment Opportunities Commission or labor court
+A reservist's partner may have their own paid-absence entitlement under the 29 April 2026 extension order; see the reference file.
 
 ### Step 12: Travel Reimbursement, Pay Slip, and Post-Dismissal Benefits
 
@@ -315,19 +291,17 @@ Per the **Equal Rights for People with Disabilities Law, 1998 (Chok Shivyon Zchu
 
 Under the Travel-to-Work Extension Order, almost every employee who needs transport to reach the workplace is entitled to a monthly travel reimbursement.
 
-- The employer reimburses the cost of public transport, paying the LOWER of the actual fare (a discounted multi-ride or monthly bus/train pass) or the statutory daily cap
-- The daily cap for 2026 is **22.60 NIS per day**. The cap is updated periodically, so verify the current daily cap before relying on a figure
-- Carve-out: an employee who does not need public transport (for example, the workplace is within walking distance, or the employer provides organized transport from home) is not entitled to the reimbursement
-- The reimbursement is paid for each day the employee actually needed transport to get to work
+- The employer pays the LOWER of the actual public-transport fare or the statutory daily cap, for each day transport was actually needed. The 2026 cap is **22.60 NIS per day**; verify it before relying on it
+- Carve-out: no entitlement where the employee does not need public transport (walking distance, or employer-provided transport). Detail in `references/entitlements-calculator.md`
 
 **Pay slip (Tlush Maskoret):**
 
-Under the Wage Protection Law s.24, the employer must give every employee a detailed pay slip (tlush) for each pay period, no later than the ninth day after the scheduled payday. The slip must itemize gross pay, every component (base, overtime, convalescence, etc.), and every deduction (income tax, national insurance, health tax, pension). The pay slip is the employee's primary tool for verifying that all the entitlements above were paid correctly. An employer who fails to provide a proper slip violates the law.
+Under the Wage Protection Law s.24 the employer must give a detailed pay slip for each pay period, no later than the ninth day after payday, itemizing every pay component and deduction. It is the main tool for checking that the entitlements above were paid.
 
 **Post-dismissal and injury paths (Bituach Leumi):**
 
-- **Unemployment benefit (dmei avtala):** after dismissal, an employee who meets the qualifying period may claim unemployment benefit from Bituach Leumi. Register at the Employment Service (Sherut HaTaasuka) and file a claim with Bituach Leumi
-- **Work-injury benefit (nifgaei avoda):** an employee injured at work or on the way to/from work, or who develops an occupational illness, may claim a work-injury benefit (including injury allowance and, if relevant, a disability pension) from Bituach Leumi
+- **Unemployment benefit (dmei avtala):** register at the Employment Service, then claim from Bituach Leumi; timing matters (reference file)
+- **Work-injury benefit (nifgaei avoda):** an injury at work or on the commute, or an occupational illness, is claimed from Bituach Leumi
 
 ## Examples
 
@@ -335,104 +309,89 @@ Under the Wage Protection Law s.24, the employer must give every employee a deta
 
 User says: "I've worked at my company for 6 years. How many vacation days am I entitled to?"
 
-Actions:
-1. Look up seniority in the vacation table (Step 2): year 6 = 18 gross calendar days (14 net working days for a 5-day week)
-2. Clarify the work week: in a 5-day workplace, the 14 net figure is what the employee actually schedules off
-3. Note any applicable collective agreement that may provide more days
-4. Advise on accumulated unused days from prior years (carry-forward permitted with employer consent over the next two years)
-
-Result: Employee is entitled to 14 actual working days of vacation per year (or 18 calendar days including weekends) with possible carry-forward of unused balances.
+From the Step 2 table, year 6 is 18 gross days: 16 days off on a 6-day week, and on a 5-day week 17 days where the shortened-week extension order applies (most workplaces) or 14 where it does not. Ask which applies and quote the days they can actually take off. Check for a collective agreement giving more, and cover carry-forward (normally needs employer consent, except in the reference file's emergency and reserve-duty cases).
 
 ### Example 2: Severance Pay After Termination
 
 User says: "I was fired after 3 years and 4 months. My last salary was 15,000 NIS. How much severance should I get?"
 
 Actions:
-1. Confirm employment duration: 3 years and 4 months = 3.33 years
-2. Calculate severance: `python scripts/severance-calculator.py --salary 15000 --years 3 --months 4`
-3. Check if Section 14 arrangement applies (most common in tech)
-4. Advise on the 15-day payment deadline and penalty interest for late payment
-5. Verify a proper hearing (shima) was held before termination
+1. Run `python3 scripts/severance-calculator.py --salary 15000 --years 3 --months 4`
+2. Check the deposit rate on the pay slip (Section 14 covers the 6% mandatory deposit automatically; the completion to 8.33% needs the employer's written notice to the fund): at the 6% minimum the fund covers only about 72% of the statutory figure, so a completion payment is owed
+3. Advise on the 15-day deadline and penalty interest, and on the 60-day limitation that kills the penalty claim
+4. Verify a hearing (shima) was held before termination
 
-Result: Severance of approximately NIS 50,000 (15,000 x 3.33). If Section 14 applies, the accumulated pension/provident fund balance replaces this amount.
+Result: approximately NIS 50,000 (15,000 x 3.33). A full 8.33% Section 14 arrangement replaces this with the fund balance; at 6% the employer adds about NIS 14,000 (28%) on top of the fund, whatever its returns. Full termination workflow in `references/entitlements-calculator.md`.
 
 ### Example 3: Sick Leave Rights
 
 User says: "I've been sick for a week. My employer says I only get paid from day 4. Is that correct?"
 
-Actions:
-1. Confirm sick day pay structure (Step 3): day 1 unpaid, days 2-3 at 50%, day 4+ at 100%
-2. For a 7-day illness: day 1 = NIS 0, days 2-3 = 50% each, days 4-7 = 100% each
-3. Verify the employee has a medical certificate
-4. Check accumulated sick day balance (1.5 per month, max 90)
-
-Result: The employer is partially correct. Day 1 is unpaid, but days 2-3 must be paid at 50% (not zero). Days 4-7 are at 100%. The employee should verify their pay slip reflects this.
+Partially. Day 1 is unpaid, but days 2-3 must be paid at 50% (not zero), and days 4-7 at 100%. Check the accrued balance (1.5 days accrued per month, capped at 90) and confirm a medical certificate exists. For a short absence an HMO short sick certificate may suffice; see the reference file.
 
 ### Example 4: Pre-Termination Hearing
 
 User says: "My boss told me I'm fired, effective immediately. No hearing, no notice. What are my rights?"
 
-Actions:
-1. Explain the hearing requirement (Step 9): the employer must hold a shima before deciding
-2. Explain the notice period: after 1+ years, the employer must give 1 month notice
-3. Advise on immediate steps: send a written demand to the employer citing the lack of hearing
-4. Recommend consulting a labor lawyer or contacting the Histadrut (labor union) for assistance
-5. Note that improper termination may entitle the employee to compensation beyond regular severance
-
-Result: The termination may be unlawful. The employee should demand in writing that the employer follow proper procedure, including a hearing and notice period. If the employer refuses, the employee can file a claim in labor court.
+Two separate breaches. The employer must hold a shimua BEFORE deciding, and compensation for a defective hearing needs no proof of damage, so the claim stands even if no money was lost. After a year the employer also owes a month's notice; paying it out in cash is lawful but carries no pension or severance accrual. Send a written demand citing both, and do not sign anything at the exit meeting. Procedure, remedy and filing route: `references/entitlements-calculator.md`.
 
 ## Bundled Resources
 
 ### Scripts
-- `scripts/severance-calculator.py` -- Calculate severance pay based on salary history and tenure. Supports monthly salary, years, and months of employment. Handles Section 14 scenarios. Run: `python scripts/severance-calculator.py --help`
+- `scripts/severance-calculator.py` -- Severance from salary and tenure, or a salary history (per-period vs last-salary). Handles Section 14 and the completion payment. Run with `--help`.
 
 ### References
-- `references/labor-laws-summary.md` -- Summary table of all key Israeli labor laws with law names, numbers, and key provisions. Consult when identifying which specific law applies to a situation.
-- `references/entitlements-calculator.md` -- Tables for vacation days, sick days, convalescence pay by seniority. Quick-reference tables for all seniority-based entitlements. Consult when calculating specific entitlements by years of service.
+- `references/labor-laws-summary.md` -- Key Israeli labour laws with names, years and provisions. Use to identify which law applies.
+- `references/entitlements-calculator.md` -- Seniority tables for vacation, sick and convalescence pay, plus the termination workflow: Section 14 validity, Form 161, proportional havraa, pay in lieu of notice, unemployment timing, the hearing remedy, limitation periods, where to file. Read it on any dismissal question.
+- `references/harassment-and-disability.md` -- Sexual-harassment definitions and complaint routes, and disability-accommodation detail.
 
 ## Gotchas
 
-- Israeli sick pay starts at 0% on day 1, 50% on days 2-3, and 100% from day 4. This graduated structure is unique to Israel. Agents trained on US (often no mandated sick pay) or European (typically 100% from day 1) norms will give incorrect payment information.
-- The Israeli work week standard changed to 42 hours in April 2018. Agents with older training data may still reference 43 hours or 45 hours, leading to incorrect overtime calculations.
-- Vacation days under the Annual Leave Law are counted in calendar days (a 6-day basis). For the common 5-day work week, the law sets a specific "gross" to "net" mapping (e.g., 18 gross = 14 net for year 6). A blind 5/6 multiplier is not the right formula; use the mapping table in Step 2, which matches the statutory schedule.
-- Severance pay must be paid within 15 days of termination, after which penalty interest (pitzuyei halanat pitzuyim) accrues automatically. Agents may cite a 30-day or "reasonable time" standard from other jurisdictions.
-- The pre-termination hearing (shima) is a mandatory procedural requirement in Israel that has no exact equivalent in US at-will employment. Agents may omit this step entirely, which can render the termination unlawful regardless of the substantive grounds.
+- Israeli sick pay is graduated: 0% day 1, 50% days 2-3, 100% from day 4. Agents trained on US or European norms assume 0% or 100% throughout and get this wrong.
+- The work week is 42 hours (since April 2018). Older training data says 43 or 45, which corrupts every overtime calculation.
+- Vacation days in the statute are GROSS (they include rest days). Never quote the gross figure as days off, and never use a 5/6 multiplier: read the work-week column in Step 2, and for a 5-day week check the extension order, which gives up to 23 days where the statute gives 17 to 20.
+- Severance is due within 15 days of termination, after which penalty interest accrues automatically. Do not cite a 30-day or "reasonable time" standard from another jurisdiction.
+- The pre-termination hearing (shimua) is mandatory and has no US at-will equivalent. Omitting it can render a dismissal unlawful regardless of the grounds.
 
+
+- The child-illness sick-day quota is per parent, not per child, and does not scale with part-time hours. A parent of three still has 8 days, not 24.
+
+- **The halana penalty EXPIRES**: 60 days from receiving the late payment (court may extend to 90), or one year from the sum falling due, whichever is earlier. Telling an employee to demand it without the deadline is worse than silence, because negotiating past it forfeits the claim.
+- **Do not let the employee sign a general waiver (kitav vitur) to get their money.** An employer may not condition severance on one, and signing extinguishes every other right here. Take it away, read it, do not sign at the meeting.
+- Vacation redemption is capped: on termination the employee redeems the unused days of the final year plus the 3 preceding calendar years. But check the pay slip, since days the employer's own record shows may still be redeemable beyond that.
 
 ## Reference Links
 
 | Source | URL | What to Check |
 |--------|-----|---------------|
-| Kol Zchut (workers' rights) | https://www.kolzchut.org.il/he | Plain-language explanations of labor law entitlements |
-| Ministry of Labor | https://www.gov.il/he/departments/ministry_of_labor_social_affairs_and_social_services | Official labor regulations, minimum wage, enforcement |
-| Kol Zchut: minimum wage | https://www.kolzchut.org.il/he/שכר_מינימום | Current monthly and hourly minimum wage |
-| Nevo: Severance Pay Law full text | https://www.nevo.co.il/law_html/law01/055_001.htm | Severance Pay Law, 1963 statutory text |
-| Bituach Leumi: birth allowance | https://www.btl.gov.il/benefits/maternity/Pages/default.aspx | Birth and Parenting Period allowance eligibility and amounts |
-| Labor courts in Israel (gov.il) | https://www.gov.il/he/departments/labor_courts_in_israel | Labor court jurisdiction, filing procedures |
+| Kol Zchut | https://www.kolzchut.org.il/he | Plain-language entitlement explanations |
+| Ministry of Labor | https://www.gov.il/he/pages/aboutlabor | Labor regulations, minimum wage, enforcement |
+| Minimum wage | https://www.kolzchut.org.il/he/שכר_מינימום | Monthly and hourly minimum wage |
+| Nevo: Severance Pay Law | https://www.nevo.co.il/law_html/law01/p189_001.htm | Severance Pay Law 1963 text |
+| Bituach Leumi | https://www.btl.gov.il/benefits/maternity/Pages/default.aspx | Birth allowance eligibility and amounts |
+| Labor courts | https://www.kolzchut.org.il/he/בתי_הדין_האזוריים_לעבודה | Court jurisdiction and filing |
 
 ## Recommended MCP Servers
 
 | MCP | When to pair | Purpose |
 |-----|--------------|---------|
-| `kolzchut` | For plain-language rule summaries and exceptions | Cross-references entitlement questions against the All-Rights (Kol Zchut) database |
-| `israel-law` | For authoritative citations to statute text | Looks up the exact text of the Annual Leave Law, Sick Pay Law, Hours of Work and Rest Law, Severance Pay Law, and Minimum Wage Law |
-
-The skill works without these MCPs using the built-in reference tables, but the citations become less specific.
+| `kolzchut` | Plain-language summaries and exceptions | Cross-checks entitlements against All-Rights |
+| `israel-law` | Statute citations | Exact text of the Annual Leave, Sick Pay, Hours of Work and Rest, Severance Pay and Minimum Wage Laws |
 
 ## Troubleshooting
 
 ### Error: "Employer claims overtime exemption"
-Cause: Certain positions (senior managers, positions requiring personal trust) may be exempt from overtime rules under the Hours of Work and Rest Law.
-Solution: Verify the employee's actual role and responsibilities. The exemption applies narrowly. Having a "manager" title alone is insufficient; the employee must have genuine managerial authority. If disputed, consult a labor attorney or the labor court.
+Cause: Senior managers and positions of trust can be exempt under the Hours of Work and Rest Law.
+Solution: The exemption is narrow and turns on actual authority, not a "manager" title. Where the employer kept no time records the burden shifts to them, which is what makes most overtime claims winnable. If disputed, go to the labour court.
 
 ### Error: "Employer not making pension contributions"
-Cause: Employer violating the mandatory pension order, common with small businesses or new employees.
-Solution: First, check the pay slip for pension deduction lines. If absent, send a written demand to the employer. If the employer does not comply within 30 days, file a complaint with the Ministry of Labor's enforcement division (agaf ha'akifa). The employee can also file a claim in labor court.
+Cause: Breach of the mandatory pension order, common in small businesses.
+Solution: Check the pay slip for pension lines and the deposit RATE (6% minimum to severance). If absent or short, send a written demand; if unmet in 30 days, complain to the Ministry of Labour enforcement division or file in the labour court.
 
 ### Error: "Severance not paid within 15 days"
-Cause: Employer delay, dispute over amount, or cash flow issues.
-Solution: Send a formal written demand (michtav drisha) citing the Severance Pay Law and the 15-day deadline. After 15 days, penalty interest (pitzuyei halanat pitzuyim) accrues automatically. If the employer continues to withhold, file a claim in labor court for the severance amount plus penalty interest.
+Cause: Employer delay, dispute over amount, or cash flow.
+Solution: Send a formal written demand (michtav drisha) citing the Severance Pay Law and the 15-day deadline, after which penalty interest (pitzuyei halanat pitzuyim) accrues automatically. State the deadline too: the penalty claim dies 60 days after the late payment is received (court may extend to 90), or one year from the sum falling due, whichever is earlier. The severance itself stays claimable for 7 years. File in labor court for both.
 
 ### Error: "Employer refuses convalescence pay"
-Cause: Employer unfamiliar with the obligation or claiming the employee has not completed one year.
-Solution: Verify that the employee has completed at least one full year of employment. Calculate the entitlement using the seniority table (Step 7) and the current daily rate. Send a written demand with the specific amounts owed. If unpaid, file a complaint with the Ministry of Labor or a claim in labor court.
+Cause: Unfamiliarity with the duty, or a claim under one year of service.
+Solution: Confirm one full year, then compute from the seniority table (Step 7) and the current daily rate, using the correct sector rate. On termination add the proportional part of the current year. Demand in writing; if unpaid, complain to the Ministry of Labour or file in the labour court.

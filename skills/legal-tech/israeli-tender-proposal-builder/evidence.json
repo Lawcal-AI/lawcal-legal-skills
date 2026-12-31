@@ -1,135 +1,994 @@
 {
   "schemaVersion": "1.0",
   "skill": "israeli-tender-proposal-builder",
-  "generated_at": "2026-06-26T00:08:55Z",
+  "generated_at": "2026-12-23T17:41:53Z",
   "claims": [
     {
-      "claim_id": "takanot-5753-1993",
-      "claim": "The operative regulations are Takanot Chovat HaMichrazim, 5753-1993, and Takana 6 sets the threshold conditions (registration in legally required registries plus required licenses).",
+      "claim_id": "takanot-5753-1993-takana-6",
+      "claim": "תקנה 6 of the Mandatory Tenders Regulations sets the threshold conditions for participating in a tender: registration in every registry maintained by law that is relevant to the subject of the contract, plus holding the licences required by law.",
       "source_url": "https://www.nevo.co.il/law_html/law01/242_002.htm",
-      "raw_snippet": "תקנות חובת המכרזים, תשנ\"ג-1993 ... תקנה 6 ... השתתפות במכרז תהיה מותנית בתנאים הבאים: רישום בכל מירשם המתנהל על פי דין...וכן קיומם של הרשיונות הנדרשים על פי דין",
-      "fetched_at": "2026-06-26T00:05:00Z",
-      "appears_in": ["SKILL.md", "SKILL_HE.md", "references/threshold-conditions.md", "metadata.json"]
+      "raw_snippet": "6. (א) השתתפות במכרז תהיה מותנית בתנאים הבאים: (1) רישום בכל מירשם המתנהל על פי דין הצריך לענין נושא ההתקשרות וכן קיומם של הרשיונות הנדרשים על פי דין;",
+      "fetched_at": "2026-08-09T15:45:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/threshold-conditions.md",
+        "metadata.json"
+      ]
     },
     {
       "claim_id": "chok-5752-1992-covered-bodies",
-      "claim": "Chok Chovat HaMichrazim (5752-1992) requires a tender before a public/governmental body signs a contract for work or a transaction.",
-      "source_url": "https://www.kolzchut.org.il/he/חוק_חובת_המכרזים",
-      "raw_snippet": "קובע שיש להוציא מכרז לפני חתימת חוזה לביצוע עבודה או עסקה עם גורם ממשלתי",
-      "fetched_at": "2026-06-26T00:06:00Z",
-      "appears_in": ["SKILL.md", "SKILL_HE.md", "metadata.json"]
-    },
-    {
-      "claim_id": "israeli-product-preference-15pct",
-      "claim": "Under Takanot Chovat HaMichrazim (Israeli-Product Preference), 5755-1995, an Israeli-made-goods offer wins the price criterion if its price is not more than 15% above the imported-goods offer; the committee divides the Israeli offer price by 1.15 for the comparison.",
-      "source_url": "https://www.nevo.co.il/law_html/law00/72502.htm",
-      "raw_snippet": "תינתן העדפה...להצעות לרכישת טובין מתוצרת הארץ שמחירם אינו עולה על מחיר הצעות לרכישת טובין מיובאים בתוספת של 15% ... מחיר ההצעה של טובין מתוצרת הארץ מחולק ב-1.15",
-      "fetched_at": "2026-06-26T00:06:30Z",
-      "appears_in": ["SKILL.md", "SKILL_HE.md"]
-    },
-    {
-      "claim_id": "women-controlled-preference-amendment15",
-      "claim": "Amendment 15 to the Mandatory Tenders Law (Section 2B / סעיף 2ב, 2002) gives a women-controlled business an identical-score tie-breaker: when two or more offers tie on the highest weighted score and one is from a woman-controlled business, it wins, provided an accountant's certificate and an affidavit are attached.",
-      "source_url": "https://www.michrazim-law.co.il/woman-controlled-business-preference/",
-      "raw_snippet": "כאשר לאחר שקלול התוצאות קיבלו שתי הצעות או יותר תוצאה משוקללת זהה שהיא התוצאה הגבוהה ביותר, ואחת מן ההצעות היא של עסק בשליטת אישה, תיבחר ההצעה האמורה כזוכה במכרז, ובלבד שצורף לה אישור ותצהיר. ... אישור הוא אישור של רואה חשבון כי בעסק מסוים אישה מחזיקה בשליטה ... תצהיר הוא תצהיר של מחזיקה בשליטה שהעסק הוא בשליטת אישה",
-      "fetched_at": "2026-06-26T00:07:00Z",
-      "appears_in": ["SKILL.md", "SKILL_HE.md"]
-    },
-    {
-      "claim_id": "reserve-preference-amendment26-50pct-20days",
-      "claim": "Amendment 26 to the Mandatory Tenders Law adds an identical-score tie-breaker for a business at least 50% controlled by an active reserve servicemember who served at least 20 days of reserve duty in the 12 months before the offer-submission deadline; on a tie the reserve-service offer wins if the bidder declared eligibility in the bid.",
-      "source_url": "https://www.sfa.law/עדכון-לקוחות-תיקון-מס-26-לחוק-חובת-מכרזי/",
-      "raw_snippet": "לפחות 50% מהמציע מוחזק על ידי משרת מילואים פעיל ... משרת המילואים שירת במילואים במשך 20 ימים לפחות במהלך 12 החודשים שקדמו ... במקרה בו מתקבלות מספר הצעות מיטביות עם ניקוד זהה, יזכה במכרז עסק המוחזק בידי משרת מילואים",
-      "fetched_at": "2026-06-26T00:07:30Z",
-      "appears_in": ["SKILL.md", "SKILL_HE.md"]
-    },
-    {
-      "claim_id": "reserve-preference-enacted-5-11-2024",
-      "claim": "Amendment 26 was approved by the Knesset on 5 November 2024.",
-      "source_url": "https://www.sfa.law/עדכון-לקוחות-תיקון-מס-26-לחוק-חובת-מכרזי/",
-      "raw_snippet": "ביום 5.11.2024 אישרה הכנסת את תיקון מס' 26",
-      "fetched_at": "2026-06-26T00:07:30Z",
-      "appears_in": ["SKILL.md", "SKILL_HE.md"]
-    },
-    {
-      "claim_id": "reserve-preference-supplements-amendment15",
-      "claim": "Amendment 26 supplements Amendment 15 (2002), which set a similar-format preference for women-controlled businesses.",
-      "source_url": "https://www.sfa.law/עדכון-לקוחות-תיקון-מס-26-לחוק-חובת-מכרזי/",
-      "raw_snippet": "תיקון זה מתווסף לתיקון מס' 15, שחוקק בשנת 2002, במסגרתו נקבעה העדפה במתכונת דומה לעסקים הנשלטים על ידי נשים",
-      "fetched_at": "2026-06-26T00:07:30Z",
-      "appears_in": ["SKILL.md", "SKILL_HE.md"]
-    },
-    {
-      "claim_id": "mr-gov-il-procurement-portal-yahalom",
-      "claim": "mr.gov.il is the Government Procurement Administration portal, and its upgraded Yahalom system includes a digital tender box.",
-      "source_url": "https://www.mr.gov.il/",
-      "raw_snippet": "מערכת יהלום המשודרגת גם הליך מקוצר וגם תיבה דיגיטלית במקום אחד",
-      "fetched_at": "2026-06-26T00:04:30Z",
-      "appears_in": ["SKILL.md", "SKILL_HE.md"]
-    },
-    {
-      "claim_id": "ref-nevo-takanot",
-      "claim": "Reference link: Takanot Chovat HaMichrazim 5753-1993 on Nevo resolves and shows Takana 6.",
-      "source_url": "https://www.nevo.co.il/law_html/law01/242_002.htm",
-      "raw_snippet": "תקנות חובת המכרזים, תשנ\"ג-1993",
-      "fetched_at": "2026-06-26T00:05:00Z",
-      "appears_in": ["SKILL.md", "SKILL_HE.md"]
-    },
-    {
-      "claim_id": "ref-nevo-product-preference",
-      "claim": "Reference link: Takanot (Israeli-Product Preference) 5755-1995 on Nevo resolves and shows the 15% mechanism.",
-      "source_url": "https://www.nevo.co.il/law_html/law00/72502.htm",
-      "raw_snippet": "תקנות חובת המכרזים (העדפת תוצרת הארץ), תשנ\"ה-1995",
-      "fetched_at": "2026-06-26T00:06:30Z",
-      "appears_in": ["SKILL.md", "SKILL_HE.md"]
+      "claim": "Under חוק חובת המכרזים, תשנ\"ב-1992, the State, every government corporation, religious council, health fund and higher-education institution may not enter into a contract for a transaction in goods or land, for the performance of work, or for the purchase of services, other than through a public tender giving every person an equal opportunity to participate.",
+      "source_url": "https://www.nevo.co.il/law_html/law01/242_001.htm",
+      "raw_snippet": "המדינה, כל תאגיד ממשלתי, מועצה דתית, קופת חולים ומוסד להשכלה גבוהה לא יתקשרו בחוזה לביצוע עיסקה בטובין או במקרקעין, או לביצוע עבודה, או לרכישת שירותים, אלא על-פי מכרז פומבי הנותן לכל אדם הזדמנות שווה להשתתף בו.",
+      "fetched_at": "2026-08-09T15:45:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "metadata.json"
+      ]
     },
     {
       "claim_id": "ref-kolzchut-law",
-      "claim": "Reference link: kolzchut plain-language page on Chok Chovat HaMichrazim resolves.",
+      "claim": "Reference link: the kolzchut plain-language page on חוק חובת המכרזים resolves and explains that a tender is required before a public body signs a contract for work or a transaction.",
       "source_url": "https://www.kolzchut.org.il/he/חוק_חובת_המכרזים",
       "raw_snippet": "קובע שיש להוציא מכרז לפני חתימת חוזה לביצוע עבודה או עסקה עם גורם ממשלתי",
-      "fetched_at": "2026-06-26T00:06:00Z",
-      "appears_in": ["SKILL.md", "SKILL_HE.md"]
+      "fetched_at": "2026-08-09T15:45:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
     },
     {
-      "claim_id": "ref-michrazim-law-women",
-      "claim": "Reference link: law-firm page on Section 2B women-controlled-business preference resolves and describes the tie-breaker plus required affidavit and accountant certificate.",
-      "source_url": "https://www.michrazim-law.co.il/woman-controlled-business-preference/",
-      "raw_snippet": "כאשר לאחר שקלול התוצאות קיבלו שתי הצעות או יותר תוצאה משוקללת זהה שהיא התוצאה הגבוהה ביותר, ואחת מן ההצעות היא של עסק בשליטת אישה, תיבחר ההצעה האמורה כזוכה במכרז, ובלבד שצורף לה אישור ותצהיר",
-      "fetched_at": "2026-06-26T00:07:00Z",
-      "appears_in": ["SKILL.md", "SKILL_HE.md"]
+      "claim_id": "ref-nevo-product-preference",
+      "claim": "Reference link: תקנות חובת המכרזים (העדפת תוצרת הארץ), תשנ\"ה-1995 on Nevo resolves.",
+      "source_url": "https://www.nevo.co.il/law_html/law00/72502.htm",
+      "raw_snippet": "תקנות חובת המכרזים (העדפת תוצרת הארץ), תשנ\"ה-1995",
+      "fetched_at": "2026-08-09T15:45:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
     },
     {
-      "claim_id": "ref-sfa-amendment26",
-      "claim": "Reference link: SFA law-firm client update on Amendment 26 resolves and states the 50% control, 20-day service, tie-breaker, and 5.11.2024 approval.",
-      "source_url": "https://www.sfa.law/עדכון-לקוחות-תיקון-מס-26-לחוק-חובת-מכרזי/",
-      "raw_snippet": "ביום 5.11.2024 אישרה הכנסת את תיקון מס' 26 ... לפחות 50% מהמציע מוחזק על ידי משרת מילואים פעיל ... 20 ימים לפחות במהלך 12 החודשים שקדמו",
-      "fetched_at": "2026-06-26T00:07:30Z",
-      "appears_in": ["SKILL.md", "SKILL_HE.md"]
+      "claim_id": "israeli-product-preference-15pct",
+      "claim": "Under the Israeli-product preference regulations the tender documents must state that a preference is given, within the price criterion, to offers for Israeli-made goods whose price is not more than 15% above the price of offers for imported goods.",
+      "source_url": "https://www.nevo.co.il/law_html/law00/72502.htm",
+      "raw_snippet": "תינתן העדפה בהתאם לתקנות משנה (ד) עד (ח) – במסגרת אמת המידה של המחיר – להצעות לרכישת טובין מתוצרת הארץ שמחירם אינו עולה על מחיר הצעות לרכישת טובין מיובאים בתוספת של 15%",
+      "fetched_at": "2026-08-09T15:45:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
     },
     {
-      "claim_id": "ref-mr-gov-il-portal",
-      "claim": "Reference link: mr.gov.il (Government Procurement Administration portal) resolves with HTTP 200 and replaces the prior 403-prone gov.il accountant-general URL.",
-      "source_url": "https://www.mr.gov.il/",
-      "raw_snippet": "מערכת יהלום המשודרגת גם הליך מקוצר וגם תיבה דיגיטלית במקום אחד",
-      "fetched_at": "2026-06-26T00:04:30Z",
-      "appears_in": ["SKILL.md", "SKILL_HE.md"]
+      "claim_id": "israeli-product-preference-divide-115",
+      "claim": "For the re-scoring, the price of the Israeli-made-goods offer is divided by 1.15.",
+      "source_url": "https://www.nevo.co.il/law_html/law00/72502.htm",
+      "raw_snippet": "מחיר ההצעה של טובין מתוצרת הארץ מחולק ב-1.15 או 1.10, לפי הענין",
+      "fetched_at": "2026-08-09T15:45:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
     },
     {
-      "claim_id": "ref-wikipedia-michraz",
-      "claim": "Reference link: Hebrew Wikipedia article on מכרז resolves and explains Chok Chovat HaMichrazim scope and covered bodies.",
-      "source_url": "https://he.wikipedia.org/wiki/מכרז",
-      "raw_snippet": "החובה מוטלת עליהם מכוח חוק חובת מכרזים, התשנ\"ב-1992 והתקנות שהותקנו על פיו.",
-      "fetched_at": "2026-06-26T00:12:00Z",
-      "appears_in": ["SKILL.md", "SKILL_HE.md"]
+      "claim_id": "women-controlled-preference-2b-tiebreak",
+      "claim": "סעיף 2ב of חוק חובת המכרזים gives a woman-controlled business an identical-score tie-breaker: where two or more offers receive the same highest weighted score and one is from a woman-controlled business, that offer is chosen as the winner, provided an accountant's certificate and an affidavit were attached at the time of submission.",
+      "source_url": "https://www.nevo.co.il/law_html/law01/242_001.htm",
+      "raw_snippet": "(ב) פורסם מכרז לפי הוראות חוק זה, ולאחר שקלול התוצאות, קיבלו שתי הצעות או יותר תוצאה משוקללת זהה שהיא התוצאה הגבוהה ביותר, ואחת מן ההצעות היא של עסק בשליטת אישה, תיבחר ההצעה האמורה כזוכה במכרז, ובלבד שצורף לה, בעת הגשתה, אישור ותצהיר.",
+      "fetched_at": "2026-08-09T15:45:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
     },
     {
-      "claim_id": "bid-guarantee-autonomous-norms",
-      "claim": "Public tenders typically require an autonomous bank guarantee (ervut bankait otonomit) callable on demand, with exact amount, validity period (often submission deadline plus 90 days), and template wording; deviations are grounds for disqualification under strict Israeli case law.",
-      "source_url": "https://www.kolzchut.org.il/he/חוק_חובת_המכרזים",
-      "raw_snippet": "קובע שיש להוציא מכרז לפני חתימת חוזה לביצוע עבודה או עסקה עם גורם ממשלתי",
-      "fetched_at": "2026-06-26T00:06:00Z",
-      "appears_in": ["SKILL.md", "SKILL_HE.md", "references/mandatory-declarations.md"]
+      "claim_id": "women-controlled-definition-over-50pct",
+      "claim": "Under סעיף 2ב, a controlling woman holder is an officer of the business who holds, alone or together with other women, directly or indirectly, more than 50% of every class of the means of control in the business.",
+      "source_url": "https://www.nevo.co.il/law_html/law01/242_001.htm",
+      "raw_snippet": "נושאת משרה בעסק אשר מחזיקה, לבד או יחד עם נשים אחרות, במישרין או בעקיפין, בלמעלה מ-50% מכל סוג של אמצעי השליטה בעסק",
+      "fetched_at": "2026-08-09T15:45:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "reserve-preference-2d-control-50pct",
+      "claim": "Under סעיף 2ד of חוק חובת המכרזים, a controlling reserve holder is an active reserve servicemember who is an officer of the business and holds, alone or together with other active reserve servicemembers, directly or indirectly, 50% or more of every class of the means of control in a micro, small or medium business.",
+      "source_url": "https://www.nevo.co.il/law_html/law01/242_001.htm",
+      "raw_snippet": "משרת מילואים פעיל שהוא נושא משרה בעסק אשר מחזיק, לבד או יחד עם משרתי מילואים פעילים אחרים, במישרין או בעקיפין, ב-50% או יותר מכל סוג של אמצעי השליטה בעסק זעיר, קטן או בינוני",
+      "fetched_at": "2026-08-09T15:45:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "reserve-preference-2d-20-days",
+      "claim": "Under סעיף 2ד, an active reserve servicemember is one who served at least 20 days of reserve duty during the 12 months before the final date for submitting offers in the tender.",
+      "source_url": "https://www.nevo.co.il/law_html/law01/242_001.htm",
+      "raw_snippet": "ששירת שירות מילואים 20 ימים לפחות במהלך 12 החודשים לפני המועד האחרון להגשת ההצעות במכרז",
+      "fetched_at": "2026-08-09T15:45:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "reserve-preference-2d-tiebreak",
+      "claim": "Under סעיף 2ד, where two or more offers receive the same highest weighted score and one is from a business controlled by an active reserve servicemember, that offer is chosen as the winner, provided a declaration by the controlling holder was attached at submission stating that he is serving active reserve duty, that the business is controlled by an active reserve servicemember, and that the offer is not that of a subsidiary of a large business.",
+      "source_url": "https://www.nevo.co.il/law_html/law01/242_001.htm",
+      "raw_snippet": "(ב) פורסם מכרז לפי הוראות חוק זה, ולאחר שקלול התוצאות קיבלו שתי הצעות או יותר תוצאה משוקללת זהה שהיא התוצאה הגבוהה ביותר, ואחת מן ההצעות היא של עסק אשר משרת מילואים פעיל מחזיק בשליטה בו, תיבחר ההצעה האמורה כזוכה במכרז כאמור, ובלבד שצורפה לה, בעת הגשתה, הצהרה של מחזיק בשליטה שלפיה מתקיימים כל אלה: (1) הוא משרת שירות מילואים פעיל בעת הגשת הצעתו; (2) העסק הוא בשליטת משרת מילואים פעיל; (3) ההצעה אינה של חברת בת של עסק גדול.",
+      "fetched_at": "2026-08-09T15:45:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "bid-guarantee-tender-committee-discretion",
+      "claim": "Under תקנה 16ב of the Mandatory Tenders Regulations the tender committee may condition participation in a public or closed tender, or in another competitive process, on depositing a guarantee on terms it sets covering the type of guarantee, its conditions, its amount and its duration.",
+      "source_url": "https://www.nevo.co.il/law_html/law01/242_002.htm",
+      "raw_snippet": "ועדת מכרזים רשאית לקבוע כי ההשתתפות במכרז פומבי או סגור, או בהליך תחרותי אחר, תהיה מותנית בהפקדת ערבות בתנאים שתקבע שעניינם סוג הערבות, תנאיה, גובהה ומשכה",
+      "fetched_at": "2026-08-09T15:45:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "bid-guarantee-forfeiture",
+      "claim": "Under תקנה 16ב the tender committee may order forfeiture of a bidder's tender guarantee, in whole or in part, after giving the bidder an opportunity to be heard.",
+      "source_url": "https://www.nevo.co.il/law_html/law01/242_002.htm",
+      "raw_snippet": "ועדת המכרזים תהיה רשאית להורות על חילוט ערבות מכרז של מציע, כולה או חלקה, אחרי שנתנה לו הזדמנות להשמיע את טענותיו",
+      "fetched_at": "2026-08-09T15:45:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "admin-courts-schedule-tenders",
+      "claim": "Tender matters of state bodies (s.2 Mandatory Tenders Law) and of local authorities are heard by the administrative court (First Schedule, item 5)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%9E%D7%A9%D7%A4%D7%98_%D7%9C%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%99%D7%9D_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%99%D7%9D",
+      "raw_snippet": "ועניני מכרזים של רשות מקומית",
+      "fetched_at": "2026-09-15T11:11:38Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "admin-petition-45-days",
+      "claim": "Absent another deadline, an administrative petition is filed without delay and within 45 days of the earliest of publication, notice to the petitioner, or the petitioner learning of the decision (reg 3(ב))",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%91%D7%AA%D7%99_%D7%9E%D7%A9%D7%A4%D7%98_%D7%9C%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%99%D7%9D_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%99%D7%9D_%28%D7%A1%D7%93%D7%A8%D7%99_%D7%93%D7%99%D7%9F%29",
+      "raw_snippet": "ולא יאוחר מארבעים וחמישה ימים מיום שההחלטה פורסמה כדין, או מיום שהעותר קיבל הודעה עליה או מיום שנודע לעותר עליה, לפי המוקדם",
+      "fetched_at": "2026-12-23T00:54:24Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "municipal-reservation-disqualifies",
+      "claim": "Municipal tender documents with a fundamental reservation or basic change are disqualified (reg 20(ג))",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA_%28%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D%29",
+      "raw_snippet": "שצורפה להם הסתייגות עקרונית או שינוי יסודי",
+      "fetched_at": "2026-09-15T11:11:38Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "state-inspection-30-days",
+      "claim": "A state-tender participant may inspect the protocol and the winning bid within 30 days of notice (reg 21(ה)(1))",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+      "raw_snippet": "המשתתף יהיה רשאי בתוך 30 ימים ממועד מסירת ההודעה לעיין בפרוטוקול ועדת המכרזים",
+      "fetched_at": "2026-09-15T11:11:38Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "state-inspection-trade-secret",
+      "claim": "Parts whose disclosure may reveal a trade or professional secret are excluded from inspection",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+      "raw_snippet": "לחשוף סוד מסחרי או סוד מקצועי",
+      "fetched_at": "2026-09-15T11:11:38Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "preference-gaza-20pct",
+      "claim": "Gaza-envelope goods get a 20% price preference",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "מאזור עוטף עזה שמחירם אינו עולה על מחיר הצעות לרכישת טובין מיובאים בתוספת של 20%",
+      "fetched_at": "2026-09-15T11:11:38Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "preference-export-gov-10pct",
+      "claim": "Government companies/units exporting at least 30% of output: preference rate 10%",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "אשר מיצאות 30% לפחות מתוצרתן, יהיה שיעור ההעדפה כאמור",
+      "fetched_at": "2026-09-15T11:11:38Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "preference-textile-50pct",
+      "claim": "Pref reg 3א(ד): 50% for Israeli textiles where the buyer is the National (formerly Internal) Security Ministry, the police or the prison service",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "מזמין שהוא המשרד לביטחון הפנים, משטרת ישראל ושירות בתי הסוהר יפעל לפי הוראות אלה",
+      "fetched_at": "2026-12-23T00:54:16Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "municipal-cpi-indexation",
+      "claim": "Municipal tender amounts are CPI-indexed (reg 2)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA_%28%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D%29",
+      "raw_snippet": "לפי שיעור עליית המדד החדש לעומת המדד היסודי",
+      "fetched_at": "2026-09-15T11:11:38Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "asakot-2b-two-offences",
+      "claim": "Public Bodies Transactions Law s.2ב: affidavit that the supplier and related party were not convicted of more than two offences",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%A1%D7%A7%D7%90%D7%95%D7%AA_%D7%92%D7%95%D7%A4%D7%99%D7%9D_%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D",
+      "raw_snippet": "לא הורשעו הספק ובעל זיקה אליו ביותר משתי עבירות",
+      "fetched_at": "2026-09-15T11:11:38Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "municipal-inspection-winning-bid",
+      "claim": "In a municipal tender every participant may inspect the committee final decision and the winning bid (reg 22(ט))",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA_%28%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D%29",
+      "raw_snippet": "רשאי כל משתתף במכרז לעיין בהחלטתה הסופית של הועדה, ובהצעת הזוכה במכרז",
+      "fetched_at": "2026-09-15T11:11:38Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "preference-split-tender-30m",
+      "claim": "A splittable goods tender above 30 million NIS lets the buyer cut a foreign supplier to 50% at the same price (reg 4)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "ששווי ההתקשרות בו עולה על 30 מיליון שקלים חדשים והניתן לפיצול",
+      "fetched_at": "2026-09-15T11:11:38Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "preference-split-50pct",
+      "claim": "Split-tender provision reduces the foreign supplier to 50% without price change",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "להקטין את היקף ההתקשרות עם ספק חוץ ל־50% ללא שינוי במחיר",
+      "fetched_at": "2026-09-15T11:11:38Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "asakot-2b1-disability",
+      "claim": "Public Bodies Transactions Law s.2ב1 requires a supplier affidavit on adequate representation of people with disabilities",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%A1%D7%A7%D7%90%D7%95%D7%AA_%D7%92%D7%95%D7%A4%D7%99%D7%9D_%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D",
+      "raw_snippet": "2ב1. ייצוג הולם לאנשים עם מוגבלות",
+      "fetched_at": "2026-09-15T11:11:38Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "asakot-2b-service-three-years",
+      "claim": "s.2ב(ב)(2): three years instead of one, but only for a \"service\" as defined in s.2 of the Labour Law Enforcement Law 2011",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%A1%D7%A7%D7%90%D7%95%D7%AA_%D7%92%D7%95%D7%A4%D7%99%D7%9D_%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D",
+      "raw_snippet": "כי במועד ההתקשרות חלפו שלוש שנים לפחות ממועד ההרשעה האחרונה",
+      "fetched_at": "2026-12-23T00:54:19Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "admin-petition-reg-3",
+      "claim": "The administrative-petition filing deadline is set in reg 3 (תקנה 3) of the administrative-courts procedure regulations",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%91%D7%AA%D7%99_%D7%9E%D7%A9%D7%A4%D7%98_%D7%9C%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%99%D7%9D_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%99%D7%9D_%28%D7%A1%D7%93%D7%A8%D7%99_%D7%93%D7%99%D7%9F%29",
+      "raw_snippet": "אף אם הוגשה בתוך אחד המועדים לפי תקנה 3",
+      "fetched_at": "2026-09-15T11:11:38Z",
+      "appears_in": [
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "competition-restrictive-arrangement-ban",
+      "claim": "Competition Law s.4: no person may be party to a restrictive arrangement without approval, permit or exemption",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%97%D7%A8%D7%95%D7%AA_%D7%94%D7%9B%D7%9C%D7%9B%D7%9C%D7%99%D7%AA",
+      "raw_snippet": "לא יהיה אדם צד להסדר כובל, כולו או מקצתו",
+      "fetched_at": "2026-09-15T11:11:38Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "competition-price-offered",
+      "claim": "Competition Law s.2(ב)(1): a restraint concerning the price to be offered is a restrictive arrangement (covers coordinating bid prices)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%97%D7%A8%D7%95%D7%AA_%D7%94%D7%9B%D7%9C%D7%9B%D7%9C%D7%99%D7%AA",
+      "raw_snippet": "המחיר שיידרש, שיוצע או שישולם",
+      "fetched_at": "2026-09-15T11:11:38Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "competition-criminal-offence",
+      "claim": "Competition Law s.47(א1): being party to an unapproved restrictive arrangement is a criminal offence punishable by imprisonment",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%97%D7%A8%D7%95%D7%AA_%D7%94%D7%9B%D7%9C%D7%9B%D7%9C%D7%99%D7%AA",
+      "raw_snippet": "מי שהיה צד להסדר כובל שלא אושר כדין",
+      "fetched_at": "2026-09-15T11:11:38Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "admin-petition-laches-reg-4",
+      "claim": "Reg 4: the court may dismiss a petition for delay even if filed within the reg 3 deadlines",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%91%D7%AA%D7%99_%D7%9E%D7%A9%D7%A4%D7%98_%D7%9C%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%99%D7%9D_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%99%D7%9D_%28%D7%A1%D7%93%D7%A8%D7%99_%D7%93%D7%99%D7%9F%29",
+      "raw_snippet": "רשאי לדחות עתירה אם ראה כי בנסיבות הענין היה שיהוי בהגשתה",
+      "fetched_at": "2026-09-15T11:11:38Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "preference-gaza-temporary",
+      "claim": "The Gaza-envelope preference is a temporary provision in force 1.9.2023 to 1.9.2028",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "הוראת שעה מיום 1.9.2023 עד יום 1.9.2028",
+      "fetched_at": "2026-09-15T11:11:38Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "asakot-2b-one-year",
+      "claim": "s.2ב(ב)(1), general rule: where there were more than two offences, at least one year has passed since the last conviction",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%A1%D7%A7%D7%90%D7%95%D7%AA_%D7%92%D7%95%D7%A4%D7%99%D7%9D_%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D",
+      "raw_snippet": "כי במועד ההתקשרות חלפה שנה אחת לפחות ממועד ההרשעה האחרונה",
+      "fetched_at": "2026-12-23T00:54:19Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "asakot-2b-service-sanctions",
+      "claim": "s.2ב(ב)(2)(ב): for those services, no financial sanctions for more than six violations in the preceding three years",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%A1%D7%A7%D7%90%D7%95%D7%AA_%D7%92%D7%95%D7%A4%D7%99%D7%9D_%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D",
+      "raw_snippet": "לא הוטלו על הספק או על בעל זיקה אליו עיצומים כספיים בשל יותר משש הפרות המהוות עבירה",
+      "fetched_at": "2026-12-23T00:54:19Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "akifa-service-catering",
+      "claim": "First Schedule to the Labour Law Enforcement Law 2011: \"service\" means security, cleaning, and catering when given to the employees of the party ordering the service",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%94%D7%92%D7%91%D7%A8%D7%AA_%D7%94%D7%90%D7%9B%D7%99%D7%A4%D7%94_%D7%A9%D7%9C_%D7%93%D7%99%D7%A0%D7%99_%D7%94%D7%A2%D7%91%D7%95%D7%93%D7%94",
+      "raw_snippet": "הסעדה, אם השירות ניתן לעובדי מזמין השירות",
+      "fetched_at": "2026-12-23T00:57:43Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "asakot-s2-bookkeeping-issuer",
+      "claim": "s.2: the bookkeeping certificate is issued by an authorised official, a CPA or a tax adviser and certifies books and reporting (it says nothing about tax debts)",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%A1%D7%A7%D7%90%D7%95%D7%AA_%D7%92%D7%95%D7%A4%D7%99%D7%9D_%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D",
+      "raw_snippet": "אישור מפקיד מורשה, מרואה־חשבון או מיועץ מס",
+      "fetched_at": "2026-12-23T00:54:19Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/mandatory-declarations.md"
+      ]
+    },
+    {
+      "claim_id": "state-reg-20d-disqualify",
+      "claim": "State reg 20(ד): the committee disqualifies bids that are missing, mistaken or based on wrong assumptions or misunderstanding, unless it decides otherwise for special recorded reasons",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+      "raw_snippet": "ועדת המכרזים תפסול הצעות אם הן חסרות, מוטעות או מבוססות על הנחות בלתי נכונות או על הבנה מוטעית של נושא המכרז",
+      "fetched_at": "2026-12-23T00:54:12Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "state-reg-20c-arithmetic",
+      "claim": "State reg 20(ג): the committee chair may correct scribal or arithmetic errors",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+      "raw_snippet": "נתגלו בהצעות טעויות סופר או טעויות חשבוניות, רשאי יושב ראש ועדת המכרזים לתקנן",
+      "fetched_at": "2026-12-23T00:54:12Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "municipal-reg-18c-unit-price",
+      "claim": "Municipal reg 18(ג): a mismatch between unit price and total is corrected according to the unit price",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA_%28%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D%29",
+      "raw_snippet": "תתוקן אי ההתאמה בהסתמך על המחיר של כל יחידה",
+      "fetched_at": "2026-12-23T00:54:18Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "state-reg-3-1-exemption",
+      "claim": "State reg 3(1): a ministry contract up to 50,000 NIS is exempt from tender, capped at 100,000 NIS per supplier in 12 months",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+      "raw_snippet": "התקשרות ששווייה אינו עולה על 50,000 שקלים חדשים; ואולם בכל תקופה רצופה של שנים עשר חודשים לא יתקשר המשרד עם מתקשר מסוים, בלא מכרז, לפי פסקה זו בהתקשרויות בסכום כולל העולה על 100,000 שקלים חדשים",
+      "fetched_at": "2026-12-23T00:54:12Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "state-reg-4-closed",
+      "claim": "State reg 4 (תקנה 4) lists the circumstances for a closed tender",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+      "raw_snippet": "אינה טעונה מכרז פומבי אלא מכרז סגור, אם היא אחת מאלה",
+      "fetched_at": "2026-12-23T00:54:12Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "municipal-reg-8-zuta",
+      "claim": "Municipal reg 8: מכרז זוטא is an amount-based track",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA_%28%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D%29",
+      "raw_snippet": "על פי מכרז שאינו פומבי (להלן – מכרז זוטא)",
+      "fetched_at": "2026-12-23T00:54:18Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/tender-types.md"
+      ]
+    },
+    {
+      "claim_id": "preference-only-if-foreign-wins",
+      "claim": "Pref reg 3(ד): the re-scoring happens when a foreign supplier would win without the preference",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "היה אמור לזכות במכרז, בהתאם לאמות המידה שנקבעו בו ללא העדפה, ספק חוץ",
+      "fetched_at": "2026-12-23T00:54:16Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "preference-price-offer",
+      "claim": "Pref reg 3(ו): the Israeli offer that ties or beats the foreign one is offered the contract at the price giving an equal weighted score",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "יציע המזמין למציע אותה הצעה להתקשר עמו במחיר שבו תקבל הצעתו תוצאה משוקללת זהה לזו של ספק החוץ",
+      "fetched_at": "2026-12-23T00:54:16Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "preference-declaration-cpa",
+      "claim": "Pref reg 3(ג): a declaration is a condition of the preference and a CPA certificate of the Israeli component a condition of signing",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "יידרש מציע כתנאי לחתימה על הסכם ההתקשרות להגיש אישור מאת רואה חשבון בדבר שיעור מחיר המרכיב הישראלי במחיר ההצעה",
+      "fetched_at": "2026-12-23T00:54:16Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "preference-textile-rate",
+      "claim": "Pref reg 3א(ד)(1): the textile rate is 50%",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "טקסטיל מיובאים בתוספת של 50%",
+      "fetched_at": "2026-12-23T00:54:16Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "preference-textile-mod-only",
+      "claim": "Pref reg 3א(ג): in Ministry of Defense and IDF textile tenders only offers of Israeli-made goods may take part",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "תנאי ולפיו תותר ההשתתפות במכרז לרכישת טקסטיל רק למציע הצעות של טובין מתוצרת הארץ",
+      "fetched_at": "2026-12-23T00:54:16Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "preference-textile-until",
+      "claim": "Pref reg 3א applies to tenders published until 15.7.2030",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "הוראת שעה על מכרזים שפורסמו בתקופה שמיום 28.9.2011 עד יום 15.7.2030",
+      "fetched_at": "2026-12-23T00:54:16Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "women-business-definition",
+      "claim": "s.2ב: \"business\" is an Israeli-registered company that is not publicly traded, or an Israeli-registered partnership",
+      "source_url": "https://www.nevo.co.il/law_html/law01/242_001.htm",
+      "raw_snippet": "חברה הרשומה בישראל שמניותיה אינן רשומות למסחר בבורסה",
+      "fetched_at": "2026-12-23T00:54:05Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "women-relatives-condition",
+      "claim": "s.2ב: the accountant's certificate also confirms the conditions about relatives of the controlling woman",
+      "source_url": "https://www.nevo.co.il/law_html/law01/242_001.htm",
+      "raw_snippet": "אינו קרוב של המחזיקה בשליטה",
+      "fetched_at": "2026-12-23T00:54:05Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "municipal-preference-15pct",
+      "claim": "Municipal reg 22(א): priority for Israeli-made goods priced up to 15% above imports",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA_%28%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D%29",
+      "raw_snippet": "כל עוד מחיריהם אינם גבוהים ביותר מ־15% ממחיר הטובין המיובאים",
+      "fetched_at": "2026-12-23T00:54:18Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "municipal-women-tiebreak",
+      "claim": "Municipal reg 22(ה1): women-controlled business tie-breaker",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA_%28%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D%29",
+      "raw_snippet": "ואחת מן ההצעות היא של עסק בשליטת אישה, תמליץ הוועדה על ההצעה האמורה",
+      "fetched_at": "2026-12-23T00:54:18Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "state-reg-6a-conviction",
+      "claim": "State reg 6א(א)(1): in a labor-intensive tender the committee rejects a bid if the bidder or a related party was convicted of breaching labor law in the three years before the deadline",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+      "raw_snippet": "הורשע בשלוש השנים שקדמו למועד האחרון להגשת ההצעות במכרז בשל הפרת דיני העבודה",
+      "fetched_at": "2026-12-23T00:54:12Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "state-reg-6a-fines",
+      "claim": "State reg 6א(א)(2): or was fined more than twice in the preceding year",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+      "raw_snippet": "ביותר משני קנסות בשל הפרת דיני העבודה",
+      "fetched_at": "2026-12-23T00:54:12Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "state-reg-20d-workers",
+      "claim": "State reg 20(ד): bids showing that workers rights would be harmed are disqualified",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+      "raw_snippet": "וכן הצעות שעולה מהן שבקיום ההתקשרות ייפגעו זכויות עובדים",
+      "fetched_at": "2026-12-23T00:54:12Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "state-reg-16b-withdrawal",
+      "claim": "State reg 16ב(ב)(3): withdrawal after the submission deadline is a forfeiture ground",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+      "raw_snippet": "הוא חזר בו מההצעה שהגיש למכרז לאחר חלוף המועד האחרון להגשת ההצעות במכרז",
+      "fetched_at": "2026-12-23T00:54:12Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "state-reg-16b-precondition",
+      "claim": "State reg 16ב(ב)(4): so is failing, after winning, to complete the preconditions the tender sets",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+      "raw_snippet": "אחרי שנבחר כזוכה במכרז הוא לא פעל לפי ההוראות הקבועות במכרז שהן תנאי מוקדם",
+      "fetched_at": "2026-12-23T00:54:12Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "state-reg-17v-framework",
+      "claim": "State reg 17ו(ה)(1): for each order the committee approaches all framework suppliers",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+      "raw_snippet": "ועדת המכרזים תפנה לקבלת הצעות מכל ספקי מכרז המסגרת",
+      "fetched_at": "2026-12-23T00:54:12Z",
+      "appears_in": [
+        "references/tender-types.md"
+      ]
+    },
+    {
+      "claim_id": "state-reg-5-expert",
+      "claim": "State reg 5 (תקנה 5) governs contracts with an expert professional",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+      "raw_snippet": "התקשרות עם בעל מקצוע מומחה",
+      "fetched_at": "2026-12-23T00:54:12Z",
+      "appears_in": [
+        "references/tender-types.md"
+      ]
+    },
+    {
+      "claim_id": "asakot-2b-wider-offences",
+      "claim": "s.2ב(א): for those services \"offence\" also covers the Third Schedule enactments",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%A1%D7%A7%D7%90%D7%95%D7%AA_%D7%92%D7%95%D7%A4%D7%99%D7%9D_%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D",
+      "raw_snippet": "גם עבירה על הוראות החיקוקים המנויות בתוספת השלישית לאותו חוק",
+      "fetched_at": "2026-12-23T00:54:19Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/mandatory-declarations.md"
+      ]
+    },
+    {
+      "claim_id": "asakot-2b1-100-employees",
+      "claim": "s.2ב1(א)(2)(ב): from 100 employees, an undertaking to contact the ministry director general",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%A1%D7%A7%D7%90%D7%95%D7%AA_%D7%92%D7%95%D7%A4%D7%99%D7%9D_%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D",
+      "raw_snippet": "אם הספק מעסיק 100 עובדים לפחות, הוא מצהיר על התחייבותו לפנות למנהל הכללי",
+      "fetched_at": "2026-12-23T00:54:19Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "equal-rights-s9-25",
+      "claim": "Equal Rights for Persons with Disabilities Law s.9 applies to employers of more than 25",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%95%D7%95%D7%99%D7%95%D7%9F_%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%9C%D7%90%D7%A0%D7%A9%D7%99%D7%9D_%D7%A2%D7%9D_%D7%9E%D7%95%D7%92%D7%91%D7%9C%D7%95%D7%AA",
+      "raw_snippet": "מעסיק המעסיק יותר מ־25 עובדים",
+      "fetched_at": "2026-12-23T01:08:43Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "bookkeeping-validity",
+      "claim": "The certificate form: valid until a stated date, no later than 31 March of the year after issue",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%A2%D7%A1%D7%A7%D7%90%D7%95%D7%AA_%D7%92%D7%95%D7%A4%D7%99%D7%9D_%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D_%28%D7%90%D7%9B%D7%99%D7%A4%D7%AA_%D7%A0%D7%99%D7%94%D7%95%D7%9C_%D7%97%D7%A9%D7%91%D7%95%D7%A0%D7%95%D7%AA%29_%28%D7%90%D7%99%D7%A9%D7%95%D7%A8%D7%99%D7%9D%29",
+      "raw_snippet": "ולא יאוחר מיום 31 במרס של השנה שלאחר השנה שבה הונפק האישור",
+      "fetched_at": "2026-12-23T01:08:35Z",
+      "appears_in": [
+        "references/mandatory-declarations.md"
+      ]
+    },
+    {
+      "claim_id": "defense-own-regs",
+      "claim": "Defense tenders have their own 1993 regulations; reg 17(ו) voids bids with a fundamental reservation",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA_%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%94%D7%91%D7%98%D7%97%D7%95%D7%9F%29",
+      "raw_snippet": "הצעות שצורפה להן הסתייגות עקרונית או שיש בהן שינוי יסודי של תנאי המכרז – פסולות",
+      "fetched_at": "2026-12-23T00:54:27Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "uni-own-regs",
+      "claim": "Higher-education institutions have their own tender regulations",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%AA%D7%A7%D7%A9%D7%A8%D7%95%D7%99%D7%95%D7%AA_%D7%A9%D7%9C_%D7%9E%D7%95%D7%A1%D7%93_%D7%9C%D7%94%D7%A9%D7%9B%D7%9C%D7%94_%D7%92%D7%91%D7%95%D7%94%D7%94%29",
+      "raw_snippet": "תקנות חובת המכרזים (התקשרויות של מוסד להשכלה גבוהה)",
+      "fetched_at": "2026-12-23T01:08:39Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "pref-35pct",
+      "claim": "Pref reg 1: Israeli-made goods need an Israeli component of at least 35% of the offer price",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "ובלבד שמחיר המרכיב הישראלי בהם מהווה 35% לפחות ממחיר ההצעה",
+      "fetched_at": "2026-12-23T00:54:16Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "pref-refusal",
+      "claim": "Pref reg 3(ח): if all refuse, the contract goes to the best-scoring Israeli offer",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "לא הסכים אף אחד מאותם המציעים להורדת מחיר כאמור, תיערך ההתקשרות עם מציע ההצעה של טובין מתוצרת הארץ",
+      "fetched_at": "2026-12-23T00:54:16Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "pref-textile-no-match",
+      "claim": "Pref reg 3א(ד)(3): under the 50% textile rule the Israeli offer that ties or beats the foreign one wins, with no price-match step",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "קיבלה הצעה של טובין מתוצרת הארץ תוצאה משוקללת זהה לזו של הצעת ספק החוץ או גבוהה ממנה, תיבחר אותה הצעה כזוכה במכרז",
+      "fetched_at": "2026-12-23T00:54:16Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "pref-textile-component",
+      "claim": "Pref reg 3א(א): textile component above 50%",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "מהווה יותר מחמישים אחוזים ממחיר ההצעה",
+      "fetched_at": "2026-12-23T00:54:16Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "pref-30m-indexed",
+      "claim": "Pref reg 18: the reg 4 amount is updated each 1 January",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "יעודכנו ב־1 בינואר של כל שנה החל בשנת 1996",
+      "fetched_at": "2026-12-23T00:54:16Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "pref-split-israeli-50",
+      "claim": "Pref reg 4(ב): the cheapest Israeli bidder is offered 50% at the foreign price",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "להתקשר עמו לגבי 50% מהיקף המכרז, במחיר ההצעה של ספק החוץ",
+      "fetched_at": "2026-12-23T00:54:16Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "women-officer",
+      "claim": "s.2ב: the controlling woman is an officer of the business and able to direct it",
+      "source_url": "https://www.nevo.co.il/law_html/law01/242_001.htm",
+      "raw_snippet": "היכולת לכוון את פעילותו",
+      "fetched_at": "2026-12-23T00:54:05Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "reserve-certificate",
+      "claim": "s.2ד: the 20 days are shown by a certificate, or by declaration if it could not be obtained",
+      "source_url": "https://www.nevo.co.il/law_html/law01/242_001.htm",
+      "raw_snippet": "על פי אישור המעיד על כך, ואם לא עלה בידו להשיג אישור כאמור",
+      "fetched_at": "2026-12-23T00:54:05Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "pref-made-in-area",
+      "claim": "Pref reg 1: Israeli-made includes goods made in the Area, by an Israeli citizen, permanent resident or Israeli-registered corporation",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "טובין שיוצרו בישראל או באזור בידי יצרן שהוא אזרח ישראל או תושב קבע בישראל, או תאגיד הרשום בישראל",
+      "fetched_at": "2026-12-23T00:54:16Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "pref-textile-workforce",
+      "claim": "Pref reg 3א(א): for textiles most of the bidder workforce must be Israeli citizens or permanent residents",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "שרוב עובדיו הם אזרחי ישראל או תושבי קבע בישראל",
+      "fetched_at": "2026-12-23T00:54:16Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "asakot-2b-tender-date",
+      "claim": "s.2ב(א): in a tender the look-back runs to the last date for submitting bids",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%A1%D7%A7%D7%90%D7%95%D7%AA_%D7%92%D7%95%D7%A4%D7%99%D7%9D_%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D",
+      "raw_snippet": "לענין התקשרות בעסקה בעקבות מכרז – המועד האחרון להגשת ההצעות במכרז",
+      "fetched_at": "2026-12-23T00:54:19Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "pref-textile-made-by-bidder",
+      "claim": "Pref reg 3א(א): for textiles, Israeli-made goods are goods made in Israel or the Area by the bidder (מציע) itself",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "טובין שיוצרו בישראל או באזור בידי מציע שהוא אזרח ישראל או תושב קבע בישראל, או תאגיד רשום בישראל, שרוב עובדיו",
+      "fetched_at": "2026-12-23T01:46:24Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "pref-yields-to-treaty",
+      "claim": "Mandatory Tenders Law סעיף 5א(ב): regulations under the law apply only so far as they do not conflict with Israel's treaty commitments",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+      "raw_snippet": "תקנות לפי חוק זה יחולו ככל שאינן סותרות התחייבות של המדינה באמנה בינלאומית",
+      "fetched_at": "2026-12-23T10:46:45Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "muni-reg-24-treaty",
+      "claim": "City tender reg 24(א): the regulations apply only so far as they do not conflict with Israel's treaty commitments",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA_%28%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D%29",
+      "raw_snippet": "תקנות אלה יחולו ככל שאינן סותרות התחייבות של המדינה לפי אמנה בין־לאומית",
+      "fetched_at": "2026-12-23T10:46:45Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "pref-who-is-buyer",
+      "claim": "Pref reg 1: the buyer bound by the regulations is the State or a government corporation, with exceptions",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "המדינה ותאגיד ממשלתי המתקשרים לפי תקנות אלה למעט חברה",
+      "fetched_at": "2026-12-23T10:46:45Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "pref-foreign-supplier-includes-importer",
+      "claim": "Pref reg 1: a foreign supplier includes an importer of imported goods",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D_%28%D7%94%D7%A2%D7%93%D7%A4%D7%AA_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%94%D7%90%D7%A8%D7%A5%29",
+      "raw_snippet": "יצרן, ספק או יבואן של טובין מיובאים",
+      "fetched_at": "2026-12-23T10:46:45Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "budgetkey-budget-data-1997",
+      "claim": "BudgetKey listing: budget data (not contracts) starts in 1997",
+      "source_url": "https://agentskills.co.il/en/mcp/budgetkey",
+      "raw_snippet": "Historical budget data spanning 1997-2025",
+      "fetched_at": "2026-12-23T17:37:12Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "budgetkey-few-contracts-before-2015",
+      "claim": "Live query of the BudgetKey contracts table: about 0.3 percent of dated procurement contracts are from before 2015",
+      "source_url": "https://next.obudget.org/api/query?query=select%20y.year%2C%20y.percent_of_contracts%2C%20t.percent_before_2015%20from%20%28select%20extract%28year%20from%20order_date%29%20as%20year%2C%20round%28100.0%2Acount%28%2A%29%2F%28select%20count%28%2A%29%20from%20contract_spending%20where%20order_date%20is%20not%20null%29%2C1%29%20as%20percent_of_contracts%20from%20contract_spending%20where%20order_date%20%3E%3D%20%272005-01-01%27%20group%20by%201%29%20y%20cross%20join%20%28select%20round%28100.0%2Asum%28case%20when%20order_date%20%3C%20%272015-01-01%27%20then%201%20else%200%20end%29%2Fcount%28%2A%29%2C1%29%20as%20percent_before_2015%20from%20contract_spending%20where%20order_date%20is%20not%20null%29%20t%20order%20by%201",
+      "raw_snippet": "\"percent_before_2015\": 0.3",
+      "fetched_at": "2026-12-23T17:37:12Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "il-budget-runs-locally",
+      "claim": "IL Budget listing: the server uses the stdio transport, so it runs on the user's computer",
+      "source_url": "https://agentskills.co.il/en/mcp/il-budget",
+      "raw_snippet": "Standard I/O (stdio)",
+      "fetched_at": "2026-12-23T17:37:12Z",
+      "appears_in": [
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "experience-bidders-own",
+      "claim": "Case-law summary: unless the tender says otherwise, the bidder itself must meet the experience condition (covers experience, not turnover or staff)",
+      "source_url": "https://www.dinrega.com/gs/%D7%A0%D7%99%D7%A1%D7%99%D7%95%D7%9F%20%D7%A7%D7%95%D7%93%D7%9D%20%D7%A9%D7%9C%20%D7%9E%D7%A6%D7%99%D7%A2%20%D7%91%D7%9E%D7%9B%D7%A8%D7%96",
+      "raw_snippet": "בהיעדר קביעה אחרת בתנאי המיכרז, על המציע עצמו להיות זה אשר עומד בתנאי הסף בדבר ניסיון",
+      "fetched_at": "2026-12-23T17:41:53Z",
+      "appears_in": [
+        "references/threshold-conditions.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "gov-corporation-definition",
+      "claim": "Mandatory Tenders Law s.1: a government corporation is a government company, its subsidiary, or a corporation set up by statute",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+      "raw_snippet": "חברה ממשלתית, חברת־בת ממשלתית, או תאגיד שהוקם בחוק",
+      "fetched_at": "2026-12-23T17:41:53Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "budgetkey-hosted-http",
+      "claim": "BudgetKey listing: hosted as an HTTP endpoint",
+      "source_url": "https://agentskills.co.il/en/mcp/budgetkey",
+      "raw_snippet": "Hosted as an HTTP endpoint, no local setup required",
+      "fetched_at": "2026-12-23T17:41:53Z",
+      "appears_in": [
+        "SKILL_HE.md"
+      ]
     }
   ]
 }

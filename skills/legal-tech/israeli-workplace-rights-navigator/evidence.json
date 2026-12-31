@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "skill": "israeli-workplace-rights-navigator",
-  "generated_at": "2026-06-25T00:00:00Z",
+  "generated_at": "2026-11-12T00:00:00Z",
   "claims": [
     {
       "claim_id": "min-wage-2026",
@@ -14,45 +14,38 @@
         "SKILL_HE.md",
         "references/entitlements-calculator.md",
         "references/labor-laws-summary.md"
-      ]
-    },
-    {
-      "claim_id": "min-wage-ratio",
-      "claim": "The monthly minimum wage is updated every April and is set at no less than 47.5% of the national average wage.",
-      "source_url": "https://www.kolzchut.org.il/he/שכר_מינימום",
-      "raw_snippet": "שכר המינימום מתעדכן בכל אפריל ולא יפחת מ-47.5% מהשכר הממוצע במשק; נכון לינואר 2026 השכר הממוצע עומד על כ-13,623 ₪",
-      "fetched_at": "2026-06-25T00:00:00Z",
-      "appears_in": [
-        "SKILL.md",
-        "SKILL_HE.md",
-        "references/entitlements-calculator.md",
-        "references/labor-laws-summary.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
     },
     {
       "claim_id": "havraa-private-418",
-      "claim": "The in-force private-sector convalescence pay (dmei havra'a) rate as of June 2026 is NIS 418 per day.",
-      "source_url": "https://www.kolzchut.org.il/he/דמי_הבראה",
-      "raw_snippet": "דמי ההבראה במגזר הפרטי עומדים כיום על 418 ש\"ח וצפויים לעלות ל-451.5 ש\"ח",
-      "fetched_at": "2026-06-25T00:00:00Z",
+      "claim": "The private-sector convalescence (havra'a) rate for havra'a year 2026 is NIS 451.5 per day; the previous rate was NIS 418. The public-sector rate is NIS 511.6.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%9E%D7%99_%D7%94%D7%91%D7%A8%D7%90%D7%94",
+      "raw_snippet": "דמי ההבראה במגזר הפרטי לשנת ההבראה 2026 עומדים על 451.5 ש\"ח",
+      "fetched_at": "2026-08-29T21:46:48+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/entitlements-calculator.md",
         "references/labor-laws-summary.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
     },
     {
       "claim_id": "havraa-increase-451",
-      "claim": "The Histadrut and the employers signed an agreement on 22 June 2026 to raise the private-sector convalescence rate to NIS 451.5 per day, pending the Ministry of Labor extension order (tzav harchava), then applied retroactively.",
-      "source_url": "https://www.kolzchut.org.il/he/דמי_הבראה",
-      "raw_snippet": "נחתם הסכם לעדכון תעריף דמי ההבראה לעובדים במגזר הפרטי לסכום של 451.5 ש\"ח אך טרם נחתם צו הרחבה",
-      "fetched_at": "2026-06-25T00:00:00Z",
+      "claim": "An employer who already paid havra'a for 2026 at the old NIS 418 rate must top up to NIS 451.5, a difference of NIS 33.50 per havra'a day. The applicable rate follows the havra'a year, not the payment date.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%9E%D7%99_%D7%94%D7%91%D7%A8%D7%90%D7%94",
+      "raw_snippet": "תעריף דמי ההבראה התעדכן ביום 18.08.2026 לגבי התקופה שהחל מ-1.7.2025 ועד 30.6.2026. מעסיקים שכבר שילמו דמי הבראה עבור תקופה זו לפי התעריף הישן (418 ש\"ח), יצטרכו לשלם הפרשים לסכום העדכני של 451.5 ש\"ח.",
+      "fetched_at": "2026-08-29T21:46:48+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/entitlements-calculator.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
     },
     {
       "claim_id": "havraa-public-511",
@@ -65,19 +58,23 @@
         "SKILL_HE.md",
         "references/entitlements-calculator.md",
         "references/labor-laws-summary.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
     },
     {
       "claim_id": "havraa-days-table",
-      "claim": "Convalescence days by seniority: 5 (year 1), 6 (years 2-3), 7 (years 4-10), 8 (years 11-15), 9 (years 16-19), 10 (year 20+).",
+      "claim": "Convalescence days by seniority in the private sector: 5 (year 1), 6 (years 2-3), 7 (years 4-10), 8 (years 11-15), 9 (years 16-19), 10 (year 20 onward).",
       "source_url": "https://www.kolzchut.org.il/he/דמי_הבראה",
-      "raw_snippet": "מספר ימי ההבראה לפי ותק: שנה 1 - 5 ימים; שנים 2-3 - 6 ימים; שנים 4-10 - 7 ימים; שנים 11-15 - 8 ימים; שנים 16-19 - 9 ימים; משנה 20 ואילך - 10 ימים",
+      "raw_snippet": "שנה ראשונה 5 ימים שנה שנייה ושנה שלישית 6 ימים שנים רביעית עד עשירית 7 ימים שנים אחת עשרה עד חמש עשרה 8 ימים שנים שש עשרה עד תשע עשרה 9 ימים שנה עשרים ואילך 10 ימים",
       "fetched_at": "2026-06-25T00:00:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/entitlements-calculator.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
     },
     {
       "claim_id": "dmei-nesia-cap-2026",
@@ -89,7 +86,9 @@
         "SKILL.md",
         "SKILL_HE.md",
         "references/entitlements-calculator.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
     },
     {
       "claim_id": "severance-tax-exemption-ceiling-2026",
@@ -101,18 +100,35 @@
         "SKILL.md",
         "SKILL_HE.md",
         "references/entitlements-calculator.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
     },
     {
-      "claim_id": "pregnancy-dismissal-6-month-permit",
-      "claim": "Under the Employment of Women Law s.9(a) (סעיף 9(א) לחוק עבודת נשים), the Ministry of Labor permit requirement to dismiss a pregnant employee (or reduce her position) attaches only once she has at least 6 months of tenure with that employer. Below 6 months no permit is required, but a dismissal because of the pregnancy is still unlawful discrimination.",
-      "source_url": "https://www.kolzchut.org.il/he/פיטורי_עובדת_בהיריון",
-      "raw_snippet": "לא ניתן לפטר עובדת בהריון ללא היתר ממשרד העבודה, אם במועד סיום יחסי העבודה חלפה חצי שנה ממועד תחילת העבודה, ללא קשר להיקף משרת העובדת או סיבת הפיטורים",
+      "claim_id": "pregnancy-dismissal-6-month-permit-a",
+      "claim": "Once a pregnant employee has at least 6 months with the same employer or workplace she may not be dismissed for any reason without a permit from the official in charge of the Employment of Women Law, and no permit is given where the pregnancy is the reason.",
+      "source_url": "https://www.kolzchut.org.il/he/איסור_פיטורי_עובדת_בהיריון",
+      "raw_snippet": "אם העובדת מועסקת לפחות 6 חודשים אצל אותו מעסיק או באותו מקום עבודה, אסור לפטר אותה מכל סיבה שהיא אלא בהיתר מאת הממונה על חוק עבודת נשים",
       "fetched_at": "2026-06-26T00:00:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
+    },
+    {
+      "claim_id": "pregnancy-dismissal-6-month-permit-b",
+      "claim": "Dismissal of a pregnant employee because of the pregnancy is prohibited from her first day of work regardless of seniority (a discrimination ground under the Equal Employment Opportunities Law), separate from the 6-month permit rule in Employment of Women Law s.9(a) (סעיף 9(א)).",
+      "source_url": "https://www.kolzchut.org.il/he/איסור_פיטורי_עובדת_בהיריון",
+      "raw_snippet": "אסור למעסיק לפטר עובדת בהיריון אם הסיבה לפיטורים היא ההיריון, בלי קשר לוותק של העובדת.",
+      "fetched_at": "2026-06-26T00:00:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
     },
     {
       "claim_id": "pay-slip-wage-protection-s24",
@@ -124,7 +140,9 @@
         "SKILL.md",
         "SKILL_HE.md",
         "references/labor-laws-summary.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
     },
     {
       "claim_id": "maternity-full-allowance",
@@ -135,18 +153,35 @@
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
     },
     {
-      "claim_id": "maternity-partial-allowance",
-      "claim": "Partial birth allowance of 56 days (8 weeks) requires national insurance contributions for 6 of the 14 months preceding the work stoppage.",
+      "claim_id": "maternity-partial-allowance-a",
+      "claim": "Partial birth allowance (the 8-week track) requires national insurance contributions for 6 of the 14 months preceding the day work stopped.",
       "source_url": "https://www.kolzchut.org.il/he/דמי_לידה",
-      "raw_snippet": "העובדת שילמה דמי ביטוח לאומי עבור 6 חודשים מתוך 14 החודשים שקדמו ליום שבו הפסיקה לעבוד ... תהיה זכאית לדמי לידה חלקיים של 56 ימים",
+      "raw_snippet": "העובדת שילמה דמי ביטוח לאומי עבור 6 חודשים מתוך 14 החודשים שקדמו ליום שבו הפסיקה לעבוד.",
       "fetched_at": "2026-06-25T00:00:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
+    },
+    {
+      "claim_id": "maternity-partial-allowance-b",
+      "claim": "The partial birth-allowance track is 8 weeks, which equals 56 days.",
+      "source_url": "https://www.kolzchut.org.il/he/דמי_לידה",
+      "raw_snippet": "למי שזכאית לדמי לידה במשך 8 שבועות (56 ימים)",
+      "fetched_at": "2026-06-25T00:00:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
     },
     {
       "claim_id": "maternity-daily-cap-2026",
@@ -157,59 +192,102 @@
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
     },
     {
       "claim_id": "child-sick-single-parent-110",
-      "claim": "A single parent of a child (up to age 18) with a malignant disease, or an illness requiring dialysis, is entitled to charge up to 110 days of absence per year on account of sick days or vacation days, given at least one year with the same employer.",
-      "source_url": "https://www.kolzchut.org.il/en/Sick_Days_Due_to_an_Ill_Child_for_a_Single_Parent",
-      "raw_snippet": "A single parent whose child (up to age 18) suffers from a malignant disease, or an illness that requires dialysis is entitled to charge up to 110 days of absence on account of sick days or vacation days on condition that the parent has worked at least one year for the same employer.",
-      "fetched_at": "2026-06-25T00:00:00Z",
+      "claim": "Up to 110 days of absence where the child has a malignant illness or is on dialysis and the OTHER parent did not take leave for the child, subject to at least one year of tenure and the child being under 18. The condition is the other parent's non-use, not single-parent status as such.",
+      "source_url": "https://www.kolzchut.org.il/he/ימי_מחלה_עקב_מחלת_ילד",
+      "raw_snippet": "עובדים שילדיהם חולי סרטן או מטופלים בדיאליזה, זכאים להיעדר עד 110 ימים בשנה אם: עבדו שנה לפחות אצל אותו מעסיק ילדיהם מתחת לגיל 18 ההורה השני לא נעדר מהעבודה לצורך הטיפול בילד",
+      "fetched_at": "2026-07-26T19:34:02Z",
       "appears_in": [
         "references/entitlements-calculator.md"
-      ]
+      ],
+      "note": "Condition corrected from 'single parent' to 'the other parent did not take leave'; verified on the Hebrew page.",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
     },
     {
       "claim_id": "child-sick-two-parent-90",
-      "claim": "For a child with a terminal (malignant) illness or on dialysis, two parents share a pool of up to 90 days per year.",
-      "source_url": "https://www.kolzchut.org.il/en/Sick_Days_Due_to_an_Ill_Child",
-      "raw_snippet": "When the child suffers from a malignant disease, the two parents may charge together up to 90 days per year of absence on account of sick days or vacation days.",
-      "fetched_at": "2026-06-25T00:00:00Z",
+      "claim": "Where a child has a malignant illness or is on dialysis and the other parent also takes leave to care for the child, EACH parent is entitled to up to 90 days of absence. This is not a shared pool.",
+      "source_url": "https://www.kolzchut.org.il/he/ימי_מחלה_עקב_מחלת_ילד",
+      "raw_snippet": "אם גם ההורה השני נעדר מעבודתו לצורך הטיפול בילד - יהיה כל אחד מההורים זכאי לעד 90 ימי היעדרות",
+      "fetched_at": "2026-07-26T19:34:02Z",
       "appears_in": [
         "references/entitlements-calculator.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
     },
     {
-      "claim_id": "child-sick-general-8-16",
-      "claim": "Up to 8 sick days per year per child under 16; up to 16 days for a child with a disability.",
-      "source_url": "https://www.kolzchut.org.il/en/Sick_Days_Due_to_an_Ill_Child",
-      "raw_snippet": "An employee is entitled to charge up to 8 days a year per child under the age of 16, and up to 16 days a year for a child with a disability.",
-      "fetched_at": "2026-06-25T00:00:00Z",
+      "claim_id": "child-sick-general-8-18",
+      "claim": "Up to 8 sick days a year for a child under 16. The quota is per employee and does not vary with the scope of the position or the number of children. Where the child has a serious illness or a permanent disability the quota is 18 days a year.",
+      "source_url": "https://www.kolzchut.org.il/he/ימי_מחלה_עקב_מחלת_ילד",
+      "raw_snippet": "כל עובד יכול לנצל עד 8 ימי מחלה בשנה עבור מחלת ילדיו שגילם אינו עולה על 16 (אלא אם מדובר במחלה קשה או לקות קבועה, שאז ניתן לנצל עד 18 ימים)",
+      "fetched_at": "2026-07-26T19:14:28Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/entitlements-calculator.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
     },
     {
-      "claim_id": "sick-pay-graduated",
-      "claim": "Sick pay is graduated: 0% on day 1, 50% on days 2-3, 100% from day 4 onward. Accrual 1.5 days/month (18/year), maximum 90 days accumulated.",
+      "claim_id": "sick-pay-graduated-a",
+      "claim": "Sick pay is graduated: no payment on the first day of absence, 50% on each of the second and third days, and full pay (100%) from the fourth day onward.",
       "source_url": "https://www.kolzchut.org.il/he/דמי_מחלה",
-      "raw_snippet": "ביום המחלה הראשון העובד אינו זכאי לתשלום (0%), בימים השני והשלישי הוא זכאי ל-50% מדמי המחלה, ומהיום הרביעי ואילך ל-100%. צבירה: 1.5 ימי מחלה לכל חודש (18 ימים בשנה), עד מקסימום של 90 ימים",
+      "raw_snippet": "על יום ההיעדרות הראשון העובדים לא זכאים לתשלום. על כל אחד מימי ההיעדרות השני והשלישי העובדים זכאים לתשלום בגובה 50% מהשכר שהיו אמורים לקבל באותו יום אילו עבדו. מיום ההיעדרות הרביעי והלאה העובדים זכאים לתשלום בגובה השכר המלא",
       "fetched_at": "2026-06-25T00:00:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/entitlements-calculator.md",
         "references/labor-laws-summary.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
+    },
+    {
+      "claim_id": "sick-pay-graduated-b",
+      "claim": "Sick days accrue at 1.5 days per full month of work (18 days a year), with a maximum accumulation of 90 days.",
+      "source_url": "https://www.kolzchut.org.il/he/דמי_מחלה",
+      "raw_snippet": "בכל חודש עבודה מלא, העובד צובר 1.5 ימי מחלה (18 ימי מחלה בשנת עבודה מלאה)",
+      "fetched_at": "2026-06-25T00:00:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md",
+        "references/labor-laws-summary.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
+    },
+    {
+      "claim_id": "sick-pay-graduated-c",
+      "claim": "The maximum number of sick days that can be accumulated is 90.",
+      "source_url": "https://www.kolzchut.org.il/he/דמי_מחלה",
+      "raw_snippet": "הכמות המקסימלית של ימי מחלה שאפשר לצבור היא 90.",
+      "fetched_at": "2026-06-25T00:00:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md",
+        "references/labor-laws-summary.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
     },
     {
       "claim_id": "vacation-table",
-      "claim": "Annual leave by seniority (gross calendar days on a 6-day basis): 16 (years 1-5), 18 (year 6), 21 (year 7), 22 (year 8), 23 (year 9), 24 (year 10), 25 (11), 26 (12), 27 (13), 28 (14+); net working days for a 5-day week range 12 to 20.",
-      "source_url": "https://www.kolzchut.org.il/he/חופשה_שנתית",
-      "raw_snippet": "לפי חוק חופשה שנתית מספר ימי החופשה לפי ותק עומד על 16 ימים בשנים 1-5, 18 ימים בשנה השישית, 21 בשביעית, 22 בשמינית, 23 בתשיעית, 24 בעשירית ועד 28 ימים בשנה ה-14 ואילך",
-      "fetched_at": "2026-06-25T00:00:00Z",
+      "claim": "Annual Leave Law statute-only table for a 5-day week: net days 12 (years 1-5), 14 (6), 15 (7), 16 (8), 17 (9), 18 (10), 19 (11), 20 (12), 20 (13), 20 (14+); gross days 16, 18, 21, 22, 23, 24, 25, 26, 27, 28.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1%D7%A4%D7%A8_%D7%99%D7%9E%D7%99_%D7%94%D7%97%D7%95%D7%A4%D7%A9%D7%94_%D7%94%D7%A9%D7%A0%D7%AA%D7%99%D7%AA_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%91%D7%9E%D7%A7%D7%95%D7%9E%D7%95%D7%AA_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%A9%D7%91%D7%94%D7%9D_%D7%9E%D7%95%D7%A0%D7%94%D7%92_%D7%A9%D7%91%D7%95%D7%A2_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%91%D7%9F_5_%D7%99%D7%9E%D7%99%D7%9D",
+      "raw_snippet": "6 שנים 14 18 7 שנים 15 21 8 שנים 16 22 9 שנים 17 23 10 שנים 18 24 11 שנים 19 25 12 שנים 20 26 13 שנים 20 27 14 שנים ומעלה 20 28",
+      "fetched_at": "2026-10-25T09:56:29Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -217,36 +295,145 @@
       ]
     },
     {
-      "claim_id": "overtime-rates",
-      "claim": "Standard workday 8 hours, work week 42 hours, weekly rest at least 36 consecutive hours. Overtime: 125% for the first 2 hours, 150% beyond; 150% on the weekly rest day. Max overtime 4/day, 12/week, total day capped at 12 hours.",
-      "source_url": "https://www.kolzchut.org.il/he/חוק_שעות_עבודה_ומנוחה",
-      "raw_snippet": "יום עבודה רגיל הוא 8 שעות ושבוע העבודה הוא 42 שעות; מנוחה שבועית של לפחות 36 שעות רצופות. תוספת שעות נוספות: 125% לשעתיים הראשונות ו-150% לאחר מכן, וכן 150% בעבודה ביום המנוחה השבועית",
+      "claim_id": "overtime-rates-a",
+      "claim": "Overtime on a weekday is paid at 125% of the regular hourly wage for the first 2 overtime hours and 150% from the third overtime hour onward.",
+      "source_url": "https://www.kolzchut.org.il/he/גמול_עבור_שעות_נוספות",
+      "raw_snippet": "תשלום של 125% משכר שעת עבודה רגילה (כלומר תוספת של 25% על ערך שעת העבודה רגילה) עבור השעתיים הנוספות הראשונות ביום עבודה. תשלום של 150% (כלומר תוספת של 50% על ערך שעת עבודה רגילה) מהשעה השלישית ואילך.",
       "fetched_at": "2026-06-25T00:00:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/labor-laws-summary.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
     },
     {
-      "claim_id": "pension-rates-6-65-833",
-      "claim": "Mandatory pension contributions: employee 6% (6.0%), employer 6.5% pension savings, plus 8.33% employer severance (Section 14). Totals 12.5% pension, 14.83% employer, 20.83% combined.",
-      "source_url": "https://www.kolzchut.org.il/he/פנסיית_חובה",
-      "raw_snippet": "שיעורי ההפרשה לפנסיית חובה: 6% הפרשת עובד, 6.5% הפרשת מעסיק לתגמולים, ו-8.33% הפרשת מעסיק לפיצויים לפי סעיף 14",
+      "claim_id": "overtime-rates-b",
+      "claim": "In the private sector the work week is 42 hours, and overtime is owed for every hour beyond 42 regular weekly hours.",
+      "source_url": "https://www.kolzchut.org.il/he/גמול_עבור_שעות_נוספות",
+      "raw_snippet": "במגזר הפרטי, שבוע העבודה עומד על 42 שעות עבודה",
       "fetched_at": "2026-06-25T00:00:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/labor-laws-summary.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
+    },
+    {
+      "claim_id": "overtime-rates-c",
+      "claim": "Weekly rest must be at least 36 consecutive hours.",
+      "source_url": "https://www.kolzchut.org.il/he/גמול_עבור_שעות_נוספות",
+      "raw_snippet": "אורך המנוחה השבועית צריך להיות 36 שעות רצופות לפחות",
+      "fetched_at": "2026-06-25T00:00:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/labor-laws-summary.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
+    },
+    {
+      "claim_id": "overtime-rates-d",
+      "claim": "Under the general overtime permit of 14.03.2018 the work day including overtime may not exceed 12 hours, and an employee may not work more than 16 overtime hours in a work week.",
+      "source_url": "https://www.kolzchut.org.il/he/מגבלות_על_העסקה_בשעות_נוספות",
+      "raw_snippet": "אורך יום העבודה, כולל השעות הנוספות, לא יעלה על 12 שעות. בשבוע עבודה לא ניתן להעסיק עובד יותר מ-16 שעות נוספות.",
+      "fetched_at": "2026-06-25T00:00:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/labor-laws-summary.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
+    },
+    {
+      "claim_id": "mandatory-pension-rates-18-5",
+      "claim": "Mandatory pension contributions from January 2017: 18.5% of salary in total, of which 6.0% is the employee's and the remaining 12.5% the employer's, split as 6.5% employer tagmulim and 6% employer severance. 8.33% is NOT the statutory severance rate: it is the 1/12 rate that fully funds the statutory one-month-per-year and is what a full Section 14 (סעיף 14) release requires, giving an employer side of 14.83% and a total of 20.83%. At the 6% minimum the severance component covers about 72% of the statutory figure, so a completion payment is owed.",
+      "source_url": "https://www.kolzchut.org.il/he/ביטוח_פנסיוני_לעובדים",
+      "raw_snippet": "החל ממשכורת ינואר 2017, שיעור ההפרשות הוא 18.5%, מתוכן 6% על חשבון העובד והיתר על חשבון המעסיק",
+      "fetched_at": "2026-07-26T19:42:28Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/entitlements-calculator.md",
         "references/labor-laws-summary.md"
-      ]
+      ],
+      "note": "Employer split (6.5% tagmulim, 6% pitzuyim, 12.5% total) is stated on the same page. The 72% figure is arithmetic: 6 divided by 8.33 is about 0.72.",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
     },
     {
-      "claim_id": "section-45a-credit",
-      "claim": "Section 45a (סעיף 45א) of the Income Tax Ordinance grants a 35% income-tax credit on the employee's pension contribution up to 7% of salary, with an annual ceiling of about NIS 8,148 (8,148 ש\"ח) in 2026.",
+      "claim_id": "mandatory-pension-start-date",
+      "claim": "Mandatory pension order, consolidated version (Yalkut HaPirsumim 6302, 27.9.2011), clause 6(ה): entitlement starts right after 6 months of work (the waiting period); an employee insured when hired is entitled from the first day, with deposits made after 3 months of work or at the end of the tax year, whichever is earlier, retroactively to the start of work. Only the insured employee's deposits are retroactive. The Labour Ministry page states the same rule.",
+      "source_url": "https://www.gov.il/he/pages/n1-pension",
+      "secondary_source_url": "https://www.gov.il/BlobFolder/guide/labor-wage/he/workers-rights_working-conditions_pension_H096.pdf",
+      "raw_snippet": "הזכאות תחל רק לאחר שחלפו 6 חודשים מהיום בו התחילו את עבודתם",
+      "fetched_at": "2026-12-31T00:00:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "SKILL_EN.md",
+        "references/entitlements-calculator.md",
+        "references/labor-laws-summary.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-31"
+    },
+    {
+      "claim_id": "section-45a-credit-a",
+      "claim": "The 2026 ceiling for the pension-contribution tax credit is NIS 8,148 (8,148 ש\"ח) a year, and in any case no more than 7% of salary.",
       "source_url": "https://www.kolzchut.org.il/he/זיכוי_ממס_הכנסה_בגין_הפרשות_לביטוח_פנסיוני",
-      "raw_snippet": "זיכוי ממס הכנסה בשיעור 35% מתוך הסכומים שהפריש ... עד 7% מהשכר ... עד תקרה של 8,148 ₪ בשנה (נכון לשנת 2026); ההסדר קבוע בסעיפים 45א' ו-47 לפקודת מס הכנסה",
+      "raw_snippet": "נכון ל-2026, הסכום המקסימלי שעובד יכול להפריש ולזכות בהטבת המס הוא 8,148 ₪ לשנה (בממוצע 679 ₪ לחודש) ובכל מקרה לא יותר מ-7% מהשכר",
       "fetched_at": "2026-06-25T00:00:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md",
+        "references/labor-laws-summary.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
+    },
+    {
+      "claim_id": "section-45a-credit-b",
+      "claim": "The credit rate is 35% of the amount contributed, and the arrangement is set in sections 45a and 47 of the Income Tax Ordinance.",
+      "source_url": "https://www.kolzchut.org.il/he/זיכוי_ממס_הכנסה_בגין_הפרשות_לביטוח_פנסיוני",
+      "raw_snippet": "הזיכוי הוא בשיעור 35% מהסכום, כלומר 2,851.8 ₪ לשנה",
+      "fetched_at": "2026-06-25T00:00:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md",
+        "references/labor-laws-summary.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
+    },
+    {
+      "claim_id": "section-45a-credit-c",
+      "claim": "Section 45a (סעיף 45א) and section 47 of the Income Tax Ordinance anchor the pension-contribution income-tax credit.",
+      "source_url": "https://www.kolzchut.org.il/he/זיכוי_ממס_הכנסה_בגין_הפרשות_לביטוח_פנסיוני",
+      "raw_snippet": "פקודת מס הכנסה - סעיפים 45א', 47.",
+      "fetched_at": "2026-06-25T00:00:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md",
+        "references/labor-laws-summary.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
+    },
+    {
+      "claim_id": "severance-section-14-a",
+      "claim": "Section 14 (סעיף 14) of the Severance Pay Law is a PROHIBITION with exceptions: a payment to a provident fund, pension fund or similar does NOT come in place of severance unless an applicable collective agreement so provides, or the Minister of Labour approved it. The 8.33% full-funding rate is not in section 14; it comes from the Minister's General Authorization (אישור כללי, י\"פ תשנ\"ח 4394).",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A4%D7%99%D7%A6%D7%95%D7%99%D7%99_%D7%A4%D7%99%D7%98%D7%95%D7%A8%D7%99%D7%9D",
+      "raw_snippet": "תשלום לקופת תגמולים, לקרן פנסיה או לקרן כיוצא באלה, לא יבוא במקום פיצויי פיטורים אלא אם נקבע כך בהסכם הקיבוצי",
+      "fetched_at": "2026-08-29T21:41:14+00:00",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -255,11 +442,41 @@
       ]
     },
     {
-      "claim_id": "severance-section-14",
-      "claim": "Severance is one month's salary per year of employment after at least 1 year; under Section 14 (סעיף 14) the employer contributes 8.33% monthly and the accumulated fund replaces the separate severance obligation; payment due within 15 days.",
-      "source_url": "https://www.kolzchut.org.il/he/פיצויי_פיטורים",
-      "raw_snippet": "פיצויי פיטורים הם משכורת חודש לכל שנת עבודה; בהסדר לפי סעיף 14 מפריש המעסיק 8.33% מהשכר מדי חודש לקופה, והכספים שנצברו מחליפים את חובת תשלום הפיצויים; הפיצויים ישולמו תוך 15 יום",
-      "fetched_at": "2026-06-25T00:00:00Z",
+      "claim_id": "severance-section-14-b",
+      "claim": "The employer must deposit at least 6% of the employee's salary, or of the national average wage if lower, as the severance component.",
+      "source_url": "https://www.kolzchut.org.il/he/תשלום_פיצויי_פיטורים_מראש_באמצעות_הפרשות_חודשיות_לביטוח_הפנסיוני_(סעיף_14)",
+      "raw_snippet": "בכל מקרה חייב המעסיק להפריש מדי חודש לפחות 6% משכרו של העובד או מהשכר הממוצע במשק (לפי הנמוך מביניהם) לביטוח הפנסיוני של העובד",
+      "fetched_at": "2026-07-26T19:14:28Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md",
+        "references/labor-laws-summary.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
+    },
+    {
+      "claim_id": "severance-section-14-c",
+      "claim": "From January 2017 the mandatory pension contribution rate is 18.5%, of which 6% is the employee's share and the rest the employer's.",
+      "source_url": "https://www.kolzchut.org.il/he/חובת_ביטוח_פנסיוני_לעובדים",
+      "raw_snippet": "החל ממשכורת ינואר 2017, שיעור ההפרשות הוא 18.5%, מתוכן 6% על חשבון העובד והיתר על חשבון המעסיק",
+      "fetched_at": "2026-07-26T19:14:28Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md",
+        "references/labor-laws-summary.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
+    },
+    {
+      "claim_id": "severance-section-14-d",
+      "claim": "Statutory severance is one month's salary for each year of employment for a monthly salaried employee, with a proportional amount for part of a year.",
+      "source_url": "https://www.nevo.co.il/law_html/law01/p189_001.htm",
+      "raw_snippet": "שיעורם של פיצויי הפיטורים הוא: שכר חודש אחד לכל שנת עבודה בעובד במשכורת אצל אותו מעסיק",
+      "fetched_at": "2026-07-26T19:14:28Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
@@ -268,43 +485,76 @@
       ]
     },
     {
-      "claim_id": "notice-period",
-      "claim": "Notice period: 1 day per month in the first 6 months; 6 days plus 2.5 days per month after the 6th month between 6-12 months; 1 full month after 1 year. Monthly salaried 12-month figure equals 21 days.",
+      "claim_id": "notice-period-a",
+      "claim": "Monthly salaried employees: one month's notice from one year of seniority; below a year, one day for each of the first 6 months and two and a half days for each further full month.",
       "source_url": "https://www.kolzchut.org.il/he/הודעה_מוקדמת_לפיטורים",
-      "raw_snippet": "בששת החודשים הראשונים יום הודעה אחד לכל חודש; מהחודש השביעי ועד שנה 6 ימים בתוספת 2.5 ימים לכל חודש; לאחר שנה חודש הודעה מלא",
+      "raw_snippet": "עובד בעל ותק של שנת עבודה אחת ואילך זכאי להודעה מוקדמת של חודש ימים. עובד בעל ותק של פחות משנת עבודה זכאי ליום הודעה מוקדמת בגין כל אחד מ-6 חודשי העבודה הראשונים, ויומיים וחצי בגין כל חודש עבודה מלא נוסף",
       "fetched_at": "2026-06-25T00:00:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/entitlements-calculator.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
+    },
+    {
+      "claim_id": "notice-period-b",
+      "claim": "Daily or hourly paid employees: one day per month of work in the first year, 14 days plus one day per two months in the second year, 21 days plus one day per two months in the third year, and one month from 3 years of seniority.",
+      "source_url": "https://www.kolzchut.org.il/he/הודעה_מוקדמת_לפיטורים",
+      "raw_snippet": "עובד במהלך שנת עבודתו השנייה זכאי לתקופת הודעה מוקדמת של 14 יום בתוספת יום נוסף בגין כל שני חודשי עבודה בשנת עבודתו השנייה. עובד בשנת עבודתו השלישית זכאי ל-21 יום בתוספת יום נוסף בגין כל שני חודשי עבודה בשנת עבודתו השלישית. עובד בעל ותק של 3 שנים ומעלה זכאי להודעה מוקדמת של חודש ימים.",
+      "fetched_at": "2026-06-25T00:00:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
     },
     {
       "claim_id": "form-106",
-      "claim": "The Section 45a pension tax credit appears on the pay slip and on Form 106 (annual income summary).",
+      "claim": "Form 106 (טופס 106) is the annual summary of all pay-slip components for the tax year, including credits, deductions and pension deposits.",
       "source_url": "https://www.kolzchut.org.il/he/טופס_106",
-      "raw_snippet": "טופס 106 הוא ריכוז שנתי של ההכנסות והניכויים של העובד, ובו מופיע גם זיכוי המס בגין ההפרשות לפנסיה",
+      "raw_snippet": "הכולל ריכוז שנתי של כל הרכיבים והנתונים מתוך תלושי השכר שקיבל עובד מהמעסיק במהלך שנת המס (כגון: מספר חודשי העבודה, תשלומים, זיכויים, פטורים, ניכויים, הפקדות וכו')",
       "fetched_at": "2026-06-25T00:00:00Z",
       "appears_in": [
         "references/entitlements-calculator.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
     },
     {
       "claim_id": "harassment-25-employees",
-      "claim": "Under the Sexual Harassment Prevention Law 1998, every employer with more than 25 employees must adopt a written prevention policy; statute of limitations 3 years (civil), 7 years (criminal). Disability law applies to employers with 25+ employees.",
-      "source_url": "https://www.kolzchut.org.il/he/חוק_למניעת_הטרדה_מינית",
-      "raw_snippet": "מעסיק המעסיק יותר מ-25 עובדים חייב לקבוע תקנון למניעת הטרדה מינית; תקופת ההתיישנות היא 3 שנים בתביעה אזרחית ו-7 שנים בעבירה פלילית",
+      "claim": "An employer of more than 25 employees must publish a written sexual-harassment prevention policy (takanon) covering the main provisions of the law and the complaint procedure; failing to publish it is a criminal offence.",
+      "source_url": "https://www.kolzchut.org.il/he/קביעת_תקנון_למניעת_הטרדה_מינית_במקום_העבודה",
+      "raw_snippet": "מעסיק של יותר מ-25 עובדים חייב לפרסם תקנון המותאם למקום העבודה וכולל את עיקרי החוק, כולל דרכי הגשת התלונות על הטרדה מינית או התנכלות והטיפול בהן",
       "fetched_at": "2026-06-25T00:00:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
+    },
+    {
+      "claim_id": "disability-25-employees",
+      "claim": "An employer of at least 25 employees must act to provide appropriate representation for people with disabilities, and in a workplace of 100 employees or more appropriate representation means at least 3% of employees.",
+      "source_url": "https://www.kolzchut.org.il/he/ייצוג_הולם_לאנשים_עם_מוגבלויות_במקומות_עבודה",
+      "raw_snippet": "מי שמעסיק לפחות 25 עובדים חייב לפעול לייצוג הולם של אנשים עם מוגבלות בין עובדיו. צו ההרחבה לעידוד ולהגברת התעסוקה של אנשים עם מוגבלויות קובע כי במקום עבודה שיש בו 100 עובדים ומעלה, ייצוג הולם ייחשב אם לפחות 3% מבין העובדים יהיו אנשים עם מוגבלות.",
+      "fetched_at": "2026-06-25T00:00:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
     },
     {
       "claim_id": "worked-examples",
-      "claim": "Illustrative worked examples use arithmetic figures only (not external facts): a last monthly salary of NIS 15,000 over 3.33 years yields severance of about NIS 50,000; a daily wage of NIS 500 illustrates sick pay of NIS 0 on day 1 and NIS 250 on days 2-3; convalescence at 7 days x NIS 418 equals NIS 2,926, after the 1-day reservist deduction NIS 2,508, and a 50% part-time worker NIS 1,463 / NIS 1,254.",
-      "source_url": "https://www.kolzchut.org.il/he/פיצויי_פיטורים",
-      "raw_snippet": "Worked-example arithmetic derived from the cited statutory rates: 15,000 x 3.33 = 50,000; 7 x 418 = 2,926; (7-1) x 418 = 2,508; 7 x 418 x 0.5 = 1,463; daily wage 500 with 0 on day 1 and 250 on days 2-3. Illustrative ש\"ח values: 0 ש\"ח, 250 ש\"ח, 500 ש\"ח, 1,254 ש\"ח, 1,463 ש\"ח, 2,508 ש\"ח, 2,926 ש\"ח, 15,000 ש\"ח, 50,000 ש\"ח, 15,000 NIS, 50,000 NIS.",
+      "claim": "Illustrative worked examples use arithmetic derived from the statutory rate of one month's salary per year of employment and from the convalescence day rate: 15,000 x 3.33 = 50,000; 7 x 418 = 2,926; (7-1) x 418 = 2,508; 7 x 418 x 0.5 = 1,463; a daily wage of 500 gives 0 on day 1 and 250 on days 2-3. Illustrative values: NIS 0, NIS 250, 0 ש\"ח, 250 ש\"ח, 500 ש\"ח, 1,254 ש\"ח, 1,463 ש\"ח, 2,508 ש\"ח, 2,926 ש\"ח, 15,000 ש\"ח, 50,000 ש\"ח, 15,000 NIS, 50,000 NIS. At the 6% Section 14 minimum the deposits release 6/8.33, about 72%, so the completion is about 28% of the statutory figure: on NIS 50,000 that is about NIS 14,000 (14,000 ₪, 28%).",
+      "source_url": "https://www.nevo.co.il/law_html/law01/p189_001.htm",
+      "raw_snippet": "שיעורם של פיצויי הפיטורים הוא: שכר חודש אחד לכל שנת עבודה בעובד במשכורת אצל אותו מעסיק",
       "fetched_at": "2026-06-25T00:00:00Z",
       "appears_in": [
         "SKILL.md",
@@ -314,20 +564,22 @@
     },
     {
       "claim_id": "ref-url-kolzchut-home",
-      "claim": "Kol Zchut (All-Rights) plain-language workers' rights portal.",
+      "claim": "Kol Zchut (All-Rights) plain-language rights portal.",
       "source_url": "https://www.kolzchut.org.il/he",
-      "raw_snippet": "כל-זכות הוא מאגר המידע הגדול בישראל על זכויות, המנגיש בשפה פשוטה הסברים על זכויות עובדים לפי חוקי העבודה",
+      "raw_snippet": "אתר הזכויות של ישראל",
       "fetched_at": "2026-06-25T00:00:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
     },
     {
       "claim_id": "ref-url-nevo-severance",
       "claim": "Nevo full statutory text of the Severance Pay Law, 1963.",
-      "source_url": "https://www.nevo.co.il/law_html/law01/055_001.htm",
-      "raw_snippet": "נבו: נוסח מלא של חוק פיצויי פיטורים, תשכ\"ג-1963, מתפרסם בכתובת https://www.nevo.co.il/law_html/law01/055_001.htm",
+      "source_url": "https://www.nevo.co.il/law_html/law01/p189_001.htm",
+      "raw_snippet": "מי שעבד שנה אחת ברציפות",
       "fetched_at": "2026-06-25T00:00:00Z",
       "appears_in": [
         "SKILL.md",
@@ -337,56 +589,1699 @@
     },
     {
       "claim_id": "ref-url-btl-maternity",
-      "claim": "Bituach Leumi birth allowance / Birth and Parenting Period eligibility and amounts page.",
+      "claim": "Bituach Leumi maternity benefits index page listing birth grant, birth allowance and pregnancy-preservation benefit.",
       "source_url": "https://www.btl.gov.il/benefits/maternity/Pages/default.aspx",
-      "raw_snippet": "ביטוח לאומי: דמי לידה - תנאי זכאות וסכומים, https://www.btl.gov.il/benefits/maternity/Pages/default.aspx",
+      "raw_snippet": "מענק לידה שמירת היריון דמי לידה",
       "fetched_at": "2026-06-25T00:00:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
     },
     {
       "claim_id": "ref-url-gov-labor-ministry",
-      "claim": "Israeli Ministry of Labor official department page (official labor regulations, minimum wage, enforcement). Returns 403 to automated fetchers but is a live official gov.il page.",
-      "source_url": "https://www.gov.il/he/departments/ministry_of_labor_social_affairs_and_social_services",
-      "raw_snippet": "משרד העבודה: חקיקת עבודה רשמית, שכר מינימום ואכיפה, https://www.gov.il/he/departments/ministry_of_labor_social_affairs_and_social_services",
+      "claim": "Israeli Ministry of Labour official gov.il page (labour legislation, minimum wage, enforcement).",
+      "source_url": "https://www.gov.il/he/pages/aboutlabor",
+      "raw_snippet": "אודות משרד העבודה",
       "fetched_at": "2026-06-25T00:00:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "note": "Previous URL (departments/ministry_of_labor_social_affairs_and_social_services) is a hard 404 as of 2026-07-26, verified in a browser; the ministry was split and labour now sits at pages/aboutlabor. gov.il returns 403 to plain fetchers.",
+      "verified_via": "browser",
+      "verified_at": "2026-07-26T18:56:59Z"
     },
     {
       "claim_id": "ref-url-gov-labor-courts",
-      "claim": "Israeli labor courts (batei din la'avoda) official gov.il page. Returns 403 to automated fetchers but is a live official gov.il page.",
-      "source_url": "https://www.gov.il/he/departments/labor_courts_in_israel",
-      "raw_snippet": "בתי הדין לעבודה: סמכות וסדרי דין, https://www.gov.il/he/departments/labor_courts_in_israel",
+      "claim": "Israel has 5 regional labour courts (Beer Sheva, Haifa, Jerusalem, Nazareth, Tel Aviv) serving as the first instance for labour-relations and social-security matters.",
+      "source_url": "https://www.kolzchut.org.il/he/בתי_הדין_האזוריים_לעבודה",
+      "raw_snippet": "בישראל קיימים 5 בתי דין אזוריים לעבודה: באר שבע; חיפה; ירושלים; נ",
       "fetched_at": "2026-06-25T00:00:00Z",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
-      ]
+      ],
+      "note": "Previous gov.il URL (departments/labor_courts_in_israel) is a hard 404 as of 2026-07-26, verified in a browser, not merely bot-blocked as the prior cycle recorded.",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
     },
     {
       "claim_id": "ref-url-kolzchut-minwage",
       "claim": "Kol Zchut current monthly and hourly minimum wage page.",
       "source_url": "https://www.kolzchut.org.il/he/שכר_מינימום",
-      "raw_snippet": "כל זכות: שכר מינימום - שכר המינימום החודשי והשעתי העדכני, https://www.kolzchut.org.il/he/שכר_מינימום",
+      "raw_snippet": "החל מיום 01.04.2026 שכר המינימום הוא 6,443.85 ₪ לחודש למשרה מלאה ו-35.40 ₪ לשעה",
       "fetched_at": "2026-06-25T00:00:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
+    },
+    {
+      "claim_id": "ref-url-kolzchut-zikui",
+      "claim": "Kol Zchut pension tax-credit source page.",
+      "source_url": "https://www.kolzchut.org.il/he/זיכוי_ממס_הכנסה_בגין_הפרשות_לביטוח_פנסיוני",
+      "raw_snippet": "הזיכוי הוא בשיעור 35% מהסכום",
+      "fetched_at": "2026-06-25T00:00:00Z",
+      "appears_in": [
+        "references/entitlements-calculator.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
+    },
+    {
+      "claim": "Up to 8 sick days a year for a child under 16, per employee rather than per child and independent of the scope of the position; 18 days where the child has a serious illness or a permanent disability. The second parent has a quota only where they also work and did not take leave for the child on the same days.",
+      "source_url": "https://www.kolzchut.org.il/he/ימי_מחלה_עקב_מחלת_ילד",
+      "raw_snippet": "כל עובד יכול לנצל עד 8 ימי מחלה בשנה עבור מחלת ילדיו שגילם אינו עולה על 16 (אלא אם מדובר במחלה קשה או לקות קבועה, שאז ניתן לנצל עד 18 ימים). המכסה היא קבועה ללא תלות בהיקף המשרה וללא תלות בכמות הילדים",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ],
+      "claim_id": "child-sick-days-8-and-18",
+      "fetched_at": "2026-07-26T19:34:02Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
+    },
+    {
+      "claim": "The public-sector convalescence pay rate was updated to NIS 511.60 per day with effect from 1 June 2026, replacing NIS 471.40 which had applied for the preceding three years, per the circular of the Commissioner of Wages and Labour Agreements dated 8 June 2026.",
+      "source_url": "https://www.malam-payroll.com/עדכון-תעריפי-דמי-הבראה-לשנת-2026/",
+      "raw_snippet": "החל מיום 1.6.2026 התשלום ליום הבראה במגזר הציבורי עודכן לסכום של 511.60 ₪ ליום, במקום 471.40 ₪ ליום",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md",
+        "references/labor-laws-summary.md"
+      ],
+      "claim_id": "havraa-public-511-6-june-2026",
+      "fetched_at": "2026-07-26T19:08:30Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
+    },
+    {
+      "claim": "A claim for delayed-wage penalty compensation must be filed within 60 days of the late payment, extendable by the court to 90 days, and in any case not after a year from the date the wage was considered delayed.",
+      "source_url": "https://www.kolzchut.org.il/he/פיצויי_הלנת_שכר",
+      "raw_snippet": "אם השכר המולן שולם באיחור ניתן להגיש את התביעה לפיצויים בתוך 60 ימים מהמועד שבו שולם. בית הדין רשאי להאריך את התקופה ל-90 יום לפי בקשת התובעים. בכל מקרה לא ניתן להגיש את התביעה אם עברה שנה מהמועד שבו השכר נחשב כמולן.",
+      "note": "Section 17A of the Wage Protection Law, 1958. Flagged in the skill because advising a demand without the deadline can forfeit the claim.",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md",
+        "scripts/severance-calculator.py"
+      ],
+      "claim_id": "halana-limitation-60-days",
+      "fetched_at": "2026-07-26T19:08:30Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
+    },
+    {
+      "claim": "Unused annual leave days may be accumulated and used in the following two years of work unless a better arrangement is agreed.",
+      "source_url": "https://www.kolzchut.org.il/he/חופשה_שנתית",
+      "raw_snippet": "ניתן לצבור ימי חופשה ולנצל אותם בשתי שנות העבודה הבאות",
+      "note": "Sections 7 and 31 of the Annual Leave Law, 1951.",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ],
+      "claim_id": "vacation-accrual-cap",
+      "fetched_at": "2026-07-26T19:08:30Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
+    },
+    {
+      "claim_id": "vacation-redemption-window",
+      "claim": "On termination an employee may redeem unused leave from the last year of work and the 3 years preceding it, and days shown on the pay slip may be redeemed even beyond the limitation period.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%95%D7%A4%D7%A9%D7%94_%D7%A9%D7%A0%D7%AA%D7%99%D7%AA",
+      "raw_snippet": "רשאי עם סיום העסקתו לפדות את ימי החופשה שלא ניצל ושהיה רשאי לצבור בשנה שבה סיים לעבוד וב-3 השנים שקדמו לה.",
+      "fetched_at": "2026-10-25T09:56:29Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim": "Releasing severance monies held in a pension or provident fund runs through Form 161: the employer completes the employer part (notice of cessation of employment) and notifies the fund of the status of the severance monies, and the employee completes the employee part. The employee then elects between withdrawal under the exemption, pension continuity (retzef kitzba) and severance continuity (retzef pitzuyim).",
+      "source_url": "https://www.kolzchut.org.il/he/משיכת_כספי_פיצויי_פיטורים_מקופת_גמל_או_מהביטוח_הפנסיוני",
+      "raw_snippet": "טופס 161 - הודעה על פרישה מעבודה",
+      "appears_in": [
+        "references/entitlements-calculator.md"
+      ],
+      "claim_id": "severance-release-forms-161",
+      "fetched_at": "2026-07-26T19:42:28Z",
+      "note": "Claim text updated to the unified Form 161 (employer part / employee part); the cited page names Form 161 itself.",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25"
+    },
+    {
+      "claim_id": "youth-minwage-bands-2026",
+      "claim": "From 01.04.2026 the youth minimum wage by band is: up to 16 at 70% = NIS 4,510.7/month = NIS 26.07/hour; up to 17 at 75% = NIS 4,832.89/month = NIS 27.94/hour; up to 18 at 83% = NIS 5,348.4/month = NIS 30.92/hour; apprentice at 60% = NIS 3,866.31/month = NIS 22.35/hour.",
+      "source_url": "https://www.kolzchut.org.il/he/תשלום_שכר_לבני_נוער",
+      "raw_snippet": "עד 16\n\t70%\t4,510.7 ₪\t26.07 ₪\n\nעד 17\n\t75%\t4,832.89 ₪\t27.94 ₪\n\nעד 18\n\t83%\t5,348.4 ₪\t30.92 ₪\n\nחניך *\n\t60%\t3,866.31 ₪\t22.35 ₪",
+      "fetched_at": "2026-08-19T00:00:00Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "youth-minwage-basis-173",
+      "claim": "Youth monthly minimum wage is a percentage of the adult monthly minimum (NIS 6,443.85); the youth hourly minimum is that monthly figure divided by 173; a full-time month for youth is 40 hours a week (173 hours a month).",
+      "source_url": "https://www.kolzchut.org.il/he/תשלום_שכר_לבני_נוער",
+      "raw_snippet": "שכר המינימום החודשי לבני נוער מחושב כאחוזים משכר המינימום למבוגר (6,443.85 ₪) בהתאם לגילם",
+      "fetched_at": "2026-08-19T00:00:00Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "youth-minwage-40-hours-173",
+      "claim": "A full-time position for youth is 40 hours a week (173 hours a month), and the hourly minimum is the 173rd part of the youth monthly minimum. The 2018 cut to a 42-hour week and the 182-hour full month did not change youth minimum wage.",
+      "source_url": "https://www.kolzchut.org.il/he/תשלום_שכר_לבני_נוער",
+      "raw_snippet": "משרה מלאה לבני נוער היא בהיקף של 40 שעות בשבוע (או 173 שעות בחודש).",
+      "fetched_at": "2026-08-19T00:00:00Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "youth-minwage-regulations-source",
+      "claim": "The youth and apprentice minimum wage is set by the Minimum Wage Regulations (Working Youth and Apprentices), 1987, anchored in Minimum Wage Law s.16. An apprentice is a youth under 18 working to learn a trade through supervised practical work and approved trade classes under the Apprenticeship Law.",
+      "source_url": "https://www.kolzchut.org.il/he/תשלום_שכר_לבני_נוער",
+      "raw_snippet": "חניך הוא נער עד גיל 18 העובד כדי לרכוש מקצוע על-ידי עבודה מעשית מודרכת ולימוד בשיעורי מקצוע המאושרים לפי חוק החניכות",
+      "fetched_at": "2026-08-19T00:00:00Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "youth-minwage-birthday-prorata",
+      "claim": "In the month a youth has a birthday, pay is split pro-rata between the two age bands.",
+      "source_url": "https://www.kolzchut.org.il/he/תשלום_שכר_לבני_נוער",
+      "raw_snippet": "בחודש שבו חל יום הולדת של הנער, ישולם לו שכר באופן יחסי לפי גילו בכל אחד מחלקי החודש.",
+      "fetched_at": "2026-08-19T00:00:00Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "restday-overtime-175-200",
+      "claim": "Overtime worked on the weekly rest day is paid at 175% for the first 2 overtime hours (150% rest-day rate plus 25% overtime, both on the ordinary wage) and 200% for each overtime hour beyond the first 2 (150% plus 50%).",
+      "source_url": "https://www.kolzchut.org.il/he/גמול_עבור_העסקה_במנוחה_השבועית",
+      "raw_snippet": "בשעתיים הנוספות הראשונות - תוספת של 25% מהשכר הרגיל עבור שעת עבודה, כלומר שכרו של העובד בכל אחת מהשעתיים הנוספות הראשונות יהיה 175% משכר עבודתו הרגיל",
+      "fetched_at": "2026-08-19T00:00:00Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md",
+        "references/labor-laws-summary.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "restday-overtime-200-beyond-2",
+      "claim": "Each overtime hour beyond the first 2 on the weekly rest day is paid at 200% of the ordinary wage.",
+      "source_url": "https://www.kolzchut.org.il/he/גמול_עבור_העסקה_במנוחה_השבועית",
+      "raw_snippet": "בכל שעה נוספת מעבר לשעתיים הנוספות הראשונות - תוספת של 50% מהשכר הרגיל, כלומר שכרו של העובד בכל אחת מהשעות הנוספות הללו יהיה 200% משכר עבודתו הרגיל",
+      "fetched_at": "2026-08-19T00:00:00Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "restday-cumulative-cap-200",
+      "claim": "Overtime pay on the weekly rest day is calculated by a cumulative method reaching up to 200%.",
+      "source_url": "https://www.kolzchut.org.il/he/גמול_עבור_העסקה_במנוחה_השבועית",
+      "raw_snippet": "הגמול עבור שעות נוספות בשבת ישולם לפי שיטה מצטברת (עד לכדי 200%).",
+      "fetched_at": "2026-08-19T00:00:00Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "restday-monthly-vs-hourly-premium",
+      "claim": "Monthly salaried employees are entitled to a 50% addition to their daily wage for rest-day hours plus paid compensatory rest; hourly or daily paid employees receive 150% of their ordinary wage plus unpaid compensatory rest.",
+      "source_url": "https://www.kolzchut.org.il/he/גמול_עבור_העסקה_במנוחה_השבועית",
+      "raw_snippet": "עובדים במשכורת חודשית זכאים לתוספת של 50% מערך שכרם היומי עבור שעות עבודתם בימי המנוחה השבועית וכן למנוחת פיצוי ללא ניכוי משכרם",
+      "fetched_at": "2026-08-19T00:00:00Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "restday-hourly-150-unpaid-rest",
+      "claim": "Hourly or daily paid employees are entitled to 150% of their ordinary wage for rest-day hours, plus unpaid compensatory rest.",
+      "source_url": "https://www.kolzchut.org.il/he/גמול_עבור_העסקה_במנוחה_השבועית",
+      "raw_snippet": "עובדים שעתיים או יומיים זכאים לשכר של 150% משכרם הרגיל עבור שעות עבודתם בימי המנוחה השבועית וכן למנוחת פיצוי ללא תשלום",
+      "fetched_at": "2026-08-19T00:00:00Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "restday-compensatory-no-buyout",
+      "claim": "Compensatory rest cannot be replaced by a money payment; the employee must actually take the time off, and it cannot be redeemed at the end of the employment relationship.",
+      "source_url": "https://www.kolzchut.org.il/he/גמול_עבור_העסקה_במנוחה_השבועית",
+      "raw_snippet": "אסור להחליף את ימי מנוחת הפיצוי בתשלום כספי, אלא חובה לאפשר לעובד לצאת לחופשה בפועל. לא ניתן לפדות את מנוחת הפיצוי בכסף בסיום יחסי העבודה.",
+      "fetched_at": "2026-08-19T00:00:00Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "restday-pension-provisioning",
+      "claim": "Where rest-day hours are overtime, no pension or severance provisioning is owed on them; where they fall inside the ordinary weekly hours, provisioning is owed on the 100% base only, without the rest-day premium.",
+      "source_url": "https://www.kolzchut.org.il/he/גמול_עבור_העסקה_במנוחה_השבועית",
+      "raw_snippet": "אם שעות העבודה בשבת הן בגדר שעות נוספות, אזי המעסיק אינו חייב להפריש לפיצויים ולביטוח הפנסיוני עבור שעות אלה.",
+      "fetched_at": "2026-08-19T00:00:00Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "references/entitlements-calculator.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "restday-no-authorisation-no-premium",
+      "claim": "An employee who worked on the weekly rest day without the employer's express or implied authorisation is not entitled to the rest-day premium.",
+      "source_url": "https://www.kolzchut.org.il/he/גמול_עבור_העסקה_במנוחה_השבועית",
+      "raw_snippet": "עובד שעבד במנוחה השבועית ללא אישור המעסיק במפורש או במשתמע, לא יהיה זכאי לתשלום גמול עבור העסקה במנוחה השבועית.",
+      "fetched_at": "2026-08-19T00:00:00Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "references/entitlements-calculator.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "restday-90min-rest-alternative",
+      "claim": "An employee paid on a monthly or longer basis may be given an hour and a half of rest for each hour worked during the weekly rest, without any reduction to the salary fixed for that month or period.",
+      "source_url": "https://www.kolzchut.org.il/he/גמול_עבור_העסקה_במנוחה_השבועית",
+      "raw_snippet": "מנוחה של שעה וחצי עבור כל שעת עבודה בזמן המנוחה השבועית, מבלי לפגוע בגובה השכר הקבוע לאותו חודש או תקופה.",
+      "fetched_at": "2026-08-19T00:00:00Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "restday-favourable-term-prevails",
+      "claim": "Where an agreement, contract or established practice fixes a higher rate for rest-day or holiday work than the statute, the more favourable term applies.",
+      "source_url": "https://www.kolzchut.org.il/he/גמול_עבור_העסקה_במנוחה_השבועית",
+      "raw_snippet": "בכל מקרה שבו חל על העובד הסכם, חוזה או נוהג הקובעים תמורה עבור עבודה בחג בשיעור גבוה מזה שנקבע בחוק, תחול ההוראה המיטיבה עם העובד.",
+      "fetched_at": "2026-08-19T00:00:00Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "references/entitlements-calculator.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "restday-statute-s17",
+      "claim": "The weekly-rest-day premium is anchored in Hours of Work and Rest Law s.17.",
+      "source_url": "https://www.kolzchut.org.il/he/גמול_עבור_העסקה_במנוחה_השבועית",
+      "raw_snippet": "חוק שעות עבודה ומנוחה - סעיף 17",
+      "fetched_at": "2026-08-19T00:00:00Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "references/entitlements-calculator.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "vacation-ext-order-table",
+      "claim": "Under the shortened-work-week extension order a 5-day employee gets 12 net days (years 1-5), 17 (years 6-8) and 23 (year 9 onward), taking the higher of statute and order.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1%D7%A4%D7%A8_%D7%99%D7%9E%D7%99_%D7%94%D7%97%D7%95%D7%A4%D7%A9%D7%94_%D7%94%D7%A9%D7%A0%D7%AA%D7%99%D7%AA_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%91%D7%9E%D7%A7%D7%95%D7%9E%D7%95%D7%AA_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%A9%D7%91%D7%94%D7%9D_%D7%9E%D7%95%D7%A0%D7%94%D7%92_%D7%A9%D7%91%D7%95%D7%A2_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%91%D7%9F_5_%D7%99%D7%9E%D7%99%D7%9D",
+      "raw_snippet": "1- 4 שנים (* החל מיום 01.01.2017) 12 16 5 שנים 12 16 6-8 שנים 17 23 9 שנים ומעלה 23 31",
+      "fetched_at": "2026-10-25T09:56:29Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "vacation-ext-order-scope",
+      "claim": "The extension order applies to most workplaces that moved to a 5-day week; the employee is entitled to the higher of the statute and the order.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1%D7%A4%D7%A8_%D7%99%D7%9E%D7%99_%D7%94%D7%97%D7%95%D7%A4%D7%A9%D7%94_%D7%94%D7%A9%D7%A0%D7%AA%D7%99%D7%AA_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%91%D7%9E%D7%A7%D7%95%D7%9E%D7%95%D7%AA_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%A9%D7%91%D7%94%D7%9D_%D7%9E%D7%95%D7%A0%D7%94%D7%92_%D7%A9%D7%91%D7%95%D7%A2_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%91%D7%9F_5_%D7%99%D7%9E%D7%99%D7%9D",
+      "raw_snippet": "צו זה חל על מרבית מקומות העבודה שעברו לשבוע עבודה בן 5 ימים, בהתאם לענפים המפורטים בתוספת השנייה לצו.",
+      "fetched_at": "2026-10-25T09:56:29Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "vacation-ext-order-higher",
+      "claim": "Where the statute and the extension order differ, the employee gets the higher number of days.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1%D7%A4%D7%A8_%D7%99%D7%9E%D7%99_%D7%94%D7%97%D7%95%D7%A4%D7%A9%D7%94_%D7%94%D7%A9%D7%A0%D7%AA%D7%99%D7%AA_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%91%D7%9E%D7%A7%D7%95%D7%9E%D7%95%D7%AA_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%A9%D7%91%D7%94%D7%9D_%D7%9E%D7%95%D7%A0%D7%94%D7%92_%D7%A9%D7%91%D7%95%D7%A2_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%91%D7%9F_5_%D7%99%D7%9E%D7%99%D7%9D",
+      "raw_snippet": "בכל מקרה שבו מספר ימי החופשה המופיעים בחוק שונה ממספר הימים המופיע בצו ההרחבה, העובד יהיה זכאי למספר ימי החופשה הגבוה מביניהם.",
+      "fetched_at": "2026-10-25T09:56:29Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "vacation-ext-order-exclusions",
+      "claim": "The extension order does not cover domestic work, workplaces with fewer than 4 employees, collective-agreement transitions, or government and municipal companies.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1%D7%A4%D7%A8_%D7%99%D7%9E%D7%99_%D7%94%D7%97%D7%95%D7%A4%D7%A9%D7%94_%D7%94%D7%A9%D7%A0%D7%AA%D7%99%D7%AA_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%91%D7%9E%D7%A7%D7%95%D7%9E%D7%95%D7%AA_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%A9%D7%91%D7%94%D7%9D_%D7%9E%D7%95%D7%A0%D7%94%D7%92_%D7%A9%D7%91%D7%95%D7%A2_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%91%D7%9F_5_%D7%99%D7%9E%D7%99%D7%9D",
+      "raw_snippet": "עבודה במשק בית (עוזרות בית, מטפלים וכו') מקום עבודה שמועסקים בו פחות מ-4 עובדים עובדים ומעסיקים שהמעבר לשבוע עבודה בן 5 ימים הוסדר או יוסדר לגביהם בהסכם קיבוצי עובדים בחברה ממשלתית עובדים בחברה עירונית",
+      "fetched_at": "2026-10-25T09:56:29Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "vacation-6day-table",
+      "claim": "On a 6-day week the days of actual absence are 14 (years 1-5), 16 (6), 18 (7), 19 (8), 20 (9), 21 (10), 22 (11), 23 (12), 24 (13), 24 (14+) against gross 16 to 28.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1%D7%A4%D7%A8_%D7%99%D7%9E%D7%99_%D7%94%D7%97%D7%95%D7%A4%D7%A9%D7%94_%D7%94%D7%A9%D7%A0%D7%AA%D7%99%D7%AA_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%91%D7%9E%D7%A7%D7%95%D7%9E%D7%95%D7%AA_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%A9%D7%91%D7%94%D7%9D_%D7%9E%D7%95%D7%A0%D7%94%D7%92_%D7%A9%D7%91%D7%95%D7%A2_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%91%D7%9F_6_%D7%99%D7%9E%D7%99%D7%9D",
+      "raw_snippet": "1- 4 שנים (* החל מיום 01.01.2017) 14 16 5 שנים 14 16 6 שנים 16 18 7 שנים 18 21 8 שנים 19 22 9 שנים 20 23 10 שנים 21 24 11 שנים 22 25 12 שנים 23 26 13 שנים 24 27 14 שנים ומעלה 24 28",
+      "fetched_at": "2026-10-25T09:56:29Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "vacation-calendar-year",
+      "claim": "Seniority for annual leave is counted in calendar years (from 1 January), per Annual Leave Law s.1.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1%D7%A4%D7%A8_%D7%99%D7%9E%D7%99_%D7%94%D7%97%D7%95%D7%A4%D7%A9%D7%94_%D7%94%D7%A9%D7%A0%D7%AA%D7%99%D7%AA_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%91%D7%9E%D7%A7%D7%95%D7%9E%D7%95%D7%AA_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%A9%D7%91%D7%94%D7%9D_%D7%9E%D7%95%D7%A0%D7%94%D7%92_%D7%A9%D7%91%D7%95%D7%A2_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%91%D7%9F_5_%D7%99%D7%9E%D7%99%D7%9D",
+      "raw_snippet": "סעיף 1 לחוק חופשה שנתית מגדיר \"שנת עבודה\" כפרק זמן של 12 חודשים, שתחילתו אחד בינואר של כל שנה.",
+      "fetched_at": "2026-10-25T09:56:29Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "vacation-partial-day-same",
+      "claim": "Leave accrues the same way for full-day and partial-day work.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1%D7%A4%D7%A8_%D7%99%D7%9E%D7%99_%D7%94%D7%97%D7%95%D7%A4%D7%A9%D7%94_%D7%94%D7%A9%D7%A0%D7%AA%D7%99%D7%AA_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%91%D7%9E%D7%A7%D7%95%D7%9E%D7%95%D7%AA_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%A9%D7%91%D7%94%D7%9D_%D7%9E%D7%95%D7%A0%D7%94%D7%92_%D7%A9%D7%91%D7%95%D7%A2_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%91%D7%9F_5_%D7%99%D7%9E%D7%99%D7%9D",
+      "raw_snippet": "הצבירה נעשית באותו אופן למי שעובדים יום עבודה מלא ולמי שעובדים בהיקף של יום עבודה חלקי",
+      "fetched_at": "2026-10-25T09:56:29Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "vacation-200-days",
+      "claim": "A full-year employee who worked fewer than 200 days gets a proportional share of the gross days, rounded down; a partial-year employee needs 240 days for the full quota.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1%D7%A4%D7%A8_%D7%99%D7%9E%D7%99_%D7%94%D7%97%D7%95%D7%A4%D7%A9%D7%94_%D7%94%D7%A9%D7%A0%D7%AA%D7%99%D7%AA_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%91%D7%9E%D7%A7%D7%95%D7%9E%D7%95%D7%AA_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%A9%D7%91%D7%94%D7%9D_%D7%9E%D7%95%D7%A0%D7%94%D7%92_%D7%A9%D7%91%D7%95%D7%A2_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%91%D7%9F_5_%D7%99%D7%9E%D7%99%D7%9D",
+      "raw_snippet": "עובד שעבד אצל המעסיק כל השנה, החל מחודש ינואר ועד חודש דצמבר פחות מ-200 ימים, זכאי לחלק יחסי ממספר הימים ברוטו (כולל שישי ושבת) שצוינו בטבלאות.",
+      "fetched_at": "2026-10-25T09:56:29Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "vacation-240-days",
+      "claim": "A partial-year employee who worked at least 240 days gets the full table quota.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1%D7%A4%D7%A8_%D7%99%D7%9E%D7%99_%D7%94%D7%97%D7%95%D7%A4%D7%A9%D7%94_%D7%94%D7%A9%D7%A0%D7%AA%D7%99%D7%AA_%D7%9C%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%91%D7%9E%D7%A7%D7%95%D7%9E%D7%95%D7%AA_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%A9%D7%91%D7%94%D7%9D_%D7%9E%D7%95%D7%A0%D7%94%D7%92_%D7%A9%D7%91%D7%95%D7%A2_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%91%D7%9F_5_%D7%99%D7%9E%D7%99%D7%9D",
+      "raw_snippet": "עובד שהקשר המשפטי עם מעסיקו נמשך רק בחלק מהשנה, ועבד לפחות 240 ימים באותה שנה, זכאי לחופשה שנתית בהתאם לימים שצויינו בטבלאות.",
+      "fetched_at": "2026-10-25T09:56:29Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "vacation-youth-18",
+      "claim": "Working youth get 18 calendar days of annual leave regardless of seniority, which is 14 or 16 days of actual absence.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%95%D7%A4%D7%A9%D7%94_%D7%A9%D7%A0%D7%AA%D7%99%D7%AA_%D7%9C%D7%91%D7%A0%D7%99_%D7%A0%D7%95%D7%A2%D7%A8_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D",
+      "raw_snippet": "נער או נערה הזכאים ל-18 ימי חופשה, יוכלו לנצל בפועל 14 או 16 ימי חופשה בלבד, מכיוון שהכמות של 18 הימים כוללת גם את ימי המנוחה השבועיים",
+      "fetched_at": "2026-10-25T09:56:29Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "havraa-rate-updated-18-08-2026",
+      "claim": "The private-sector havra'a rate was updated on 18.08.2026 for 1.7.2025 to 30.6.2026; employers who paid NIS 418 must pay the difference up to NIS 451.5.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%9E%D7%99_%D7%94%D7%91%D7%A8%D7%90%D7%94",
+      "raw_snippet": "תעריף דמי ההבראה התעדכן ביום 18.08.2026 לגבי התקופה שהחל מ-1.7.2025 ועד 30.6.2026. מעסיקים שכבר שילמו דמי הבראה עבור תקופה זו לפי התעריף הישן (418 ש\"ח), יצטרכו לשלם הפרשים לסכום העדכני של 451.5 ש\"ח.",
+      "fetched_at": "2026-10-25T09:56:29Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md",
+        "references/labor-laws-summary.md"
+      ]
+    },
+    {
+      "claim_id": "havraa-tax-and-social",
+      "claim": "Convalescence pay is subject to income tax, national insurance and health tax, but is not part of the wage for pension deposits or severance.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%9E%D7%99_%D7%94%D7%91%D7%A8%D7%90%D7%94",
+      "raw_snippet": "דמי הבראה חייבים במס הכנסה, בדמי ביטוח לאומי ודמי ביטוח בריאות', אך לא נכללים בשכר שממנו יש להפריש לביטוח פנסיוני ובשכר המשמש לחישוב פיצויי פיטורים.",
+      "fetched_at": "2026-10-25T09:56:29Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "havraa-public-more-days",
+      "claim": "Public-sector employees get more convalescence days than the private-sector table; state employees by grade under Takshir chapter 28.2.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%9E%D7%99_%D7%94%D7%91%D7%A8%D7%90%D7%94",
+      "raw_snippet": "הטבלה הבאה מפרטת את מספר ימי ההבראה לעובדים במגזר הפרטי (במגזר הציבורי מספרם גבוה יותר).",
+      "fetched_at": "2026-10-25T09:56:29Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "havraa-public-takshir-28-2",
+      "claim": "State employees are entitled to more convalescence days by grade and profession, per Takshir chapter 28.2.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%9E%D7%99_%D7%94%D7%91%D7%A8%D7%90%D7%94",
+      "raw_snippet": "עובדי מדינה זכאים למספר גבוה יותר של דמי הבראה בהתאם לדירוג ולמקצוע שלהם. למידע נוסף ראו פרק 28.2 בתקש\"יר",
+      "fetched_at": "2026-10-25T09:56:29Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "havraa-reduction-law-2025",
+      "claim": "The Freeze and Reduction of Convalescence Pay Law for 2025, published 27.3.2025, required one convalescence day to be deducted from havra'a paid in 2025.",
+      "source_url": "https://www.malam-payroll.com/%D7%97%D7%95%D7%A7-%D7%94%D7%A7%D7%A4%D7%90%D7%94-%D7%95%D7%94%D7%A4%D7%97%D7%AA%D7%94-%D7%A9%D7%9C-%D7%93%D7%9E%D7%99-%D7%94%D7%91%D7%A8%D7%90%D7%94-%D7%91%D7%A9%D7%A0%D7%AA-2025-%D7%94%D7%A0%D7%97/",
+      "raw_snippet": "ביום 27.3.2025 פורסם ברשומות חוק הקפאה והפחתה של דמי הבראה בשנת 2025 התשפ\"ה-2025",
+      "fetched_at": "2026-10-25T10:19:57Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md",
+        "references/labor-laws-summary.md"
+      ]
+    },
+    {
+      "claim_id": "havraa-reduction-law-2025-scope",
+      "claim": "The deduction applied to havra'a paid in 2025, except a worker employed by an individual outside a business, such as a domestic worker.",
+      "source_url": "https://www.malam-payroll.com/%D7%97%D7%95%D7%A7-%D7%94%D7%A7%D7%A4%D7%90%D7%94-%D7%95%D7%94%D7%A4%D7%97%D7%AA%D7%94-%D7%A9%D7%9C-%D7%93%D7%9E%D7%99-%D7%94%D7%91%D7%A8%D7%90%D7%94-%D7%91%D7%A9%D7%A0%D7%AA-2025-%D7%94%D7%A0%D7%97/",
+      "raw_snippet": "בחוק נקבע כי מעסיק יפחית לעובד מתשלום דמי ההבראה בשנת 2025 , במועד התשלום, את \"מחיר יום הבראה\" (כפי שהוגדר בחוק) החל לגבי אותו עובד. ההפחתה כאמור, תחול על שכרו של עובד שזכאי לפי הסכם או נוהג לדמי הבראה בשנת 2025, למעט עובד המועסק על ידי יחיד שלא במסגרת עסק או משלח יד, לדוגמא- עובד במשק בית המועסק כאמור.",
+      "fetched_at": "2026-10-25T09:56:29Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "havraa-reduction-to-assessing-officer",
+      "claim": "The deducted amount is passed to the assessing officer as if it were tax withheld at source.",
+      "source_url": "https://www.malam-payroll.com/%D7%97%D7%95%D7%A7-%D7%94%D7%A7%D7%A4%D7%90%D7%94-%D7%95%D7%94%D7%A4%D7%97%D7%AA%D7%94-%D7%A9%D7%9C-%D7%93%D7%9E%D7%99-%D7%94%D7%91%D7%A8%D7%90%D7%94-%D7%91%D7%A9%D7%A0%D7%AA-2025-%D7%94%D7%A0%D7%97/",
+      "raw_snippet": "מנגנון העברת התשלום על ידי המעסיקים יהיה באמצעות העברתו לפקיד השומה כאילו היה מס שנוכה במקור",
+      "fetched_at": "2026-10-25T09:56:29Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "chag-work-rates",
+      "claim": "Work on a holiday: monthly employees get an addition of 50% of the daily wage; hourly employees 150% per hour; daily employees 150% of the daily wage.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%AA%D7%A9%D7%9C%D7%95%D7%9D_%D7%A2%D7%9C_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%91%D7%99%D7%9E%D7%99_%D7%97%D7%92",
+      "raw_snippet": "עובדים במשכורת חודשית - זכאים לתוספת של 50% מהשכר היומי שלהם עבור כל יום חג שבו הם עבדו. זאת בנוסף לשכר החודשי הקבוע שלהם באותו חודש. עובדים שמקבלים שכר לפי שעה - זכאים לשכר של 150% מהתעריף השעתי על כל שעה שבה עבדו במשך החג.",
+      "fetched_at": "2026-10-25T09:56:29Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "chag-work-substitute-rest",
+      "claim": "Employees who work a holiday also get a substitute rest day without deduction from pay or leave.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%AA%D7%A9%D7%9C%D7%95%D7%9D_%D7%A2%D7%9C_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%91%D7%99%D7%9E%D7%99_%D7%97%D7%92",
+      "raw_snippet": "בנוסף לתשלום המוגדל, העובדים זכאים ליום מנוחה חלופי ללא ניכוי משכרם או ממכסת ימי החופש שלהם.",
+      "fetched_at": "2026-10-25T09:56:29Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "chag-work-forced-250",
+      "claim": "Hourly or daily employees made to work a holiday against their will also get holiday pay, 250% in total.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%AA%D7%A9%D7%9C%D7%95%D7%9D_%D7%A2%D7%9C_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%91%D7%99%D7%9E%D7%99_%D7%97%D7%92",
+      "raw_snippet": "יהיו זכאים לקבל בנוסף גם דמי חגים בשיעור 100% משכרם היומי וסה\"כ שכר בגובה 250% משכרם הרגיל.",
+      "fetched_at": "2026-10-25T10:19:57Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "dmei-chagim-3-months",
+      "claim": "Hourly, daily or piece-rate employees are entitled to holiday pay after completing 3 months, subject to the other conditions.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%9E%D7%99_%D7%97%D7%92%D7%99%D7%9D",
+      "raw_snippet": "עובד שמקבל משכורת שלא על בסיס חודשי (כלומר עובד בשכר שעתי, בשכר יומי או בשכר לפי תפוקה), העונה על שלושת התנאים הבאים: הוא השלים 3 חודשי עבודה במקום העבודה.",
+      "fetched_at": "2026-10-25T09:56:29Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "dmei-chagim-monthly-9",
+      "claim": "Monthly employees may be absent on 9 holiday days without a pay cut and without charging vacation.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%9E%D7%99_%D7%97%D7%92%D7%99%D7%9D",
+      "raw_snippet": "עובדים אלה זכאים להיעדר ב-9 ימי חג, החל מיום עבודתם הראשון מבלי שמשכורתם החודשית תקטן",
+      "fetched_at": "2026-10-25T09:56:29Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "global-ot-conditions",
+      "claim": "A global overtime payment is valid only if genuine and reflecting actual average overtime, shown separately on the pay slip; excess hours are still owed.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%92%D7%9E%D7%95%D7%9C_%D7%92%D7%9C%D7%95%D7%91%D7%9C%D7%99_%D7%A2%D7%91%D7%95%D7%A8_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%91%D7%A9%D7%A2%D7%95%D7%AA_%D7%A0%D7%95%D7%A1%D7%A4%D7%95%D7%AA,_%D7%A9%D7%91%D7%AA_%D7%95%D7%97%D7%92",
+      "raw_snippet": "על המעסיק להפריד בתלוש השכר בין רכיב השכר הבסיסי לבין הרכיב של שעות נוספות גלובליות כאשר העובד עובד מספר שעות נוספות גבוה יותר מהתשלום הגלובלי המשולם לו עבור שעות נוספות, הוא זכאי לקבל מהמעסיק תוספת תשלום עבור השעות הנוספות העודפות",
+      "fetched_at": "2026-10-25T09:56:29Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "global-ot-125",
+      "claim": "The global addition must be at least 125% of the minimum wage or the employee's base wage.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%92%D7%9E%D7%95%D7%9C_%D7%92%D7%9C%D7%95%D7%91%D7%9C%D7%99_%D7%A2%D7%91%D7%95%D7%A8_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%91%D7%A9%D7%A2%D7%95%D7%AA_%D7%A0%D7%95%D7%A1%D7%A4%D7%95%D7%AA,_%D7%A9%D7%91%D7%AA_%D7%95%D7%97%D7%92",
+      "raw_snippet": "גובה התוספת חייב להיות לפחות 125% משכר המינימום או משכר הבסיס של העובד.",
+      "fetched_at": "2026-10-25T09:56:29Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "youth-rest-day-prohibited-premium-owed",
+      "claim": "Employing a youth during the weekly rest (at least 36 consecutive hours) is prohibited outright with no permit possible, but an employer who did so must still pay the overtime premium.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%9E%D7%A0%D7%95%D7%97%D7%94_%D7%A9%D7%91%D7%95%D7%A2%D7%99%D7%AA_%D7%9C%D7%A0%D7%95%D7%A2%D7%A8_%D7%A2%D7%95%D7%91%D7%93",
+      "raw_snippet": "האיסור להעביד בני נוער במהלך המנוחה השבועית הוא מוחלט. בשונה מעובדים בוגרים, לא ניתן לקבל היתר להעסקת נוער במנוחה השבועית. מי שמעסיק בני נוער במנוחה השבועית, למרות שמדובר בהעסקה המנוגדת לחוק, חייב לשלם להם גמול עבור שעות נוספות.",
+      "fetched_at": "2026-10-25T09:56:29Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "havraa-reduction-2024-and-reservists",
+      "claim": "The 2025 day reduction and rate freeze funded benefits for reservists and followed the same reduction and freeze carried out in 2024.",
+      "source_url": "https://www.malam-payroll.com/%D7%94%D7%A4%D7%97%D7%AA%D7%AA-%D7%99%D7%95%D7%9D-%D7%94%D7%91%D7%A8%D7%90%D7%94-%D7%95%D7%90%D7%99-%D7%A2%D7%93%D7%9B%D7%95%D7%9F-%D7%9E%D7%97%D7%99%D7%A8-%D7%99%D7%95%D7%9D-%D7%94%D7%91%D7%A8%D7%90/",
+      "raw_snippet": "ההנחיות והוראות הביצוע להפחתת יום הבראה ואי עדכון מחיר הבראה בשנת 2025 דומות להנחיות והוראות הביצוע שהיו שנה שעברה לפיהן בוצעה הפחתת יום הבראה ואי עדכון מחיר הבראה בשנת 2024.",
+      "fetched_at": "2026-10-25T10:19:57Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md",
+        "references/labor-laws-summary.md"
+      ]
+    },
+    {
+      "claim_id": "havraa-reduction-reservist-purpose",
+      "claim": "The 2025 reduction of a convalescence day was for the benefit of reservists.",
+      "source_url": "https://www.malam-payroll.com/%D7%94%D7%A4%D7%97%D7%AA%D7%AA-%D7%99%D7%95%D7%9D-%D7%94%D7%91%D7%A8%D7%90%D7%94-%D7%95%D7%90%D7%99-%D7%A2%D7%93%D7%9B%D7%95%D7%9F-%D7%9E%D7%97%D7%99%D7%A8-%D7%99%D7%95%D7%9D-%D7%94%D7%91%D7%A8%D7%90/",
+      "raw_snippet": "הסכם קיבוצי שעניינו הפחתת יום הבראה ואי עדכון מחיר יום הבראה בשנת 2025 לטובת הטבות לחיילי מילואים",
+      "fetched_at": "2026-10-25T10:19:57Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "workday-5day-8-6",
+      "claim": "In the private sector the week is 42 hours; on a 5-day week overtime is owed above 8.6 hours on four days and above 7.6 hours on the short day.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%92%D7%9E%D7%95%D7%9C_%D7%A2%D7%91%D7%95%D7%A8_%D7%A9%D7%A2%D7%95%D7%AA_%D7%A0%D7%95%D7%A1%D7%A4%D7%95%D7%AA",
+      "raw_snippet": "עובד שמועסק 5 ימים בשבוע יהיה זכאי במשך 4 ימים בשבוע לגמול שעות נוספות על כל שעה שמעבר ל-8 שעות ו-36 דקות בכל יום (8.6 שעות), נטו ללא הפסקה, ובמשך יום אחד בשבוע (היום המקוצר) על כל שעה שמעבר ל-7 שעות ו-36 דקות בכל יום (7.6 שעות)",
+      "fetched_at": "2026-10-25T10:19:57Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/labor-laws-summary.md"
+      ]
+    },
+    {
+      "claim_id": "workday-6day-8-7",
+      "claim": "On a 6-day private-sector week overtime is owed above 8 hours on a regular day, above 7 hours on Friday and above 42 hours a week.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%92%D7%9E%D7%95%D7%9C_%D7%A2%D7%91%D7%95%D7%A8_%D7%A9%D7%A2%D7%95%D7%AA_%D7%A0%D7%95%D7%A1%D7%A4%D7%95%D7%AA",
+      "raw_snippet": "מי שעובד 6 ימים בשבוע במגזר הפרטי, יהיה זכאי לגמול שעות נוספות על כל שעה שמעבר ל-8 שעות ביום עבודה רגיל, על כל שעה שמעבר ל-7 שעות עבודה ביום שישי ועל כל שעה שמעבר ל-42 שעות שבועיות רגילות.",
+      "fetched_at": "2026-10-25T10:19:57Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/labor-laws-summary.md"
+      ]
+    },
+    {
+      "claim_id": "workweek-public-40",
+      "claim": "In the public sector the work week is 40 hours.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%92%D7%9E%D7%95%D7%9C_%D7%A2%D7%91%D7%95%D7%A8_%D7%A9%D7%A2%D7%95%D7%AA_%D7%A0%D7%95%D7%A1%D7%A4%D7%95%D7%AA",
+      "raw_snippet": "במגזר הציבורי, שבוע העבודה עומד על 40 שעות עבודה",
+      "fetched_at": "2026-10-25T10:19:57Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/labor-laws-summary.md"
+      ]
+    },
+    {
+      "claim_id": "severance-s7-resign-after-birth",
+      "claim": "A worker who resigns within nine months of giving birth (or receiving a child for adoption, surrogacy or foster care) to care for the child is treated as dismissed for severance purposes; the rule extends to a father under conditions.",
+      "source_url": "https://www.nevo.co.il/law_html/law00/4566.htm",
+      "raw_snippet": "התפטרה עובדת, תוך תשעה חדשים מיום שילדה, על מנת לטפל בילדה – יראו לענין חוק זה את התפטרותה כפיטורים",
+      "fetched_at": "2026-10-25T10:19:57Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md"
       ]
     },
     {
-      "claim_id": "ref-url-kolzchut-zikui",
-      "claim": "Kol Zchut pension tax-credit (zikui pensioni) source page.",
-      "source_url": "https://www.kolzchut.org.il/he/זיכוי_ממס_הכנסה_בגין_הפרשות_לביטוח_פנסיוני",
-      "raw_snippet": "כל זכות: זיכוי ממס הכנסה בגין הפרשות לביטוח פנסיוני, https://www.kolzchut.org.il/he/זיכוי_ממס_הכנסה_בגין_הפרשות_לביטוח_פנסיוני",
-      "fetched_at": "2026-06-25T00:00:00Z",
+      "claim_id": "severance-s5-death-of-employee",
+      "claim": "When an employee dies, the employer pays severance to the survivors as if it had dismissed the employee.",
+      "source_url": "https://www.nevo.co.il/law_html/law00/4566.htm",
+      "raw_snippet": "נפטר עובד, ישלם המעסיק לשאיריו פיצויים כאילו פיטר אותו.",
+      "fetched_at": "2026-10-25T10:19:57Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "s14-automatic-6",
+      "claim": "Section 14 applies automatically to the 6% severance deposit required by the mandatory pension extension order.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%AA%D7%A9%D7%9C%D7%95%D7%9D_%D7%A4%D7%99%D7%A6%D7%95%D7%99%D7%99_%D7%A4%D7%99%D7%98%D7%95%D7%A8%D7%99%D7%9D_%D7%9E%D7%A8%D7%90%D7%A9_%D7%91%D7%90%D7%9E%D7%A6%D7%A2%D7%95%D7%AA_%D7%94%D7%A4%D7%A8%D7%A9%D7%95%D7%AA_%D7%97%D7%95%D7%93%D7%A9%D7%99%D7%95%D7%AA_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_(%D7%A1%D7%A2%D7%99%D7%A3_14)",
+      "raw_snippet": "על ההפרשות שהמעסיק מפריש לרכיב הפיצויים בביטוח הפנסיוני בהתאם לחובתו לפי צו ההרחבה (6% מהשכר החל משנת 2014) חל באופן אוטומטי ההסדר של סעיף 14 לחוק פיצויי פיטורים.",
+      "fetched_at": "2026-10-25T10:19:57Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md",
+        "scripts/severance-calculator.py"
+      ]
+    },
+    {
+      "claim_id": "s14-completion-notice",
+      "claim": "The completion to 8.33% falls under Section 14 only if the employer gives the fund written notice with a copy to the employee.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%AA%D7%A9%D7%9C%D7%95%D7%9D_%D7%A4%D7%99%D7%A6%D7%95%D7%99%D7%99_%D7%A4%D7%99%D7%98%D7%95%D7%A8%D7%99%D7%9D_%D7%9E%D7%A8%D7%90%D7%A9_%D7%91%D7%90%D7%9E%D7%A6%D7%A2%D7%95%D7%AA_%D7%94%D7%A4%D7%A8%D7%A9%D7%95%D7%AA_%D7%97%D7%95%D7%93%D7%A9%D7%99%D7%95%D7%AA_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_(%D7%A1%D7%A2%D7%99%D7%A3_14)",
+      "raw_snippet": "מעסיק המפריש לרכיב הפיצויים גם השלמת פיצויי פיטורים (כך שסה\"כ הוא מפריש 8.33% מהשכר לרכיב הפיצויים), רשאי להודיע בהודעה בכתב לקופה עם העתק לעובד, שסעיף 14 חל גם על השלמת פיצויי הפיטורים.",
+      "fetched_at": "2026-10-25T10:19:57Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md",
+        "scripts/severance-calculator.py"
+      ]
+    },
+    {
+      "claim_id": "s14-proportional-rest-owed",
+      "claim": "Unless 8.33% was deposited from day one on the whole salary with Section 14 applied to all of it, the Section 14 money replaces only the proportional part of severance and the employer pays the rest.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%AA%D7%A9%D7%9C%D7%95%D7%9D_%D7%A4%D7%99%D7%A6%D7%95%D7%99%D7%99_%D7%A4%D7%99%D7%98%D7%95%D7%A8%D7%99%D7%9D_%D7%9E%D7%A8%D7%90%D7%A9_%D7%91%D7%90%D7%9E%D7%A6%D7%A2%D7%95%D7%AA_%D7%94%D7%A4%D7%A8%D7%A9%D7%95%D7%AA_%D7%97%D7%95%D7%93%D7%A9%D7%99%D7%95%D7%AA_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99_(%D7%A1%D7%A2%D7%99%D7%A3_14)",
+      "raw_snippet": "בכל מקרה אחר - הכספים שהצטברו ברכיב הפיצויים שעליהם הוחל סעיף 14 יבואו במקום החלק היחסי של פיצויי הפיטורים שהמעסיק צריך לשלם, ואת יתרת הפיצויים על המעסיק לשלם לעובד",
+      "fetched_at": "2026-10-25T10:19:57Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "references/entitlements-calculator.md",
+        "scripts/severance-calculator.py"
+      ]
+    },
+    {
+      "claim_id": "notice-statute-monthly",
+      "claim": "Prior Notice Law s.3: a monthly employee gets 1 day per month in the first six months, 6 days plus 2.5 per month from the seventh month to the end of the first year, and a month after the first year.",
+      "source_url": "https://www.efraty.com/%d7%9e%d7%99%d7%93%d7%a2-%d7%a9%d7%99%d7%9e%d7%95%d7%a9%d7%99/%d7%9e%d7%99%d7%93%d7%a2-%d7%a9%d7%99%d7%9e%d7%95%d7%a9%d7%99-%d7%9c%d7%9e%d7%a2%d7%a1%d7%99%d7%a7/%d7%97%d7%95%d7%a7-%d7%94%d7%95%d7%93%d7%a2%d7%94-%d7%9e%d7%95%d7%a7%d7%93%d7%9e%d7%aa/",
+      "raw_snippet": "(1) במהלך ששת חודשי עבודתו הראשונים – של יום אחד בשל כל חודש עבודה; (2) במהלך התקופה החל בחודש השביעי לעבודתו עד תום שנת עבודתו הראשונה – של 6 ימים, בתוספת של יומיים וחצי בשל כל חודש עבודה בתקופה האמורה; (3) לאחר שנת עבודתו הראשונה – של חודש ימים.",
+      "fetched_at": "2026-10-25T10:19:57Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "notice-hourly-tiers",
+      "claim": "Hourly or daily employees: 1 day per month up to a year, 14 days plus a day per two months in the second year, 21 days plus a day per two months in the third year, a month from 3 years.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%95%D7%93%D7%A2%D7%94_%D7%9E%D7%95%D7%A7%D7%93%D7%9E%D7%AA_%D7%9C%D7%A4%D7%99%D7%98%D7%95%D7%A8%D7%99%D7%9D",
+      "raw_snippet": "עובד במהלך שנת עבודתו השנייה זכאי לתקופת הודעה מוקדמת של 14 יום בתוספת יום נוסף בגין כל שני חודשי עבודה בשנת עבודתו השנייה. עובד בשנת עבודתו השלישית זכאי ל-21 יום בתוספת יום נוסף בגין כל שני חודשי עבודה בשנת עבודתו השלישית. עובד בעל ותק של 3 שנים ומעלה זכאי להודעה מוקדמת של חודש ימים.",
+      "fetched_at": "2026-10-25T10:19:57Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "notice-one-year-month",
+      "claim": "A monthly employee with one year of seniority or more is owed a month's notice; below a year, partial months are not counted.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%95%D7%93%D7%A2%D7%94_%D7%9E%D7%95%D7%A7%D7%93%D7%9E%D7%AA_%D7%9C%D7%A4%D7%99%D7%98%D7%95%D7%A8%D7%99%D7%9D",
+      "raw_snippet": "עובד בעל ותק של שנת עבודה אחת ואילך זכאי להודעה מוקדמת של חודש ימים. עובד בעל ותק של פחות משנת עבודה זכאי ליום הודעה מוקדמת בגין כל אחד מ-6 חודשי העבודה הראשונים, ויומיים וחצי בגין כל חודש עבודה מלא נוסף (חלקי חודש אינם נלקחים בחשבון).",
+      "fetched_at": "2026-10-25T10:19:57Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "child-sick-single-parent-16",
+      "claim": "A single parent (horeh atzmai) may charge up to 8 additional days, up to 16 days a year, for a child's illness.",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%99%D7%9E%D7%99_%D7%9E%D7%97%D7%9C%D7%94_(%D7%94%D7%99%D7%A2%D7%93%D7%A8%D7%95%D7%AA_%D7%91%D7%A9%D7%9C_%D7%9E%D7%97%D7%9C%D7%AA_%D7%99%D7%9C%D7%93)_%D7%9C%D7%94%D7%95%D7%A8%D7%94_%D7%A2%D7%A6%D7%9E%D7%90%D7%99_(%D7%94%D7%95%D7%A8%D7%94_%D7%99%D7%97%D7%99%D7%93)",
+      "raw_snippet": "עובדים שהם הורים עצמאיים (הורים יחידים), זכאים לזקוף על חשבון ימי המחלה שלהם עד 8 ימים נוספים בגין מחלת ילדיהם, ובסה\"כ עד 16 ימים בשנה.",
+      "fetched_at": "2026-10-25T10:19:57Z",
+      "verified_via": "browser",
+      "verified_at": "2026-10-25",
       "appears_in": [
         "references/entitlements-calculator.md"
+      ]
+    },
+    {
+      "claim_id": "harass-s3a-intro",
+      "claim": "Section 3(a) of the law defines sexual harassment as any one of the listed acts.",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "הטרדה מינית היא כל אחד ממעשים אלה:",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-s3a1-extortion",
+      "claim": "s.3(a)(1): extortion by threats where the demanded act is sexual.",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "סחיטה באיומים, כמשמעותה בסעיף 428 לחוק העונשין, כאשר המעשה שהאדם נדרש לעשותו הוא בעל אופי מיני;",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-s3a2-indecent",
+      "claim": "s.3(a)(2): indecent acts under Penal Law ss.348-349.",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "מעשים מגונים כמשמעותם בסעיפים 348 ו־349 לחוק העונשין;",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-s3a3-propositions",
+      "claim": "s.3(a)(3): REPEATED sexual propositions to a person who has shown the harasser they are not interested.",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "הצעות חוזרות בעלות אופי מיני, המופנות לאדם אשר הראה למטריד כי אינו מעונין בהצעות האמורות;",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-s3a4-references",
+      "claim": "s.3(a)(4): repeated references focused on a person's sexuality after the person showed disinterest.",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "התייחסויות חוזרות המופנות לאדם, המתמקדות במיניותו, כאשר אותו אדם הראה למטריד כי אינו מעונין בהתייחסויות האמורות;",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-s3a5-degrading",
+      "claim": "s.3(a)(5): a degrading or humiliating reference to sex or sexuality (no repetition or shown disinterest required).",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "התייחסות מבזה או משפילה המופנית לאדם ביחס למינו או למיניותו, לרבות נטייתו המינית;",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-s3a5a-publication",
+      "claim": "s.3(a)(5א): publishing, without consent, an image, film or recording focused on a person's sexuality in circumstances where it may humiliate or degrade them; the statute lists defences.",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "פרסום תצלום, סרט או הקלטה של אדם, המתמקד במיניותו, בנסיבות שבהן הפרסום עלול להשפיל את האדם או לבזותו, ולא ניתנה הסכמתו לפרסום, ואולם במשפט פלילי או אזרחי לפי פסקה זו תהא זו הגנה טובה למפרסם אם מתקיים אחד מאלה:",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-def-showed",
+      "claim": "Definition: 'showed' (הראה) disinterest means by words or conduct, provided there was no reasonable doubt as to the meaning of the conduct.",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "”הראה“ – במילים או בהתנהגות, ובלבד שלא היה ספק סביר לגבי משמעות ההתנהגות;",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-s3a6-no-disinterest",
+      "claim": "s.3(a)(6): propositions or references under (3) or (4) to the listed categories are harassment even if the recipient did NOT show disinterest.",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "הצעות או התייחסויות כאמור בפסקאות (3) או (4), המופנות למי מהמנויים בפסקאות המשנה שלהלן, בנסיבות המפורטות בפסקאות משנה אלה, גם אם המוטרד לא הראה למטריד כי אינו מעונין בהצעות או בהתייחסויות האמורות:",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md",
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "harass-s3a6c-work",
+      "claim": "s.3(a)(6)(ג): the WORK subclause: to an employee within work relations, or a person in service, by abuse of authority (ניצול מרות) in work relations or service. The trigger is abuse of authority, not the mere existence of a manager-subordinate relationship.",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "לעובד במסגרת יחסי עבודה, ולאדם בשירות במסגרת שירות – תוך ניצול מרות ביחסי עבודה או בשירות;",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md",
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "harass-def-work-framework",
+      "claim": "Definition of 'framework of work relations': the workplace, another place of employer activity, during work, or by abuse of authority in work relations anywhere (so an after-hours date can fall inside it if authority is abused).",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "”מסגרת יחסי עבודה“ – מקום העבודה, מקום אחר שבו מתנהלת פעילות מטעם המעסיק, תוך כדי העבודה, או תוך ניצול מרות ביחסי העבודה בכל מקום שהוא;",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-s3b-retaliation",
+      "claim": "s.3(b) (NOT 3(a)(7)): retaliation (התנכלות) is harm of any kind originating in sexual harassment, or in a complaint or claim filed about it.",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "התנכלות היא פגיעה מכל סוג שהוא שמקורה בהטרדה מינית, או בתלונה או בתביעה, שהוגשו על הטרדה מינית.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-s4-prohibition",
+      "claim": "s.4: no person shall sexually harass another or retaliate against them.",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "לא יטריד אדם מינית את זולתו ולא יתנכל לו.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-s5a-penalty",
+      "claim": "s.5(a): harassment under s.3(a)(3), (4), (5), (6) carries 2 years' imprisonment.",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "המטריד מינית אדם כאמור בסעיף 3(א)(3), (4), (5) ו־(6), דינו – מאסר שנתיים; המטריד מינית אדם כאמור בסעיף 3(א)(5א), דינו כדין הפוגע במזיד בפרטיות זולתו כאמור בסעיף 5 לחוק הגנת הפרטיות, התשמ״א–1981.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-s5b-retaliation-penalty",
+      "claim": "s.5(b): retaliation carries 3 years' imprisonment.",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "המתנכל לאדם כאמור בסעיף 3(ב), דינו – מאסר שלוש שנים.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-s5c-both-penalty",
+      "claim": "s.5(c): harassment plus retaliation: 4 years.",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "הטריד אדם מינית אדם אחר כאמור בסעיף קטן (א) והתנכל לו כאמור בסעיף קטן (ב), דינו – מאסר ארבע שנים.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-s6a-tort",
+      "claim": "s.6(a): sexual harassment and retaliation are civil torts.",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "הטרדה מינית והתנכלות הן עוולות אזרחיות, והוראות פקודת הנזיקין [נוסח חדש], יחולו עליהן בכפוף להוראות חוק זה.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-s6b-compensation",
+      "claim": "s.6(b): compensation without proof of damage up to NIS 120,000 (double for racist/hostile motive), indexed every 1 January to CPI from a base of August 2013, with the updated amount published in Reshumot.",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "בית המשפט רשאי לפסוק בשל הטרדה מינית או בשל התנכלות פיצוי שלא יעלה על סך 120,000 שקלים חדשים, ובשל הטרדה מינית או בשל התנכלות שבוצעו מתוך מניע של גזענות או עוינות כלפי ציבור כאמור בסעיף 144ו לחוק העונשין – כפל הסכום האמור, ללא הוכחת נזק; סכום זה יעודכן ב־1 בינואר של כל שנה (בסעיף זה – יום העדכון), בהתאם לשיעור עליית המדד החדש לעומת המדד הבסיסי והודעה על הסכום המעודכן תפורסם ברשומות; לענין סעיף קטן זה –",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-s6c-limitation",
+      "claim": "s.6(c): a civil claim under s.6 or s.7 filed after the period in s.5 of the Limitation Law from when the cause arose will not be heard; ss.18א-18ב of the Limitation Law do not apply.",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "לא יזדקק בית המשפט או בית הדין לעבודה, לפי הענין, לתביעה בשל עוולה לפי סעיף זה או לפי סעיף 7, שהוגשה לאחר שחלפה התקופה הקבועה בסעיף 5 לחוק ההתיישנות, התשי״ח–1958 מיום שנוצרה העילה, והוראות סעיפים 18א ו־18ב לחוק האמור, לא יחולו על תביעה כאמור.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md",
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "harass-limitation-7y",
+      "claim": "Limitation Law s.5(1): the limitation period for a non-land claim is seven years (hence 7 years for a s.6 claim).",
+      "source_url": "https://he.wikisource.org/wiki/חוק_ההתיישנות",
+      "raw_snippet": "בשאינו מקרקעין – שבע שנים;",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md",
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "harass-s6a-burden",
+      "claim": "s.6א: in an employee's claim for harm on a sexual-harassment background under s.7 of the Equal Employment Opportunities Law, the burden shifts to the employer, provided three years have not passed from when the cause arose.",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "בתובענה של עובד או של דורש עבודה בשל פגיעה על רקע הטרדה מינית במסגרת יחסי עבודה, כאמור בסעיף 7 לחוק שוויון ההזדמנויות בעבודה, תהיה חובת ההוכחה על המעסיק כי לא פגע פגיעה כאמור באותו סעיף, אם הוכיח העובד או דורש העבודה כי התקיים האמור בפסקה מפסקאות (1) עד (3) שבסעיף 7(א) לחוק האמור, ובלבד שטרם חלפו שלוש שנים מיום שנוצרה העילה.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-s7a-reasonable-measures",
+      "claim": "s.7(a): every employer must take reasonable measures to prevent harassment/retaliation in work relations by its employee or a supervisor on its behalf, and handle each case: set an effective complaint route and handle cases effectively.",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "מעסיק חייב לנקוט אמצעים סבירים, בנסיבות הענין, כדי למנוע הטרדה מינית או התנכלות במסגרת יחסי עבודה, על ידי עובדו, או על ידי ממונה מטעמו אף אם אינו עובדו, ולטפל בכל מקרה כאמור, ולשם כך עליו:",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-s7a2-handle",
+      "claim": "s.7(a)(2): handle known cases effectively, prevent recurrence and remedy the harm.",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "לטפל ביעילות במקרה של הטרדה מינית או התנכלות שידע אודותיהם, וכן לעשות כל שביכולתו כדי למנוע את הישנות המעשים האמורים וכדי לתקן את הפגיעה שנגרמה למתלונן עקב ההטרדה או ההתנכלות.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-s7b-takanon",
+      "claim": "s.7(b): an employer of MORE THAN 25 employees must set and publish a takanon (policy).",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "מעסיק המעסיק יותר מ־25 עובדים חייב, בנוסף לאמור בסעיף קטן (א), לקבוע תקנון שבו יובאו עיקרי הוראות החוק בדבר הטרדה מינית והתנכלות במסגרת יחסי עבודה ויפורטו בו דרכי הגשת התלונות שענינן הטרדה מינית או התנכלות והטיפול בהן, כפי שקבע המעסיק (להלן – תקנון); המעסיק יפרסם את התקנון בין עובדיו.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md",
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "harass-s7c-liability",
+      "claim": "s.7(c): an employer that failed its duties under (a)(1), (a)(2) and (b) is liable in tort for harassment by its employee or supervisor within work relations.",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "מעסיק שלא מילא את חובותיו לפי סעיפים קטנים (א)(1) ו־(2) ו־(ב) יהיה אחראי לעוולה אזרחית לפי סעיף 6, או לעוולה אזרחית בשל פגיעה כאמור בסעיף 7 לחוק שוויון ההזדמנויות בעבודה, שעשה עובדו, או ממונה מטעמו אף אם אינו עובדו, במסגרת יחסי העבודה.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-s8-fine",
+      "claim": "s.8: failing to publish the takanon is an offence punishable by a fine plus an additional fine per week.",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "לא פרסם מעסיק תקנון כאמור בסעיף 7(ב), דינו – קנס, וקנס נוסף לכל שבוע שבו נמשכה העבירה, בשיעור הקנס הקבוע בסעיף 61(ג) לחוק העונשין.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-s10-labor-court",
+      "claim": "s.10(a)(1): the Labor Court has exclusive jurisdiction over civil proceedings on harassment by an employer/supervisor of its employee, or by one employee of another, within work relations.",
+      "source_url": "https://he.wikisource.org/wiki/חוק_למניעת_הטרדה_מינית",
+      "raw_snippet": "הטרדה מינית שעשה מעסיק, או ממונה מטעמו, לעובדו, או שעשה עובד לעובד אחר, במסגרת יחסי עבודה;",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-reg4a-appoint",
+      "claim": "Reg.4(a): the employer shall appoint a person in charge (אחראי).",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_למניעת_הטרדה_מינית_(חובות_מעסיק)",
+      "raw_snippet": "מעסיק ימנה אדם מטעמו לאחראי, וימנה יותר מאחראי אחד אם יש צורך בכך, כדי לאפשר גישה נוחה לאחראי, בהתחשב במספר מקומות העבודה ובפיזורם הגאוגרפי.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md",
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "harass-reg4c-woman",
+      "claim": "Reg.4(c): where possible, appoint a woman; with multiple officers, at least one woman of every two.",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_למניעת_הטרדה_מינית_(חובות_מעסיק)",
+      "raw_snippet": "ככל שניתן, ימנה מעסיק אישה לאחראית; מינה המעסיק יותר מאחראי אחד, ימנה, ככל שניתן, אישה אחת לפחות מבין כל שני אחראים.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-reg4e-roles",
+      "claim": "Reg.4(e): the officer's roles: receiving complaints, investigating to make recommendations to the employer, advising employees.",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_למניעת_הטרדה_מינית_(חובות_מעסיק)",
+      "raw_snippet": "תפקידיו של אחראי הם:",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-reg4h-small",
+      "claim": "Reg.4(h): an employer of fewer than ten employees may appoint itself as the officer.",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_למניעת_הטרדה_מינית_(חובות_מעסיק)",
+      "raw_snippet": "על אף האמור בתקנה זו, רשאי מעסיק קטן לקבוע את עצמו כאחראי; קבע מעסיק כאמור, יחולו עליו הוראות תקנות אלה לענין אחראי, בשינויים המחויבים.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-reg5a-complaint",
+      "claim": "Reg.5(a): a complaint goes to the officer, by the complainant or someone on their behalf, in writing or orally.",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_למניעת_הטרדה_מינית_(חובות_מעסיק)",
+      "raw_snippet": "תלונה תוגש לידי אחראי, על ידי המתלונן בעצמו או על ידי אדם אחר מטעמו, ויכול שתוגש בכתב או בעל פה.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-reg6a2-investigate",
+      "claim": "Reg.6(a)(2): the officer investigates, hearing the complainant, the respondent and witnesses.",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_למניעת_הטרדה_מינית_(חובות_מעסיק)",
+      "raw_snippet": "יפעל לבירור התלונה, ולצורך כך, בין היתר, ישמע את המתלונן, את הנילון ועדים, אם ישנם, ויבדוק כל מידע שהגיע אליו בענין התלונה.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-reg6d-no-delay",
+      "claim": "Reg.6(d): investigation must be efficient and without delay (no fixed number of days for the investigation itself).",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_למניעת_הטרדה_מינית_(חובות_מעסיק)",
+      "raw_snippet": "בירור תלונה ייעשה ביעילות ובלא דיחוי.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md",
+        "SKILL.md",
+        "SKILL_HE.md"
+      ]
+    },
+    {
+      "claim_id": "harass-reg6e-confidentiality",
+      "claim": "Reg.6(e): maximal protection of dignity and privacy; the officer may not disclose information except as needed for the investigation or by law.",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_למניעת_הטרדה_מינית_(חובות_מעסיק)",
+      "raw_snippet": "בירור תלונה ייעשה תוך הגנה מרבית על כבודם ופרטיותם של המתלונן, הנילון ועדים אחרים, ובין היתר, לא יגלה אחראי מידע שהגיע אליו במהלך בירור התלונה אלא אם כן הוא חייב לעשות כן לשם הבירור עצמו או על פי דין.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-reg6f-interim",
+      "claim": "Reg.6(f): interim protection: the employer protects the complainant during the investigation and acts to separate the respondent from the complainant as far as possible.",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_למניעת_הטרדה_מינית_(חובות_מעסיק)",
+      "raw_snippet": "מעסיק יגן על המתלונן, במהלך בירור התלונה, מפני פגיעה בעניני עבודה כתוצאה מהגשת התלונה או מפני פגיעה אחרת במסגרת יחסי עבודה שיש בה כדי לשבש את בירור התלונה; בין היתר, יפעל המעסיק להרחקת הנילון מהמתלונן, ככל שניתן וככל שנראה לו נכון בנסיבות הענין.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-reg6i-no-complaint",
+      "claim": "Reg.6(i): if the employer learns of a case with no complaint, or the complaint is withdrawn, it must refer the case to the officer for investigation.",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_למניעת_הטרדה_מינית_(חובות_מעסיק)",
+      "raw_snippet": "נודע למעסיק על מקרה של הטרדה מינית או התנכלות במסגרת יחסי עבודה, ולא הוגשה תלונה או שהמתלונן חזר בו מתלונתו, יעביר את המקרה לבירור של אחראי; הועבר מקרה כאמור לבירור של אחראי או נודע לאחראי על מקרה כאמור, יקיים האחראי, ככל שניתן, בירור על אודות המקרה לפי תקנה זו, בשינויים המחויבים, ואם המתלונן חזר בו מתלונתו, יברר גם את סיבת החזרה מהתלונה.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-reg7a-7days",
+      "claim": "Reg.7(a): after receiving the officer's summary, the employer decides without delay and within no more than 7 working days.",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_למניעת_הטרדה_מינית_(חובות_מעסיק)",
+      "raw_snippet": "קיבל מעסיק את סיכומו והמלצותיו של האחראי לפי תקנה 6(ז), יחליט, בלא דיחוי ובתוך תקופה שלא תעלה על 7 ימי עבודה, על הפעלת הסמכויות שבידיו לגבי כל אחד מאלה:",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-reg7b-reasoned",
+      "claim": "Reg.7(b): written reasoned notice of the decision to complainant, respondent and officer; both may review the officer's summary.",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_למניעת_הטרדה_מינית_(חובות_מעסיק)",
+      "raw_snippet": "המעסיק יפעל בלא דיחוי לביצוע החלטתו לפי תקנת משנה (א) וימסור הודעה מנומקת בכתב על החלטתו למתלונן, לנילון ולאחראי; כן יאפשר המעסיק למתלונן ולנילון לעיין בסיכום האחראי ובהמלצותיו.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-reg8-publish",
+      "claim": "Reg.8: an employer of more than 25 employees adapts the model takanon and publishes it in a conspicuous place.",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_למניעת_הטרדה_מינית_(חובות_מעסיק)",
+      "raw_snippet": "יפרסם את התקנון המותאם לפי פסקאות (1) או (2) (להלן – התקנון המותאם) במקום בולט לעין שבשליטתו, ובמקרה הצורך יפרסם את התקנון המותאם ביותר ממקום אחד כאמור;",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-takanon-work-framework-home",
+      "claim": "Model takanon item 3(4): work framework includes abuse of authority anywhere, including a supervisor's home.",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_למניעת_הטרדה_מינית_(חובות_מעסיק)",
+      "raw_snippet": "תוך ניצול מרות ביחסי העבודה בכל מקום שהוא (ובכלל זה בביתו של ממונה).",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-takanon-three-routes",
+      "claim": "Model takanon item 11(a): three routes (internal complaint, police, civil claim), which may be combined.",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_למניעת_הטרדה_מינית_(חובות_מעסיק)",
+      "raw_snippet": "אם אדם סבור שהטרידו אותו מינית או שהתנכלו לו, פתוחות לפניו שלוש אפשרויות לפי החוק – האדם יכול לבחור אם לנקוט באחת או יותר מבין האפשרויות האלה:",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-takanon-civil-labor-court",
+      "claim": "Model takanon item 11(a)(3): the civil claim is usually filed in the regional labor court.",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_למניעת_הטרדה_מינית_(חובות_מעסיק)",
+      "raw_snippet": "הליך אזרחי: הנפגע יכול להגיש תביעה בבית המשפט (בדרך כלל – בבית הדין האזורי לעבודה) נגד –",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-takanon-sexual-past",
+      "claim": "Model takanon item 15(e)(2): the officer shall not ask about the complainant's sexual past unrelated to the respondent.",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_למניעת_הטרדה_מינית_(חובות_מעסיק)",
+      "raw_snippet": "לא ישאל אחראי שאלות בקשר לעבר המיני של מתלונן שאינו קשור לנילון, ולא יתחשב במידע על עברו המיני של המתלונן כאמור; האמור בפסקה זו לא יחול אם האחראי סבור שאם לא ישאל שאלות או יתחשב כאמור, ייגרם עוול בלתי ניתן לתיקון לנילון;",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-kz-ea274-06-case",
+      "claim": "Kolzchut summary names the case: National Labor Court, ע\"ע 274/06, 26/3/08.",
+      "source_url": "https://www.kolzchut.org.il/he/מערכת_יחסים_מינית_בין_ממונה_לכפיפה_יכולה_להיחשב_כהטרדה_מינית",
+      "raw_snippet": "שם התיק:\tע\"ע 274/06",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-11-12"
+    },
+    {
+      "claim_id": "harass-kz-ea274-06-no-disinterest",
+      "claim": "Per kolzchut summary of ע\"ע 274/06: in harassment by a holder of authority in work relations, no expression of non-consent is required, and proof shifts the burden to the authority-holder.",
+      "source_url": "https://www.kolzchut.org.il/he/מערכת_יחסים_מינית_בין_ממונה_לכפיפה_יכולה_להיחשב_כהטרדה_מינית",
+      "raw_snippet": "בהטרדה מינית במסגרת יחסי עבודה מצדו של בעל מרות, לא נדרשת הבעת אי הסכמה מצידה של עובדת. למעשה, הוכחת יסודות עילת ההטרדה המינית בנסיבות אלו, מעבירה את הנטל להפריך חזקה זו לכתפי בעל המרות.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md",
+        "SKILL.md",
+        "SKILL_HE.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-11-12"
+    },
+    {
+      "claim_id": "harass-kz-ea274-06-initiative",
+      "claim": "Per kolzchut summary: even a manager responding to a subordinate's initiative can be abuse of authority; consent/seduction defences fail where the relationship is casual sex confined to work without real signs of mutual intent.",
+      "source_url": "https://www.kolzchut.org.il/he/מערכת_יחסים_מינית_בין_ממונה_לכפיפה_יכולה_להיחשב_כהטרדה_מינית",
+      "raw_snippet": "גם היענות של ממונה ליוזמתה של מי שכפופה לו לפיתוח קשר כלשהו עמו, יכולה להיחשב ניצול יחסי מרות. כל עוד מערכת היחסים שבין בעל המרות לעובדת מבוססת על יחסי מין מזדמנים, באופן שמוגבל למסגרת העבודה בלבד, מבלי שהוכחו סממנים אמיתיים המעידים על רצון הדדי לפיתוח מערכת יחסים - או אז לא תתקבלנה טענות הגנה בדבר הסכמה או פיתוי מצידה של עובדת.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-11-12"
+    },
+    {
+      "claim_id": "harass-kz-se1319-07-case",
+      "claim": "Kolzchut summary names the case: Beersheba Regional Labor Court, ס\"ע 1319-07, 07.04.2010.",
+      "source_url": "https://www.kolzchut.org.il/he/מערכת_יחסים_בהסכמה_בין_עובדת_לממונה_עליה_אינה_מנוגדת_לחוק_הטרדה_מינית",
+      "raw_snippet": "שם התיק:\tס\"ע 1319-07",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-11-12"
+    },
+    {
+      "claim_id": "harass-kz-se1319-07-consensual",
+      "claim": "Per kolzchut summary: a consensual relationship between a senior and a subordinate is not contrary to the law; beyond the authority relationship, proof is needed that it was against the subordinate's will.",
+      "source_url": "https://www.kolzchut.org.il/he/מערכת_יחסים_בהסכמה_בין_עובדת_לממונה_עליה_אינה_מנוגדת_לחוק_הטרדה_מינית",
+      "raw_snippet": "עוד קבע בית המשפט שמערכת יחסים בין בכיר לכפוף לו המתנהלת בהסכמה בין הצדדים אינה מנוגדת לחוק למניעת הטרדה מינית, וכי מלבד יחסי המרות יש צורך בהוכחה שהיחסים הרומנטים התקיימו בניגוד לרצונו של הצד הכפוף למרות.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-11-12"
+    },
+    {
+      "claim_id": "harass-kz-se1319-07-purpose",
+      "claim": "Per kolzchut: the law's purpose is not to forbid free consensual relations between adults but to intervene where authority is abused.",
+      "source_url": "https://www.kolzchut.org.il/he/מערכת_יחסים_בהסכמה_בין_עובדת_לממונה_עליה_אינה_מנוגדת_לחוק_הטרדה_מינית",
+      "raw_snippet": "מטרתו של החוק למניעת הטרדה מינית במקום העבודה איננה לאסור על יחסים חופשיים מרצון בין בגירים; אלא להבדיל, להתערב במקום שמדובר ביחסים של ניצול מרות ביחסי העבודה.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-11-12"
+    },
+    {
+      "claim_id": "harass-kz-abuse-def",
+      "claim": "Per kolzchut: 'abuse of authority' means misusing power to affect the subordinate's status and future to obtain consent.",
+      "source_url": "https://www.kolzchut.org.il/he/מערכת_יחסים_בהסכמה_בין_עובדת_לממונה_עליה_אינה_מנוגדת_לחוק_הטרדה_מינית",
+      "raw_snippet": "\"ניצול המרות\" משמעו שימוש לרעה בסמכותו ובכוחו של בעל המרות להשפיע על מעמדו ועל עתידו של הכפוף למרותו, כדי להשיג את הסכמתו של הכפוף לביצוע המעשים המיניים וכדי לכפות עליו את רצונו של בעל המרות.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-11-12"
+    },
+    {
+      "claim_id": "harass-kz-presumption",
+      "claim": "Kolzchut: in a sexual relationship between a senior and a subordinate there is a presumption of authority; the senior must prove genuine mutual consent.",
+      "source_url": "https://www.kolzchut.org.il/he/ניצול_יחסי_מרות_בהטרדה_מינית",
+      "raw_snippet": "משמעות חזקת יחסי המרות היא שעל הצד הבכיר במערכת היחסים להוכיח כי מערכת היחסים התקיימה בהסכמה אמיתית והדדית של שני הצדדים ולא עקב ניצול יחסי המרות.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md",
+        "SKILL.md",
+        "SKILL_HE.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-11-12"
+    },
+    {
+      "claim_id": "harass-kz-initiative-not-defence",
+      "claim": "Kolzchut: that the subordinate initiated does not by itself negate abuse of authority.",
+      "source_url": "https://www.kolzchut.org.il/he/ניצול_יחסי_מרות_בהטרדה_מינית",
+      "raw_snippet": "העובדה שמערכת היחסים החלה ביוזמת הכפיפ/ה לא שוללת (בפני עצמה) את האפשרות שמדובר בניצול יחסי מרות.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-11-12"
+    },
+    {
+      "claim_id": "harass-kz-tests",
+      "claim": "Kolzchut: case-law tests include power gap, age gap, influence over status/future, and who initiated.",
+      "source_url": "https://www.kolzchut.org.il/he/ניצול_יחסי_מרות_בהטרדה_מינית",
+      "raw_snippet": "בפסיקה נקבעו מספר מבחנים שנועדו להכריע אם מערכת היחסים נבעה מניצול יחסי מרות:",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-11-12"
+    },
+    {
+      "claim_id": "harass-kz-indirect-authority",
+      "claim": "Kolzchut: authority can exist through indirect authority and influence, e.g. a manager over several teams.",
+      "source_url": "https://www.kolzchut.org.il/he/ניצול_יחסי_מרות_בהטרדה_מינית",
+      "raw_snippet": "יחסי מרות עשוים להתקיים גם במקרה שבו השליטה וההשפעה הן באמצעות סמכות ויכולת השפעה עקיפה, ולא רק במקרים של שליטה והשפעה ישירות.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-11-12"
+    },
+    {
+      "claim_id": "harass-kz-influence-relations",
+      "claim": "Kolzchut: the National Labor Court recognised 'influence relations' between peers and superiors, lowering the bar to prove disinterest.",
+      "source_url": "https://www.kolzchut.org.il/he/ניצול_יחסי_מרות_בהטרדה_מינית",
+      "raw_snippet": "כשמתקיימים \"יחסי השפעה\" במקום העבודה, רף ההוכחה הנדרש מהמוטרד להוכיח כי לא היה מעוניין בהצעות או בהתייחסויות המיניות שהופנו כלפיו, הנו נמוך יותר מרף ההוכחה הנדרש בין חברים בעבודה במעמד זהה.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-11-12"
+    },
+    {
+      "claim_id": "harass-kz-showed-disinterest-examples",
+      "claim": "Kolzchut: disinterest can be shown by words or unambiguous conduct (leaving the room, turning one's back, evasion).",
+      "source_url": "https://www.kolzchut.org.il/he/מדריך_להתמודדות_עם_הטרדה_מינית_במסגרת_העבודה",
+      "raw_snippet": "ניתן להראות חוסר עניין באמצעות מילים או בהתנהגות חד-משמעית, כגון: עזיבת החדר בפתאומיות, הפניית הגב, התחמקות ברורה, אמירה המבקשת להפסיק או אמירה מתחמקת שמהן ניכר חוסר העניין של המוטרד.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-11-12"
+    },
+    {
+      "claim_id": "harass-kz-one-event-repeat",
+      "claim": "Kolzchut: propositions repeated within minutes or within one event count as repeated.",
+      "source_url": "https://www.kolzchut.org.il/he/מדריך_להתמודדות_עם_הטרדה_מינית_במסגרת_העבודה",
+      "raw_snippet": "גם הצעות הנאמרות מספר פעמים במסגרת זמן קצרה של מספר דקות או במסגרת אירוע אחד, הן הצעות חוזרות.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-11-12"
+    },
+    {
+      "claim_id": "harass-kz-manager-absolute",
+      "claim": "Kolzchut guide (secondary framing, broader than statute): requires a manager to refrain entirely from sexual propositions/references to employees even without shown objection.",
+      "source_url": "https://www.kolzchut.org.il/he/מדריך_להתמודדות_עם_הטרדה_מינית_במסגרת_העבודה",
+      "raw_snippet": "החוק דורש ממנהל להימנע באופן מוחלט מהצעות ומהתייחסויות מיניות כלפי העובדים, אפילו הם לא הראו את התנגדותם לכך, שאם לא כן ניתן להאשים אותו בביצוע הטרדה מינית במסגרת העבודה.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md",
+        "SKILL.md",
+        "SKILL_HE.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-11-12"
+    },
+    {
+      "claim_id": "harass-kz-civil-7y",
+      "claim": "Kolzchut: the limitation period for civil claims is seven years.",
+      "source_url": "https://www.kolzchut.org.il/he/הגשת_תביעה_אזרחית_בגין_הטרדה_מינית_בעבודה",
+      "raw_snippet": "תקופת ההתיישנות על תביעות אזרחיות בעקבות הטרדה מינית היא שבע שנים.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md",
+        "SKILL.md",
+        "SKILL_HE.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-11-12"
+    },
+    {
+      "claim_id": "harass-kz-civil-who",
+      "claim": "Kolzchut: the claim can be against the harasser and against the workplace.",
+      "source_url": "https://www.kolzchut.org.il/he/הגשת_תביעה_אזרחית_בגין_הטרדה_מינית_בעבודה",
+      "raw_snippet": "התביעה יכולה להיות מוגשת על-ידי המוטרד/ת כנגד המטריד/ה וכן כנגד מקום העבודה (בשל התנכלות או בשל אי קיום הוראות החוק לעניין נקיטת אמצעי מנע או קיום הליכי בירור).",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-11-12"
+    },
+    {
+      "claim_id": "harass-kz-police",
+      "claim": "Kolzchut: harassment is a criminal offence; the victim can file a police complaint.",
+      "source_url": "https://www.kolzchut.org.il/he/הגשת_תלונה_פלילית_בגין_הטרדה_מינית",
+      "raw_snippet": "הטרדה מינית הינה עבירה פלילית לפי החוק ועל כן הנפגע/ת ממנה רשאי/ת לפנות למשטרת ישראל ולהגיש תלונה.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-11-12"
+    },
+    {
+      "claim_id": "harass-kz-police-limitation",
+      "claim": "Kolzchut: a criminal limitation period exists (length not stated); do not delay.",
+      "source_url": "https://www.kolzchut.org.il/he/הגשת_תלונה_פלילית_בגין_הטרדה_מינית",
+      "raw_snippet": "קיימת תקופת התיישנות (שמתחילה ברגע ביצוע העבירה ונמשכת מספר שנים בהתאם לעבירה ולנסיבותיה). לאחר תקופת ההתיישנות לא ניתן להעמיד לדין פלילי אדם שנחשד בביצוע העבירה. לכן חשוב לא להשתהות בהגשת התלונה.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-11-12"
+    },
+    {
+      "claim_id": "harass-kz-parallel",
+      "claim": "Kolzchut: an internal complaint does not block a police complaint or civil claim; the internal outcome does not bind them.",
+      "source_url": "https://www.kolzchut.org.il/he/טיפול_בתלונה_על_הטרדה_מינית",
+      "raw_snippet": "הגשת תלונה לאחראי למניעת הטרדה מינית במקום העבודה אינה חוסמת את האפשרות להגיש תלונה פלילית או תביעה אזרחית וההחלטה בסיום בירור התלונה במקום העבודה אינה מחייבת לגבי ההליכים האחרים.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-11-12"
+    },
+    {
+      "claim_id": "harass-kz-no-fixed-time",
+      "claim": "Kolzchut: the law sets no fixed period for the investigation, only 'without delay'.",
+      "source_url": "https://www.kolzchut.org.il/he/טיפול_בתלונה_על_הטרדה_מינית",
+      "raw_snippet": "החוק אינו מגדיר מסגרת זמן קבועה ונוקשה להליך הבירור, אך מהקביעה כי הבירור יעשה \"ללא דחוי\" משתמע שיש לפעול באופן המהיר ביותר האפשרי לשם בירור התלונה.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-11-12"
+    },
+    {
+      "claim_id": "harass-kz-police-no-stay",
+      "claim": "Kolzchut: the employer must investigate even if a police complaint or civil claim was filed, unless an explicit order says otherwise.",
+      "source_url": "https://www.kolzchut.org.il/he/טיפול_בתלונה_על_הטרדה_מינית",
+      "raw_snippet": "החוק אינו מתיר למעסיק להימנע מקיום הליכי הבירור גם במקרה שבו הוגשה תלונה למשטרה או תביעה אזרחית, אלא אם המעסיק קיבל צו מפורש בעניין.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-11-12"
+    },
+    {
+      "claim_id": "harass-kz-retaliation-scope",
+      "claim": "Kolzchut: retaliation can target the victim, a witness, or anyone who supported the victim.",
+      "source_url": "https://www.kolzchut.org.il/he/התנכלות_הקשורה_בהטרדה_מינית",
+      "raw_snippet": "ההתנכלות יכולה להיות מופנת לנפגע/ת ההטרדה, לעד מטעמו/ה, או לכל אדם אחר שנקט עמדה לטובת הנפגע במסגרת ההליכים",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-11-12"
+    },
+    {
+      "claim_id": "harass-kz-eeoc",
+      "claim": "Kolzchut: the Equal Employment Opportunities Commission handles worker complaints against employers and may sue on the worker's behalf in the labor court.",
+      "source_url": "https://www.kolzchut.org.il/he/נציבות_שוויון_הזדמנויות_בעבודה",
+      "raw_snippet": "הנציבות מסייעת בטיפול בתלונות של עובדים כנגד מעסיקים ובמקרים מתאימים אף מגישה תביעה אזרחית בשם העובד/ת בבית הדין לעבודה.",
+      "fetched_at": "2026-11-12",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-11-12"
+    },
+    {
+      "claim_id": "harass-reg2b-small-model",
+      "claim": "Reg.2(b): an employer of 25 or fewer employees meets its prevention duty by bringing the model takanon to every employee and supervisor.",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_למניעת_הטרדה_מינית_(חובות_מעסיק)",
+      "raw_snippet": "מעסיק המעסיק 25 עובדים או פחות יצא ידי חובת הוראות תקנת משנה (א) אם הביא את התקנון לדוגמה לידיעת כל עובד שלו וכל ממונה",
+      "fetched_at": "2026-11-12T00:00:00Z",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-reg2d-training",
+      "claim": "Reg.2(d): the employer must let employees attend prevention training during working hours organised by a representative workers organisation, unless it runs such training itself.",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_למניעת_הטרדה_מינית_(חובות_מעסיק)",
+      "raw_snippet": "מעסיק יאפשר לעובדיו להשתתף, במשך שעות העבודה, בפעולות הדרכה והסברה שענינן מניעת הטרדה מינית והתנכלות",
+      "fetched_at": "2026-11-12T00:00:00Z",
+      "appears_in": [
+        "references/harassment-and-disability.md"
+      ]
+    },
+    {
+      "claim_id": "harass-reg1-contractor",
+      "claim": "Reg.1: \"employee\" includes a manpower-contractor worker employed at the actual employer.",
+      "source_url": "https://he.wikisource.org/wiki/תקנות_למניעת_הטרדה_מינית_(חובות_מעסיק)",
+      "raw_snippet": "לרבות עובד של קבלן כוח אדם המועסק אצל המעסיק בפועל",
+      "fetched_at": "2026-11-12T00:00:00Z",
+      "appears_in": [
+        "references/harassment-and-disability.md"
       ]
     }
   ]

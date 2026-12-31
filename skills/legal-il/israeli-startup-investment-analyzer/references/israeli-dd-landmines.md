@@ -2,7 +2,7 @@
 
 These are the items a generic investment analysis misses and that a seasoned
 Israeli investor or startup lawyer checks every time. Every figure here is sourced
-in evidence.json. None of this is legal or tax advice; flag findings and route the
+in [evidence.json at Skills IL](https://github.com/skills-il/tax-and-finance/blob/HEAD/israeli-startup-investment-analyzer/evidence.json). None of this is legal or tax advice; flag findings and route the
 deal to an Israeli lawyer and accountant before a term sheet.
 
 ## 1. Innovation Authority (IIA) grant overhang
@@ -13,8 +13,16 @@ comes with strings that survive into your investment and can tax or block an exi
 
 What to check:
 - **Royalties.** A grant is repaid through royalties of 3% to 5% of annual
-  revenues from the funded product, until the full grant plus annual interest
-  (SOFR-based) is repaid. Ask for the outstanding balance.
+  revenues from the funded product, until the full grant plus annual interest is
+  repaid. The band is a summary, not a rate table: the applicable rate within that band
+  depends on the programme and the company's circumstances, and revenue tied to
+  manufacturing moved abroad carries an increased rate.
+  Programme tracks differ materially (Tnufa, incubator, Magnet consortia, and
+  bi-national funds such as BIRD and EUREKA each run on their own terms). Ask for the programme name, the grant
+  years, and the outstanding balance, not just a percentage.
+- **Change of control.** An IIA-funded company generally must notify or obtain
+  IIA consent on a change of control, and a foreign acquirer must undertake to
+  honour the grant obligations. Confirm this is a closing condition.
 - **R&D must stay in Israel.** The baseline condition for a grant is that the
   funded R&D is performed in Israel.
 - **IP / know-how cannot leave Israel freely.** Selling or transferring the
@@ -24,9 +32,16 @@ What to check:
   the grants plus interest, dropping to 3 times if the acquirer keeps the
   company's R&D jobs in Israel for at least three years.
 - **Manufacturing abroad.** Relocating manufacturing of the funded know-how
-  abroad also requires IIA approval; the maximum increased royalty liability is
-  1.5 times the funding plus interest (reduced from the earlier 3 times). IIA
-  interest accrues at 12-month Term SOFR plus 0.71513%.
+  abroad requires IIA approval, except below 10% of the manufacturing (notify the
+  IIA, which is deemed to agree if it does not refuse within 30 days). Under the
+  rules for funding applications submitted after 25 October 2023 there is no
+  increase in the royalty liability for moving up to 25% of the manufacturing,
+  and the maximum increased liability is 1.5 times the funding plus interest,
+  down from 3 times. Moving manufacturing can also raise the royalty rate itself.
+- **Interest.** For IIA files approved from 1 January 2024 the interest is the
+  higher of the annual SOFR-based rate plus 1%, or a 4% floor. The SOFR spread is
+  reset periodically by the IIA, so read the current rate off the IIA notice
+  rather than assuming last year's figure.
 
 Why it matters to you: a US acquirer that wants the IP moved to Delaware, or a
 buyer that plans to move R&D abroad, walks into an IIA approval process and a
@@ -81,10 +96,35 @@ What to check:
   outstanding SAFE/convertible and its cap. Stacked SAFEs converting at once can
   dilute far more than the deck implies.
 - **IP assignment (PIIAA) and service inventions.** Confirm every founder,
-  employee, and contractor signed an IP-assignment agreement. Unassigned IP, or
-  an unresolved employee "service invention" compensation claim under Israeli
-  patent law, can undermine the very asset the deal is buying. This is a classic
-  Israeli IP-diligence landmine.
+  employee, and contractor signed an IP-assignment agreement. A signed assignment
+  does NOT close the issue: under the Patents Law, 5727-1967 a service invention
+  vests in the employer (section 132), but the employee's right to compensation
+  is decided by the Compensation and Royalties Committee (section 134) unless the
+  agreement contains an express waiver of that right. Test for the waiver clause,
+  not merely for the absence of a filed claim. This is the classic Israeli
+  IP-diligence landmine that a clean-looking PIIAA does not cure.
+- **Export control.** If the product is defence, dual-use, cyber, RF, drone, or
+  surveillance adjacent it may be a controlled item, requiring registration and
+  per-transaction marketing and export licences under the Defense Export Control
+  Law, 2007 (via DECA at the Ministry of Defense) or dual-use licensing via the
+  Ministry of Economy. Unlicensed sales are a criminal offence and make the
+  reported revenue unlicensable, which an acquirer discounts to zero. The 1974
+  Encryption Order was revoked by an order published in Reshumot on 20 November
+  2025, in force from 21 March 2026. Engagement in
+  encryption items other than export, and items outside the Wassenaar dual-use
+  list, no longer need an encryption licence; export of controlled encryption
+  items still does. A licence under the old order that was valid on the
+  commencement date stays in force until its own expiry or eight months after
+  commencement, whichever is later. Ask for the classification, who issued it,
+  and current licences for every market sold into.
+- **Registrar of Pledges (רשם המשכונות).** Search by the company number. This is
+  separate from the Companies Registrar extract and is where a floating charge
+  over the IP would be registered.
+- **Non-competes.** Do not assume a signed non-compete is key-person
+  protection. Israeli enforceability turns on whether the employer has a
+  protectable interest and is frequently litigated, so treat it as a question for
+  counsel rather than cover you can bank on. The real protection is the
+  IP assignment plus trade-secret law.
 - **Companies Registrar (רשם החברות) standing.** Do not just assert this, pull
   the company's official Registrar of Companies extract (נסח חברה) to verify
   share capital, directors, registered charges, and that it is not flagged as a
@@ -100,18 +140,36 @@ What to check:
   contributions, unused vacation, and contractor-misclassification exposure.
   Flag these as a purchase-price adjustment for larger teams.
 - **Data privacy (Amendment 13).** For any data-heavy startup, check compliance
-  with Israel's Privacy Protection Law Amendment 13 (in force 2025) and the
+  with Israel's Privacy Protection Law Amendment 13 and the
   enforcement powers it gives the Privacy Protection Authority. Non-compliance is
   a regulatory liability and a valuation adjustment.
 
 ## 6. SAFE tax treatment (context, not a red flag)
 
 Israeli SAFEs are common and generally benign tax-wise: under Israel Tax
-Authority guidelines (May 2023, updated 29 January 2025), a qualifying SAFE is
-treated as an advance payment for shares, so the conversion into shares is not a
-taxable event and the company has no withholding obligation at conversion; tax
-arises only on the later sale of the shares. Still confirm the specific SAFE was
-structured to meet the guideline conditions.
+Authority guidance a qualifying SAFE is treated as an advance payment for shares,
+so the conversion into shares is not a taxable event and the company has no
+withholding obligation at conversion. The 2023 guidance covered SAFEs signed
+until 31 December 2024; the updated guidance covers SAFEs signed between
+1 January 2025 and 31 December 2026 and raised the cap from
+NIS 40 million to USD 20 million per investor. That window has closed, and no
+extension had been found on 31 December 2026: do not assume a SAFE signed from
+1 January 2027 is covered. Confirm the signing date, the amount, and that
+the specific SAFE meets the guidance conditions.
+
+## 6a. Investor tax benefits
+
+- The Angels Law benefit for private investors in qualifying R&D companies (a
+  temporary provision under the Law for the Encouragement of Knowledge-Intensive
+  Industry) runs through 10 February 2027 under an automatic election-period
+  extension, and not after that unless a new law extends it. Eligibility depends on the company
+  and the investment meeting its conditions; confirm with an accountant before
+  closing.
+- Section 92A is often summarised as a capital-gains rollover. The Ordinance text
+  is narrower: a qualifying investment of up to NIS 5 million in an R&D company
+  counts as a capital loss, only for money paid in a public offering on the Tel
+  Aviv Stock Exchange by a company with a market value between NIS 200 million
+  and NIS 1 billion. It does not fit a private seed round.
 
 ## 7. Tax incentive status (verify if claimed)
 

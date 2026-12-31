@@ -293,8 +293,8 @@ of the remaining ~28% of statutory severance, not offset by fund returns. Read t
 entitlement.
 
 **Eligibility timeline:**
-- Existing pension holders: contributions start from day 1
-- New employees without pension: after 6 months of employment (paid retroactively to day 1)
+- Insured when hired: entitled from day 1. The employer may deposit after 3 months of work or at the end of the tax year, whichever is earlier, retroactively to day 1
+- Not insured when hired: entitled only after 6 months of employment, going forward. The first 6 months are not backdated under the general order (a better branch order, collective agreement or contract prevails)
 - Contributions calculated on gross salary up to the insurable ceiling
 
 ### Section 45a Tax Credit on the Employee's 6%

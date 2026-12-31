@@ -11,12 +11,15 @@ Usage:
   python compensation_calc.py --distance-km 1500 --event cancellation --notice-days 5
   python compensation_calc.py --distance-km 6000 --delay-hours 9 \
       --alternative-accepted --alternative-arrival-delay-hours 3
+  python compensation_calc.py --distance-km 3000 --event cancellation \
+      --notice-days 1 --flight-date 2023-10-20
   python compensation_calc.py --example
 """
 
 import argparse
 import json
 import sys
+from datetime import date
 
 # 2026 in-force monetary compensation by distance band (NIS).
 # alt_window_hours is the section 6(b) CANCELLATION window for the 50% reduction.
@@ -48,6 +51,23 @@ DOMESTIC_DELAY_CANCELLATION_HOURS = 3
 CANCELLATION_NOTICE_DAYS = 14
 LIMITATION_YEARS = 4
 
+# Aviation Services Law (Amendment No. 2 and Temporary Provision, Iron Swords), 2025,
+# section 2, published 11 February 2025. Closed windows by the date printed on the ticket.
+# Section 2(a): no monetary compensation.
+CLOSURE_WINDOWS_FULL = (
+    (date(2023, 10, 7), date(2023, 11, 30)),
+    (date(2024, 4, 12), date(2024, 4, 18)),
+    (date(2024, 8, 3), date(2024, 8, 8)),
+    (date(2024, 10, 1), date(2024, 10, 5)),
+)
+# Section 2(b): none only if the airline proves notice at least 3 days ahead.
+CLOSURE_WINDOW_NOTICE = (date(2023, 12, 1), date(2024, 2, 29))
+CLOSURE_NOTICE_DAYS = 3
+# The waiver reaches cancellations (a long delay counts as one) and early departures,
+# not denied boarding (section 5) or downgrades (section 9).
+CLOSURE_EVENTS = ("cancellation", "delay", "early_departure")
+AMENDMENT_PUBLISHED = date(2025, 2, 11)
+
 EVENTS = ("cancellation", "delay", "denied_boarding", "early_departure", "downgrade")
 
 
@@ -58,12 +78,25 @@ def band_for_distance(distance_km):
     return BANDS[-1]
 
 
+def closure_status(flight_date, event, notice_days):
+    """Return 'waived', 'not_waived', 'undecided' or None (no window applies)."""
+    if flight_date is None or event not in CLOSURE_EVENTS:
+        return None
+    if any(start <= flight_date <= end for start, end in CLOSURE_WINDOWS_FULL):
+        return "waived"
+    if CLOSURE_WINDOW_NOTICE[0] <= flight_date <= CLOSURE_WINDOW_NOTICE[1]:
+        if notice_days is None:
+            return "undecided"
+        return "undecided" if notice_days >= CLOSURE_NOTICE_DAYS else "not_waived"
+    return None
+
+
 def assess(distance_km, event, delay_hours, notice_days, domestic,
            alternative_accepted, alternative_arrival_delay_hours, exemption,
            domestic_route="other", passengers=1, ticket_type="unknown",
            alternative_offered=False, alternative_departure_early_hours=None,
            denied_boarding_reason=None, security_carveback=False,
-           refused_alternative_protected_reason=False):
+           refused_alternative_protected_reason=False, flight_date=None):
     notes = []
     undetermined = False
     if ticket_type in ("free", "non_public"):
@@ -216,6 +249,60 @@ def assess(distance_km, event, delay_hours, notice_days, domestic,
             "limitation_years": LIMITATION_YEARS,
         }
 
+    # Iron Swords windows. Checked before any amount is stated.
+    iron_claimed = bool(exemption) and "iron" in exemption.lower()
+    closure = closure_status(flight_date, event, notice_days) if eligible else None
+    if eligible and closure is None and iron_claimed:
+        if event not in CLOSURE_EVENTS:
+            notes.append(
+                "The Iron Swords waiver does not cover this event: it lists cancellations and early "
+                "departures (sections 6, 8 and 18), not denied boarding (section 5).")
+        elif flight_date is None:
+            closure = "undecided"
+            notes.append(
+                "The airline relies on the Iron Swords waiver but the ticketed flight date was not "
+                "given. No amount is stated: pass --flight-date YYYY-MM-DD.")
+        else:
+            notes.append(
+                "The ticketed flight date is outside every closed Iron Swords window, so that waiver "
+                "does not apply. The airline would have to prove a section 6(e) ground instead.")
+    elif closure == "waived":
+        notes.append(
+            "The ticketed flight date is inside a closed Iron Swords window (Amendment No. 2 of 2025, "
+            "section 2(a)): no monetary compensation. Assistance, the refund and the choice of an "
+            "alternative flight are still owed. The waiver does not affect a judgment given before "
+            "the amendment took effect.")
+        amount = 0
+        return {
+            "eligible_for_money": False,
+            "amount_nis": amount,
+            "passengers": passengers,
+            "total_for_all_passengers_nis": amount,
+            "exemplary_damages_max_nis_per_passenger": EXEMPLARY_DAMAGES_MAX_2026,
+            "band_distance_km": None if domestic else distance_km,
+            "notes": notes,
+            "limitation_years": LIMITATION_YEARS,
+        }
+    elif closure == "undecided":
+        notes.append(
+            "The ticketed flight date is between 01.12.2023 and 29.02.2024 (Amendment No. 2 of 2025, "
+            "section 2(b)): no monetary compensation IF the airline proves the passenger was notified "
+            "at least 3 days before the ticketed date. No amount is stated, because that depends on "
+            "the airline's proof. Assistance, the refund and the alternative flight are still owed.")
+    elif closure == "not_waived":
+        notes.append(
+            "The ticketed flight date is between 01.12.2023 and 29.02.2024, but notice was under 3 "
+            "days, so the section 2(b) waiver does not apply.")
+    if eligible and flight_date is None and not iron_claimed and event in CLOSURE_EVENTS:
+        notes.append(
+            "Ticketed flight date not given. If it falls between 07.10.2023 and 05.10.2024, pass "
+            "--flight-date before relying on this amount: closed Iron Swords windows remove it.")
+    if eligible and event in CLOSURE_EVENTS and flight_date is not None and flight_date >= AMENDMENT_PUBLISHED:
+        notes.append(
+            "Check whether a section 9A emergency order covered this date; it could shorten the notice "
+            "period or remove the compensation. This script does not know of any such order.")
+    undetermined = undetermined or closure == "undecided"
+
     amount = base if eligible else 0
     if undetermined:
         return {
@@ -260,13 +347,13 @@ def assess(distance_km, event, delay_hours, notice_days, domestic,
                 f"Accepted alternative arrived beyond the {window}h window: full amount stands."
             )
 
-    if eligible and exemption and event == "denied_boarding":
+    if eligible and exemption and event == "denied_boarding" and not iron_claimed:
         notes.append(
             "Exemption ASSERTED by the airline (%s). Section 5 (denied boarding) lists no section 6(e) "
             "grounds in its text: no extraordinary-circumstances, strike or Shabbat ground. Its only "
             "exclusions are the section 5(d) reasons (security, health, flight safety, travel documents). "
             "Whether a court reads such a defence in is a case-law question." % exemption)
-    elif eligible and exemption:
+    elif eligible and exemption and not iron_claimed:
         notes.append(
             "Exemption ASSERTED by the airline (%s). This is NOT applied automatically: "
             "section 6(e) puts the burden of proof on the carrier, and there are exactly "
@@ -283,12 +370,6 @@ def assess(distance_km, event, delay_hours, notice_days, domestic,
             "If the exemption is ultimately proven, the monetary compensation falls away "
             "but assistance, the refund, and the alternative-flight choice are still owed."
         )
-
-    if eligible and exemption and "iron" in exemption.lower():
-        notes.append(
-            "This script does NOT check the Iron Swords windows. Compare the ticketed flight date "
-            "with the closed windows in SKILL_EN.md Step 5 before relying on the amount: inside a "
-            "window the monetary compensation is waived, subject to the conditions listed there.")
 
     notes.append(
         "Separately, section 11 lets the court award exemplary damages of up to %d NIS "
@@ -341,8 +422,10 @@ def main():
     p.add_argument("--security-carveback", action="store_true",
                    help="Section 5(e): arrived 3h+ early, cooperated and was cleared, valid documents")
     p.add_argument("--exemption", default=None,
-                   help="Exemption reason if the airline claims one (e.g. extraordinary). For the closed "
-                        "Iron Swords windows, check the ticketed flight date against SKILL_EN.md Step 5")
+                   help="Exemption reason if the airline claims one (e.g. extraordinary, iron_swords). "
+                        "For iron_swords also pass --flight-date")
+    p.add_argument("--flight-date", type=date.fromisoformat, default=None, metavar="YYYY-MM-DD",
+                   help="Flight date printed on the ticket; applies the closed Iron Swords windows of 2023-2024")
     p.add_argument("--ticket-type",
                    choices=("paid", "award", "free", "non_public", "unknown"),
                    default="unknown",
@@ -372,7 +455,7 @@ def main():
         args.exemption, args.domestic_route, args.passengers, args.ticket_type,
         args.alternative_offered, args.alternative_departure_early_hours,
         args.denied_boarding_reason, args.security_carveback,
-        args.refused_alternative_protected_reason,
+        args.refused_alternative_protected_reason, args.flight_date,
     )
     print(json.dumps(result, ensure_ascii=False, indent=2))
     return 0

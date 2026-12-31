@@ -26,7 +26,9 @@ Small claims court (Beit Mishpat LeTvi'ot Ktanot) is a division of the Magistrat
 | Lawyer representation | Only with the court's leave, for special reasons (Courts Law s.63(a)); with court approval and a power of attorney, a person who does not represent regularly, in the course of business or for pay may represent a party (s.63(b)) |
 | Who can be a plaintiff | Only an individual (including an osek murshe/patur); a company, partnership, or association cannot be a plaintiff (but can be a defendant) |
 | Max claims per plaintiff | If the plaintiff already filed more than 5 claims that year in the same court, the judge may decline to hear the claim and transfer it to the Magistrate Court |
-| Limitation period | A claim not concerning land is time-barred 7 years from the day the cause of action arose (Limitation Law ss.5(1), 6) |
+| Limitation period, general | A claim not concerning land is time-barred 7 years from the day the cause of action arose (Limitation Law ss.5(1), 6). Shorter periods in other laws prevail (s.27) |
+| Limitation period, your own insurer | **3 years from the insured event**, not 7, for a claim for insurance benefits (Insurance Contract Law s.31). Submitting the claim to the insurer, or negotiating with it, does not stop the clock (s.31א). For contracts made or renewed from 25.11.2020 the period is 5 years for life, illness-and-hospitalisation and nursing-care insurance. If the claim is for disability caused by illness or accident, the period starts when the right to claim under the policy arose |
+| Limitation period, someone else's insurer | A claim against the person who caused the damage follows the general 7 years. Their liability cover does not become time-barred while that claim is still alive (Insurance Contract Law s.70). Sue early anyway |
 | Appeals | By leave only: a request for leave to appeal (bakashat reshut irur) to the District Court |
 
 **Types of claims accepted:**
@@ -39,7 +41,7 @@ Small claims court (Beit Mishpat LeTvi'ot Ktanot) is a division of the Magistrat
 | Service disputes | סכסוכי שירות | Poor workmanship, incomplete service |
 | Deposit return | החזרת פיקדון | Unreturned rental deposits |
 | Property damage | נזק לרכוש | Damage caused by others to your property |
-| Insurance payout refused | תביעה נגד חברת ביטוח | An insurer that did not pay insurance money owed |
+| Insurance payout refused | תביעה נגד חברת ביטוח | An insurer that did not pay insurance money owed. Check the shorter limitation period above first |
 | Defamation, spam, discrimination at entry | לשון הרע, ספאם, אפליה בכניסה | Compensation claims Kol Zchut lists as typical small claims; a public body can also be sued |
 
 **What CANNOT be filed in small claims:**

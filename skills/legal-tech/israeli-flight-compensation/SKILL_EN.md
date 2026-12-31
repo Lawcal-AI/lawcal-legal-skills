@@ -69,10 +69,13 @@ python3 scripts/compensation_calc.py --distance-km 3000 --delay-hours 9
 python3 scripts/compensation_calc.py --distance-km 6000 --delay-hours 9 \
     --alternative-accepted --alternative-arrival-delay-hours 3
 python3 scripts/compensation_calc.py --distance-km 9000 --delay-hours 9 --passengers 4
+python3 scripts/compensation_calc.py --distance-km 3000 --event cancellation --notice-days 1 --flight-date 2023-10-20
 python3 scripts/compensation_calc.py --domestic --domestic-route eilat --delay-hours 4
 python3 scripts/compensation_calc.py --distance-km 2280 --event cancellation --notice-days 10 \
     --alternative-offered --alternative-departure-early-hours 0 --alternative-arrival-delay-hours 3.5
 ```
+
+Pass `--flight-date` (the date printed on the ticket) whenever it is known. The calculator then applies the closed Iron Swords windows from Step 5: it returns 0 inside a full window, and no figure at all when the 3-day-notice condition cannot be decided.
 
 Domestic flights do NOT use the distance bands. Section 18 defers them to separate regulations with their own amounts: 300 NIS on the Eilat routes, 180 NIS on Sde Dov to Ein Yahav or Rosh Pina, and 240 NIS on any other domestic route (2026 figures, also CPI-updated each January). Pass `--domestic` with the right `--domestic-route`, and never quote a distance-band figure for a domestic flight.
 
@@ -111,9 +114,9 @@ Do not concede a ground just because the airline asserts one, and do not abandon
 | 03.08.2024 to 08.08.2024 | No monetary compensation |
 | 01.10.2024 to 05.10.2024 | No monetary compensation |
 
-There is no sunset to expire and no rolling war exemption. **No 2025 or 2026 flight is covered by these windows**, including flights disrupted by the June 2025 Iran exchange. For a flight outside the windows the airline must fall back on the general extraordinary-circumstances defence, which is a much higher bar. Even inside a window, assistance, the refund, and the alternative-flight choice are still fully owed. The exemption also does not apply to judgments already given before the amendment took effect.
+There is no sunset to expire and no rolling war exemption. The waiver covers cancellations, early departures and domestic flights. A flight that leaves 8 hours late or more (3 hours on a domestic route) counts as cancelled, so it is covered too. Denied boarding (section 5) and downgrades are NOT covered by it. **No 2025 or 2026 flight is covered by these windows**, including flights disrupted by the June 2025 Iran exchange. For a flight outside the windows the airline must fall back on the general extraordinary-circumstances defence, which is a much higher bar. Even inside a window, assistance, the refund, and the alternative-flight choice are still fully owed. The exemption also does not apply to judgments already given before the amendment took effect.
 
-**Check for a standing emergency order (Section 9א).** The same amendment added a permanent mechanism: where a declared special situation has been in force more than 14 days, the Minister of Transport may, with Knesset Economy Committee approval, issue an order that reduces accommodation (to no fewer than two nights), changes the alternative-ticket entitlement, shortens the 14-day notice period (to no fewer than 3 days), or negates the monetary compensation entirely. Such an order runs at most 60 days, or 45 days where it negates compensation, and lapses with the emergency declaration. So before applying the default rules to any disruption date, check whether an order was in force for that date rather than assuming the ordinary entitlement.
+**Check for a standing emergency order (Section 9א).** The same amendment added a permanent mechanism: where a declared special situation has been in force more than 14 days, the Minister of Transport may, with Knesset Economy Committee approval, issue an order that reduces accommodation (to no fewer than two nights), changes the alternative-ticket entitlement, shortens the 14-day notice period (to no fewer than 3 days), or negates the monetary compensation entirely. Such an order runs at most 60 days, or 45 days where it negates compensation. It can be extended on the same conditions, and it lapses with the emergency declaration. It cannot cover a flight whose ticketed date is before the amendment took effect (published 11 February 2025). When this was checked on 31 December 2026, no such order was found, and press reports of a district court ruling say none was ever issued, but this could not be confirmed in an official source. So before applying the default rules to any disruption date, check whether an order was in force for that date rather than assuming the ordinary entitlement.
 
 Separately, while the October 2023 home-front special-situation declaration remains in force, an operator that halted all of its flights to and from Israel must offer an alternative ticket from a different origin or to a different destination, with the passenger's written consent.
 
@@ -196,7 +199,7 @@ Result: Confirm it is still claimable and draft the demand letter.
 ## Bundled Resources
 
 ### Scripts
-- `scripts/compensation_calc.py` -- Computes the entitlement (amount by distance band, the 8/3-hour thresholds, the 50 percent reduction, exemptions). Run: `python3 scripts/compensation_calc.py --example`
+- `scripts/compensation_calc.py` -- Computes the entitlement (amount by distance band, the 8/3-hour thresholds, the 50 percent reduction, exemptions, the closed Iron Swords windows by `--flight-date`). Run: `python3 scripts/compensation_calc.py --example`
 
 ### References
 - `references/compensation-table.md` -- The full 2026 rate table, assistance ladder, exemptions, and scope. Consult before quoting any figure.

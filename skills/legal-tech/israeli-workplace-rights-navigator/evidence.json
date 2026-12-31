@@ -367,6 +367,23 @@
       "verified_at": "2026-10-25"
     },
     {
+      "claim_id": "mandatory-pension-start-date",
+      "claim": "Mandatory pension order, consolidated version (Yalkut HaPirsumim 6302, 27.9.2011), clause 6(ה): entitlement starts right after 6 months of work (the waiting period); an employee insured when hired is entitled from the first day, with deposits made after 3 months of work or at the end of the tax year, whichever is earlier, retroactively to the start of work. Only the insured employee's deposits are retroactive. The Labour Ministry page states the same rule.",
+      "source_url": "https://www.gov.il/he/pages/n1-pension",
+      "secondary_source_url": "https://www.gov.il/BlobFolder/guide/labor-wage/he/workers-rights_working-conditions_pension_H096.pdf",
+      "raw_snippet": "הזכאות תחל רק לאחר שחלפו 6 חודשים מהיום בו התחילו את עבודתם",
+      "fetched_at": "2026-12-31T00:00:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "SKILL_EN.md",
+        "references/entitlements-calculator.md",
+        "references/labor-laws-summary.md"
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-31"
+    },
+    {
       "claim_id": "section-45a-credit-a",
       "claim": "The 2026 ceiling for the pension-contribution tax credit is NIS 8,148 (8,148 ש\"ח) a year, and in any case no more than 7% of salary.",
       "source_url": "https://www.kolzchut.org.il/he/זיכוי_ממס_הכנסה_בגין_הפרשות_לביטוח_פנסיוני",

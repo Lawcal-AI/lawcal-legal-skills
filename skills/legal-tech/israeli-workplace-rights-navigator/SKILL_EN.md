@@ -237,7 +237,7 @@ Since the **Mandatory Pension Law extension order (Tzav Harchava, 2008)**:
 | Disability insurance | Included in employer's 6.5% | Included in employer's 6.5% |
 
 **Key rules:**
-- Applies to all employees after 6 months of employment for those without prior pension coverage (contributions are then paid retroactively to day 1), or immediately if the employee already has a pension fund
+- Start date: an employee who already had pension insurance when hired is entitled from the first day (the employer may make the deposits after 3 months of work or at the end of the tax year, whichever is earlier, retroactively to day 1). An employee with no pension insurance when hired is entitled only after 6 months, going forward: under the general order nothing is owed for those first 6 months. A better branch order, collective agreement or contract prevails
 - The employee chooses the fund (keren pensia, bituach menahalim, or kupat gemel)
 - Contributions are calculated on the gross salary up to the maximum insurable salary
 

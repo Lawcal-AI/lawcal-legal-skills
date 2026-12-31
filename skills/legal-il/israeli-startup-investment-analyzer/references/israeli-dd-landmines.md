@@ -151,15 +151,18 @@ Authority guidance a qualifying SAFE is treated as an advance payment for shares
 so the conversion into shares is not a taxable event and the company has no
 withholding obligation at conversion. The 2023 guidance covered SAFEs signed
 until 31 December 2024; the updated guidance covers SAFEs signed between
-1 January 2025 and 31 December 2026 and raised the allowed SAFE investment from
-NIS 40 million to USD 20 million. Confirm the signing date, the amount, and that
+1 January 2025 and 31 December 2026 and raised the cap from
+NIS 40 million to USD 20 million per investor. That window has closed, and no
+extension had been found on 31 December 2026: do not assume a SAFE signed from
+1 January 2027 is covered. Confirm the signing date, the amount, and that
 the specific SAFE meets the guidance conditions.
 
 ## 6a. Investor tax benefits
 
 - The Angels Law benefit for private investors in qualifying R&D companies (a
   temporary provision under the Law for the Encouragement of Knowledge-Intensive
-  Industry) was extended to 31 December 2026. Eligibility depends on the company
+  Industry) runs through 10 February 2027 under an automatic election-period
+  extension, and not after that unless a new law extends it. Eligibility depends on the company
   and the investment meeting its conditions; confirm with an accountant before
   closing.
 - Section 92A is often summarised as a capital-gains rollover. The Ordinance text

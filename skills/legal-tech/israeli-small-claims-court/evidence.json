@@ -1020,6 +1020,44 @@
       ]
     },
     {
+      "claim_id": "insurance-limitation-3y-s31",
+      "claim": "Insurance Contract Law s.31: a claim for insurance benefits is time-barred three years after the insured event; for disability caused by illness or accident the period runs from the day the right to claim under the policy arose. Limitation Law s.27 preserves periods set in other laws.",
+      "source_url": "https://he.wikisource.org/wiki/חוק_חוזה_הביטוח",
+      "raw_snippet": "תקופת ההתיישנות של תביעה לתגמולי ביטוח היא שלוש שנים לאחר שקרה מקרה הביטוח",
+      "fetched_at": "2026-12-31T00:00:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "SKILL_EN.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
+      "claim_id": "insurance-limitation-5y-2020",
+      "claim": "Insurance Contract Law (Amendment 11), 2020: s.31 sets 5 years for life, illness-and-hospitalisation and nursing-care insurance; s.31א requires the insurer to state the period and that submitting the claim does not stop it. Applies to contracts made or renewed on or after 25.11.2020.",
+      "source_url": "https://fs.knesset.gov.il/23/law/23_lsr_591228.pdf",
+      "raw_snippet": "שמניין תקופת ההתיישנות אינו נעצר בעקבות מסירת התביעה למבטח",
+      "fetched_at": "2026-12-31T00:00:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "SKILL_EN.md"
+      ]
+    },
+    {
+      "claim_id": "insurance-third-party-s70",
+      "claim": "Insurance Contract Law s.70: in liability insurance the claim for insurance benefits is not time-barred as long as the third party's claim against the insured is not time-barred.",
+      "source_url": "https://he.wikisource.org/wiki/חוק_חוזה_הביטוח",
+      "raw_snippet": "התביעה לתגמולי ביטוח אינה מתיישנת כל עוד לא התיישנה תביעת הצד השלישי נגד המבוטח",
+      "fetched_at": "2026-12-31T00:00:00Z",
+      "appears_in": [
+        "SKILL.md",
+        "SKILL_HE.md",
+        "SKILL_EN.md",
+        "references/domain-checklist.md"
+      ]
+    },
+    {
       "claim_id": "eca-request-after-30-days",
       "claim": "The execution request on a money judgment is filed after 30 days from the judgment, or from service if the judgment so requires, unless the judgment says otherwise",
       "source_url": "https://www.gov.il/he/service/opening_monetary_verdict_file",

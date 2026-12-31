@@ -12,8 +12,6 @@ compatibility: Works with Claude Code, Cursor, GitHub Copilot, Windsurf, OpenCod
 
 This is a free information tool operated by an AI model. It explains how Israeli corporate reporting works and helps you read filings that issuers have already published. All of its outputs are produced automatically by an AI model, with no involvement, review, or approval by a licensed investment adviser. An AI model may err, omit data, or present a wrong conclusion.
 
-The operators of this tool have no personal interest in the securities or financial assets mentioned in it, and receive no consideration, commission, or benefit of any kind for presenting them.
-
 The output is not an accountant's opinion and not an audit of financial statements. It is not investment advice, not investment marketing, and not a recommendation to buy, sell, or hold any security or financial asset. It is not a substitute for advice that takes account of the particular data and needs of each person, and it does not take into account your financial position, your investment objectives, or the risk you are able to bear. Consult a licensed investment adviser before acting on anything here. All use of its output is the user's sole responsibility.
 
 

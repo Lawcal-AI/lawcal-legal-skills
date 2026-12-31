@@ -118,7 +118,7 @@ Then assemble the Israeli side:
 Surface these before the user commits, because people routinely misunderstand them:
 - **IDF service is unaffected.** A second passport does not reduce Israeli military-service obligations. Anyone unsure of their status should get it determined through the Israeli authorities.
 - **Israeli tax does not change.** Israeli tax residency is based on where your life is centred, not which passport you carry. A foreign passport does not, by itself, remove Israeli worldwide-income exposure.
-- **Border rule, currently suspended.** The statutory duty for an Israeli citizen to enter and leave Israel on an Israeli passport is suspended, not repealed. The Foreign Ministry's notice of 26 August 2026 is titled "Entry and Exit from Israel with a Valid Foreign Passport – Extended Until December 31, 2026", replacing the earlier 30.09.2026 date. Verify it has not moved again before relying on it: the concession has been extended repeatedly and is scheduled to lapse.
+- **Border rule, currently suspended.** The statutory duty for an Israeli citizen to enter and leave Israel on an Israeli passport is suspended, not repealed. The Population and Immigration Authority announced on 27 December 2026 that citizens holding a valid foreign passport may enter and leave on it for another year, **through 31 December 2027** (the previous end date was 31.12.2026). Check the date again before relying on it: the arrangement is temporary and has been extended repeatedly.
 - **Carry the Israeli passport anyway, even if expired.** The February 2026 announcement tied this to check-in for the flight back (Israeli passport, even if expired, or an ETA approval). The August 2026 notice goes further: Israelis entering on a foreign passport "are required to carry their Israeli passport with them and present it upon arrival in Israel". Tell the user to carry it for both steps.
 
 ## Bundled Resources
@@ -169,7 +169,8 @@ These are mistakes an AI agent makes in this domain if not warned:
 | Israel, apostille authorities | https://www.gov.il/en/service/apostille-approval-for-countries | Which Israeli body apostilles which document type |
 | Israel, population-registry extract procedure 2.17.0001 | https://www.gov.il/he/pages/summary_info_procedure | Exactly which fields the standard and extended extracts contain |
 | Israel, ordering the extract | https://www.gov.il/en/service/summaryinfofromthepopulationregistrylisting | How to order the tamtzit rishum used to prove lineage |
-| Israel, foreign-passport border concession | https://embassies.gov.il/atlanta/en/announcements/aug26en | The extension to 31.12.2026 and the duty to carry the Israeli passport |
+| Israel, foreign-passport border concession | https://www.gov.il/en/pages/dovrot271226 | The extension to 31.12.2027 (published 27.12.2026) |
+| Israel, carrying the Israeli passport | https://embassies.gov.il/atlanta/en/announcements/aug26en | The duty to carry the Israeli passport (notice of 26.08.2026, issued under the previous extension) |
 
 ## Troubleshooting
 

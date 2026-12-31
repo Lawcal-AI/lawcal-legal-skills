@@ -77,7 +77,7 @@ generic form signals a tourist.
   SAFE side letter?
 - When was each outstanding SAFE signed and for how much, and was it structured to meet
   the Tax Authority's updated SAFE guidance for SAFEs signed between 1 January 2025 and
-  31 December 2026?
+  31 December 2026? If it is signed later, has new guidance been published?
 - Does the company expect to qualify for the Angels Law investor benefit, and has an
   accountant confirmed the conditions?
 - What share of the monthly burn is in shekels while the round is raised in dollars, and

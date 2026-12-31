@@ -103,8 +103,8 @@ Extension orders are issued by the Minister of Economy (formerly Labor) and exte
 
 The most significant extension order in Israeli labor law:
 - **Mandatory pension:** All employees are entitled to pension insurance
-- **New employees (no prior pension):** Pension begins after 6 months of employment
-- **Employees with prior pension:** Pension begins from day 1 (or after 3 months per the specific arrangement)
+- **New employees (no prior pension):** Pension begins after 6 months of employment, with nothing owed for the first 6 months
+- **Employees with prior pension:** Pension begins from day 1. The money may be deposited after 3 months or at tax-year end, whichever is earlier, retroactively to day 1
 - **Contribution rates (current):**
   - Employer: 6.5% of salary (pension) + up to 8.33% (severance component)
   - Employee: 6% of salary

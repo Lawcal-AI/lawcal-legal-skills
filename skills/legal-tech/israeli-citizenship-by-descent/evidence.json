@@ -669,18 +669,20 @@
       "verified_at": "2026-09-19T21:15:00Z"
     },
     {
-      "claim_id": "israel-foreign-passport-concession-311226",
-      "claim": "The MFA notice of 26 August 2026 extends the option for Israelis to enter and exit Israel with a valid foreign passport until 31 December 2026, replacing the earlier 30.09.2026 date; the statutory duty is suspended rather than repealed.",
+      "claim_id": "israel-foreign-passport-concession-311227",
+      "claim": "The Population and Immigration Authority announced on 27 December 2026 that Israeli citizens holding a valid foreign passport may enter and exit Israel on it through 31 December 2027, replacing the 31.12.2026 end date.",
       "claim_type": "date",
-      "source_url": "https://embassies.gov.il/atlanta/en/announcements/aug26en",
-      "fetched_at": "2026-09-19T21:00:00Z",
-      "raw_snippet": "Entry and Exit from Israel with a Valid Foreign Passport – Extended Until December 31, 2026",
+      "source_url": "https://www.gov.il/en/pages/dovrot271226",
+      "fetched_at": "2026-12-31T00:00:00Z",
+      "raw_snippet": "The arrangement has been extended for an additional year, through December 31, 2027.",
       "confidence": "high",
       "appears_in": [
         "SKILL.md",
         "SKILL_HE.md",
         "references/domain-checklist.md"
-      ]
+      ],
+      "verified_via": "browser",
+      "verified_at": "2026-12-31"
     },
     {
       "claim_id": "israel-eta-is-checkin-rule",

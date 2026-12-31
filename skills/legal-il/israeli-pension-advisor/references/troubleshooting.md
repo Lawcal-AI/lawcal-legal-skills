@@ -5,7 +5,7 @@ Cause: Switching pension funds requires a specific signed transfer request to th
 Solution: Contact the new fund to initiate. Send the request to the old fund only after deposits to the new fund have begun. The transferring fund must complete the transfer within 10 business days of a complete signed request (2008 Transfer Regulations, reg. 5(a)); the Commissioner may extend by up to 20 more business days. No fees. If transferring from pre-2013 bituach menahalim, verify whether you forfeit the guaranteed annuity factor before signing.
 
 ### Error: "Employer not contributing"
-Cause: Employer legally required to contribute pension after 6 months (no prior pension) or 3 months retroactive (with prior pension)
+Cause: Employer legally required to contribute pension after 6 months with no backdating (not insured when hired), or from day 1 with the deposit made after 3 months or at tax-year end, whichever is earlier (insured when hired)
 Solution: Employer must contribute retroactively from the applicable start date. Contact Ministry of Labor (Misrad HaAvoda) or the pension fund for enforcement.
 
 ### Error: "Cannot withdraw keren hishtalmut"
